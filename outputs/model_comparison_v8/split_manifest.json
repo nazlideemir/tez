@@ -1,0 +1,4411 @@
+{
+  "input_sha256": "ceb2d6de53c0344b3dbe619f0fa7c6559a94d56ceb0782a1b88c7b4f12060dd8",
+  "seed": 42,
+  "rows": [
+    {
+      "record_id": "startup_interviews_000001",
+      "record_index": 1,
+      "source_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - don't make decisions based on fear alone take some time to think about what happens if things go right",
+      "split_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - don't make decisions based on fear alone take some time to think about what happens if things go right",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000002",
+      "record_index": 2,
+      "source_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - do things that don't scale the superpower of every smal software startup",
+      "split_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - do things that don't scale the superpower of every smal software startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000003",
+      "record_index": 3,
+      "source_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - build something people want your product must serve your customer's need this is business not art",
+      "split_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - build something people want your product must serve your customer's need this is business not art",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000004",
+      "record_index": 4,
+      "source_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - take care of your mental health because no one else will..",
+      "split_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - take care of your mental health because no one else will..",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000005",
+      "record_index": 5,
+      "source_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - scaling too late is harmful, scaling too early is fatal.",
+      "split_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - scaling too late is harmful, scaling too early is fatal.",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000006",
+      "record_index": 6,
+      "source_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - find the 90⧸10 solution how do you get 90% of what you want with only 10% of the work?",
+      "split_group": "the secrets to yc's essential startup advice with y combinator with michael seibel - find the 90⧸10 solution how do you get 90% of what you want with only 10% of the work?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000007",
+      "record_index": 7,
+      "source_group": "how to launch (again and again) - why launch continuously?",
+      "split_group": "how to launch (again and again) - why launch continuously?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000008",
+      "record_index": 8,
+      "source_group": "how to launch (again and again) - ways to launch",
+      "split_group": "how to launch (again and again) - ways to launch",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000009",
+      "record_index": 9,
+      "source_group": "how to launch (again and again) - social media",
+      "split_group": "how to launch (again and again) - social media",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000010",
+      "record_index": 10,
+      "source_group": "how to launch (again and again) - new feature launch",
+      "split_group": "how to launch (again and again) - new feature launch",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000011",
+      "record_index": 11,
+      "source_group": "how to launch (again and again) - no jargon",
+      "split_group": "how to launch (again and again) - no jargon",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000012",
+      "record_index": 12,
+      "source_group": "how to launch (again and again) - \"request access\" launch",
+      "split_group": "how to launch (again and again) - \"request access\" launch",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000013",
+      "record_index": 13,
+      "source_group": "how to launch (again and again) - expect to launch more than once",
+      "split_group": "how to launch (again and again) - expect to launch more than once",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000014",
+      "record_index": 14,
+      "source_group": "how to launch (again and again) - build your own community",
+      "split_group": "how to launch (again and again) - build your own community",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000015",
+      "record_index": 15,
+      "source_group": "how to launch (again and again) - types of launch",
+      "split_group": "how to launch (again and again) - types of launch",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000016",
+      "record_index": 16,
+      "source_group": "how to launch (again and again) - launching to strangers",
+      "split_group": "how to launch (again and again) - launching to strangers",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000017",
+      "record_index": 17,
+      "source_group": "how to launch (again and again) - friends and family launch",
+      "split_group": "how to launch (again and again) - friends and family launch",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000018",
+      "record_index": 18,
+      "source_group": "how to launch (again and again) - online communities",
+      "split_group": "how to launch (again and again) - online communities",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000019",
+      "record_index": 19,
+      "source_group": "how to talk to users | startup school - outline",
+      "split_group": "how to talk to users | startup school - outline",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000020",
+      "record_index": 20,
+      "source_group": "how to talk to users | startup school - follow ups & don't ask these questions",
+      "split_group": "how to talk to users | startup school - follow ups & don't ask these questions",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000021",
+      "record_index": 21,
+      "source_group": "how to talk to users | startup school - introduction",
+      "split_group": "how to talk to users | startup school - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000022",
+      "record_index": 22,
+      "source_group": "how to talk to users | startup school - mvp prototype session interviews",
+      "split_group": "how to talk to users | startup school - mvp prototype session interviews",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000023",
+      "record_index": 23,
+      "source_group": "how to talk to users | startup school - summary",
+      "split_group": "how to talk to users | startup school - summary",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000024",
+      "record_index": 24,
+      "source_group": "how to talk to users | startup school - best founders learn from their users",
+      "split_group": "how to talk to users | startup school - best founders learn from their users",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000025",
+      "record_index": 25,
+      "source_group": "how to talk to users | startup school - who should i talk to?",
+      "split_group": "how to talk to users | startup school - who should i talk to?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000026",
+      "record_index": 26,
+      "source_group": "elon musk : how to build the future - what does the positive future for ai looks like and how can we get there?",
+      "split_group": "elon musk : how to build the future - what does the positive future for ai looks like and how can we get there?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000027",
+      "record_index": 27,
+      "source_group": "elon musk : how to build the future - ai",
+      "split_group": "elon musk : how to build the future - ai",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000028",
+      "record_index": 28,
+      "source_group": "elon musk : how to build the future - do you think people that want to be useful today should get phds?",
+      "split_group": "elon musk : how to build the future - do you think people that want to be useful today should get phds?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000029",
+      "record_index": 29,
+      "source_group": "elon musk : how to build the future - what did you do when you were younger that set you up to have a big impact?",
+      "split_group": "elon musk : how to build the future - what did you do when you were younger that set you up to have a big impact?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000030",
+      "record_index": 30,
+      "source_group": "elon musk : how to build the future - just feel it and let the importance of it drive you to do it anyway",
+      "split_group": "elon musk : how to build the future - just feel it and let the importance of it drive you to do it anyway",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000031",
+      "record_index": 31,
+      "source_group": "elon musk : how to build the future - if you were 22 today, what would the five problems that you would think about working on?",
+      "split_group": "elon musk : how to build the future - if you were 22 today, what would the five problems that you would think about working on?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000032",
+      "record_index": 32,
+      "source_group": "elon musk : how to build the future - high bandwidth interface to the brain",
+      "split_group": "elon musk : how to build the future - high bandwidth interface to the brain",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000033",
+      "record_index": 33,
+      "source_group": "elon musk : how to build the future - humans are so slow",
+      "split_group": "elon musk : how to build the future - humans are so slow",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000034",
+      "record_index": 34,
+      "source_group": "elon musk : how to build the future - making a decision when everyone tells you this is a crazy idea? where do you get the internal strength?",
+      "split_group": "elon musk : how to build the future - making a decision when everyone tells you this is a crazy idea? where do you get the internal strength?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000035",
+      "record_index": 35,
+      "source_group": "elon musk : how to build the future - genetics",
+      "split_group": "elon musk : how to build the future - genetics",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000036",
+      "record_index": 36,
+      "source_group": "elon musk : how to build the future - about tesla gigafactory and speed of the production line",
+      "split_group": "elon musk : how to build the future - about tesla gigafactory and speed of the production line",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000037",
+      "record_index": 37,
+      "source_group": "elon musk : how to build the future - introduction",
+      "split_group": "elon musk : how to build the future - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000038",
+      "record_index": 38,
+      "source_group": "elon musk : how to build the future - how do you think openai is going as a six-month-old company? ⚛️",
+      "split_group": "elon musk : how to build the future - how do you think openai is going as a six-month-old company? ⚛️",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000039",
+      "record_index": 39,
+      "source_group": "elon musk : how to build the future - how do you spend your days now? what do you allocate most of your time to?",
+      "split_group": "elon musk : how to build the future - how do you spend your days now? what do you allocate most of your time to?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000040",
+      "record_index": 40,
+      "source_group": "elon musk : how to build the future - how should someone figure out how they can be most useful?",
+      "split_group": "elon musk : how to build the future - how should someone figure out how they can be most useful?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000041",
+      "record_index": 41,
+      "source_group": "elon musk : how to build the future - common questions - i want to be the next elon musk, how do i do that?",
+      "split_group": "elon musk : how to build the future - common questions - i want to be the next elon musk, how do i do that?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000042",
+      "record_index": 42,
+      "source_group": "setting kpis and goals | startup school - how to set targets",
+      "split_group": "setting kpis and goals | startup school - how to set targets",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000043",
+      "record_index": 43,
+      "source_group": "setting kpis and goals | startup school - simple framework to optimize kpi goal",
+      "split_group": "setting kpis and goals | startup school - simple framework to optimize kpi goal",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000044",
+      "record_index": 44,
+      "source_group": "setting kpis and goals | startup school - exceptions to revenue kpis: hard tech",
+      "split_group": "setting kpis and goals | startup school - exceptions to revenue kpis: hard tech",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000045",
+      "record_index": 45,
+      "source_group": "setting kpis and goals | startup school - setting targets - top down & bottom up",
+      "split_group": "setting kpis and goals | startup school - setting targets - top down & bottom up",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000046",
+      "record_index": 46,
+      "source_group": "setting kpis and goals | startup school - setting the right kpi goals for prioritization",
+      "split_group": "setting kpis and goals | startup school - setting the right kpi goals for prioritization",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000047",
+      "record_index": 47,
+      "source_group": "setting kpis and goals | startup school - 5 things that should & should not end up on your task list",
+      "split_group": "setting kpis and goals | startup school - 5 things that should & should not end up on your task list",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000048",
+      "record_index": 48,
+      "source_group": "setting kpis and goals | startup school - choosing the right kpis for your startup",
+      "split_group": "setting kpis and goals | startup school - choosing the right kpis for your startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000049",
+      "record_index": 49,
+      "source_group": "setting kpis and goals | startup school - kpis and prioritization for an early-stage startup",
+      "split_group": "setting kpis and goals | startup school - kpis and prioritization for an early-stage startup",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000050",
+      "record_index": 50,
+      "source_group": "setting kpis and goals | startup school - how to prioritize your time in the startup",
+      "split_group": "setting kpis and goals | startup school - how to prioritize your time in the startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000051",
+      "record_index": 51,
+      "source_group": "how to plan an mvp - lean mvp",
+      "split_group": "how to plan an mvp - lean mvp",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000052",
+      "record_index": 52,
+      "source_group": "how to plan an mvp - goal: launch quickly",
+      "split_group": "how to plan an mvp - goal: launch quickly",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000053",
+      "record_index": 53,
+      "source_group": "how to plan an mvp - don't fall in love with your mvp",
+      "split_group": "how to plan an mvp - don't fall in love with your mvp",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000054",
+      "record_index": 54,
+      "source_group": "how to plan an mvp - hacks for building an mvp quickly",
+      "split_group": "how to plan an mvp - hacks for building an mvp quickly",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000055",
+      "record_index": 55,
+      "source_group": "how to plan an mvp - heavy mvps",
+      "split_group": "how to plan an mvp - heavy mvps",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000056",
+      "record_index": 56,
+      "source_group": "how to plan an mvp - after launching, get feedback",
+      "split_group": "how to plan an mvp - after launching, get feedback",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000057",
+      "record_index": 57,
+      "source_group": "how to plan an mvp - first, talk to users",
+      "split_group": "how to plan an mvp - first, talk to users",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000058",
+      "record_index": 58,
+      "source_group": "how to plan an mvp - introduction",
+      "split_group": "how to plan an mvp - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000059",
+      "record_index": 59,
+      "source_group": "how to plan an mvp - launches aren't special",
+      "split_group": "how to plan an mvp - launches aren't special",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000060",
+      "record_index": 60,
+      "source_group": "how to plan an mvp - real-world examples",
+      "split_group": "how to plan an mvp - real-world examples",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000061",
+      "record_index": 61,
+      "source_group": "if it takes more than a month to build it's not mvp | y combinator partner michael seibel - <untitled chapter 1>",
+      "split_group": "if it takes more than a month to build it's not mvp | y combinator partner michael seibel - <untitled chapter 1>",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000062",
+      "record_index": 62,
+      "source_group": "if it takes more than a month to build it's not mvp | y combinator partner michael seibel - what is important for a startup",
+      "split_group": "if it takes more than a month to build it's not mvp | y combinator partner michael seibel - what is important for a startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000063",
+      "record_index": 63,
+      "source_group": "if it takes more than a month to build it's not mvp | y combinator partner michael seibel - talk to your users",
+      "split_group": "if it takes more than a month to build it's not mvp | y combinator partner michael seibel - talk to your users",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000064",
+      "record_index": 64,
+      "source_group": "michael seibel - what makes the top 10% of founders different?",
+      "split_group": "michael seibel - what makes the top 10% of founders different?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000065",
+      "record_index": 65,
+      "source_group": "michael seibel - clear communication",
+      "split_group": "michael seibel - clear communication",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000066",
+      "record_index": 66,
+      "source_group": "michael seibel - internal motivation",
+      "split_group": "michael seibel - internal motivation",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000067",
+      "record_index": 67,
+      "source_group": "michael seibel - great founders execute",
+      "split_group": "michael seibel - great founders execute",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000068",
+      "record_index": 68,
+      "source_group": "michael seibel - formidability",
+      "split_group": "michael seibel - formidability",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000069",
+      "record_index": 69,
+      "source_group": "michael seibel - note that \"idea\" is not on this list",
+      "split_group": "michael seibel - note that \"idea\" is not on this list",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000070",
+      "record_index": 70,
+      "source_group": "how investors measure startups q&a - intro",
+      "split_group": "how investors measure startups q&a - intro",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000071",
+      "record_index": 71,
+      "source_group": "how investors measure startups q&a - should i raise or not",
+      "split_group": "how investors measure startups q&a - should i raise or not",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000072",
+      "record_index": 72,
+      "source_group": "how investors measure startups q&a - clarity",
+      "split_group": "how investors measure startups q&a - clarity",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000073",
+      "record_index": 73,
+      "source_group": "how investors measure startups q&a - how to show traction without launching",
+      "split_group": "how investors measure startups q&a - how to show traction without launching",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000074",
+      "record_index": 74,
+      "source_group": "how investors measure startups q&a - how to convince executives",
+      "split_group": "how investors measure startups q&a - how to convince executives",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000075",
+      "record_index": 75,
+      "source_group": "how investors measure startups q&a - engaging with investors",
+      "split_group": "how investors measure startups q&a - engaging with investors",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000076",
+      "record_index": 76,
+      "source_group": "startups | sam altman - delegate",
+      "split_group": "startups | sam altman - delegate",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000077",
+      "record_index": 77,
+      "source_group": "how to evaluate startup ideas - acquisition model",
+      "split_group": "how to evaluate startup ideas - acquisition model",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000078",
+      "record_index": 78,
+      "source_group": "how to evaluate startup ideas - a startup idea is a hypothesis",
+      "split_group": "how to evaluate startup ideas - a startup idea is a hypothesis",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000079",
+      "record_index": 79,
+      "source_group": "how to evaluate startup ideas - miracle belief",
+      "split_group": "how to evaluate startup ideas - miracle belief",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000080",
+      "record_index": 80,
+      "source_group": "how to evaluate startup ideas - product 10x better",
+      "split_group": "how to evaluate startup ideas - product 10x better",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000081",
+      "record_index": 81,
+      "source_group": "how to evaluate startup ideas - monopoly",
+      "split_group": "how to evaluate startup ideas - monopoly",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000082",
+      "record_index": 82,
+      "source_group": "how to evaluate startup ideas - yc doesn't just fund companies with traction",
+      "split_group": "how to evaluate startup ideas - yc doesn't just fund companies with traction",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000083",
+      "record_index": 83,
+      "source_group": "how to evaluate startup ideas - founder's unfair advantage",
+      "split_group": "how to evaluate startup ideas - founder's unfair advantage",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000084",
+      "record_index": 84,
+      "source_group": "how to evaluate startup ideas - the problem",
+      "split_group": "how to evaluate startup ideas - the problem",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000085",
+      "record_index": 85,
+      "source_group": "how to evaluate startup ideas - the insight",
+      "split_group": "how to evaluate startup ideas - the insight",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000086",
+      "record_index": 86,
+      "source_group": "how to evaluate startup ideas - market growing 20% a year",
+      "split_group": "how to evaluate startup ideas - market growing 20% a year",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000087",
+      "record_index": 87,
+      "source_group": "how to evaluate startup ideas - example: wufoo",
+      "split_group": "how to evaluate startup ideas - example: wufoo",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000088",
+      "record_index": 88,
+      "source_group": "how to evaluate startup ideas - the solution",
+      "split_group": "how to evaluate startup ideas - the solution",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000089",
+      "record_index": 89,
+      "source_group": "how to evaluate startup ideas - threshold belief",
+      "split_group": "how to evaluate startup ideas - threshold belief",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000090",
+      "record_index": 90,
+      "source_group": "michael seibel - <untitled chapter 1>",
+      "split_group": "michael seibel - <untitled chapter 1>",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000091",
+      "record_index": 91,
+      "source_group": "michael seibel - the batch model",
+      "split_group": "michael seibel - the batch model",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000092",
+      "record_index": 92,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - why diversity is important",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - why diversity is important",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000093",
+      "record_index": 93,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - how to become wealthy",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - how to become wealthy",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000094",
+      "record_index": 94,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - silicon valley",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - silicon valley",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000095",
+      "record_index": 95,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - government as a customer",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - government as a customer",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000096",
+      "record_index": 96,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - navigating legal control",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - navigating legal control",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000097",
+      "record_index": 97,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - intro",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - intro",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000098",
+      "record_index": 98,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - momentum",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - momentum",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000099",
+      "record_index": 99,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - google selling boston dynamics",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - google selling boston dynamics",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000100",
+      "record_index": 100,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - how to get good at business",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - how to get good at business",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000101",
+      "record_index": 101,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - why y combinator",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - why y combinator",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000102",
+      "record_index": 102,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - how important are patents",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - how important are patents",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000103",
+      "record_index": 103,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - challenges",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - challenges",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000104",
+      "record_index": 104,
+      "source_group": "how to start a hard tech startup with sam altman @ mit - why software",
+      "split_group": "how to start a hard tech startup with sam altman @ mit - why software",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000105",
+      "record_index": 105,
+      "source_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - <untitled chapter 1>",
+      "split_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - <untitled chapter 1>",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000106",
+      "record_index": 106,
+      "source_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - co-founder conflict too much relationship debt",
+      "split_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - co-founder conflict too much relationship debt",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000107",
+      "record_index": 107,
+      "source_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - investor = boss empower your investor to tell you what to do",
+      "split_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - investor = boss empower your investor to tell you what to do",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000108",
+      "record_index": 108,
+      "source_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - fake product market fit company building before product building",
+      "split_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - fake product market fit company building before product building",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000109",
+      "record_index": 109,
+      "source_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - ordinary vs extraordinary copying those around you and expecting success",
+      "split_group": "the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - ordinary vs extraordinary copying those around you and expecting success",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000110",
+      "record_index": 110,
+      "source_group": "lessons from working with 600+ yc startups | gustaf alströmer (y combinator, airbnb) - confidence vs. humility",
+      "split_group": "lessons from working with 600+ yc startups | gustaf alströmer (y combinator, airbnb) - confidence vs. humility",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000111",
+      "record_index": 111,
+      "source_group": "how to succeed with a startup - optimists!",
+      "split_group": "how to succeed with a startup - optimists!",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000112",
+      "record_index": 112,
+      "source_group": "how to succeed with a startup - one no vs one yes",
+      "split_group": "how to succeed with a startup - one no vs one yes",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000113",
+      "record_index": 113,
+      "source_group": "how to succeed with a startup - ‘i’ve got it’",
+      "split_group": "how to succeed with a startup - ‘i’ve got it’",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000114",
+      "record_index": 114,
+      "source_group": "how to succeed with a startup - distribution strategy",
+      "split_group": "how to succeed with a startup - distribution strategy",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000115",
+      "record_index": 115,
+      "source_group": "how to succeed with a startup - traits of best founders - frugality, focus, obsession, love",
+      "split_group": "how to succeed with a startup - traits of best founders - frugality, focus, obsession, love",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000116",
+      "record_index": 116,
+      "source_group": "how to succeed with a startup - platform shifts",
+      "split_group": "how to succeed with a startup - platform shifts",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000117",
+      "record_index": 117,
+      "source_group": "how to succeed with a startup - sensible business model",
+      "split_group": "how to succeed with a startup - sensible business model",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000118",
+      "record_index": 118,
+      "source_group": "how to succeed with a startup - ‘we’ll figure it out’",
+      "split_group": "how to succeed with a startup - ‘we’ll figure it out’",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000119",
+      "record_index": 119,
+      "source_group": "how to succeed with a startup - exponential growth in market",
+      "split_group": "how to succeed with a startup - exponential growth in market",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000120",
+      "record_index": 120,
+      "source_group": "how to succeed with a startup - competitive advantage",
+      "split_group": "how to succeed with a startup - competitive advantage",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000121",
+      "record_index": 121,
+      "source_group": "how to succeed with a startup - why startups win",
+      "split_group": "how to succeed with a startup - why startups win",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000122",
+      "record_index": 122,
+      "source_group": "how to succeed with a startup - action bias",
+      "split_group": "how to succeed with a startup - action bias",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000123",
+      "record_index": 123,
+      "source_group": "how to succeed with a startup - fast-changing markets",
+      "split_group": "how to succeed with a startup - fast-changing markets",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000124",
+      "record_index": 124,
+      "source_group": "how to succeed with a startup - ambitious vision",
+      "split_group": "how to succeed with a startup - ambitious vision",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000125",
+      "record_index": 125,
+      "source_group": "how to succeed with a startup - easy to understand",
+      "split_group": "how to succeed with a startup - easy to understand",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000126",
+      "record_index": 126,
+      "source_group": "how to succeed with a startup - real trends vs fake trends",
+      "split_group": "how to succeed with a startup - real trends vs fake trends",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000127",
+      "record_index": 127,
+      "source_group": "how to succeed with a startup - a product so good people tell friends",
+      "split_group": "how to succeed with a startup - a product so good people tell friends",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000128",
+      "record_index": 128,
+      "source_group": "how to succeed with a startup - introduction",
+      "split_group": "how to succeed with a startup - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000129",
+      "record_index": 129,
+      "source_group": "how to succeed with a startup - team (non-obvious insights)",
+      "split_group": "how to succeed with a startup - team (non-obvious insights)",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000130",
+      "record_index": 130,
+      "source_group": "how to succeed with a startup - momentum",
+      "split_group": "how to succeed with a startup - momentum",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000131",
+      "record_index": 131,
+      "source_group": "how to succeed with a startup - the blessing or inexperience",
+      "split_group": "how to succeed with a startup - the blessing or inexperience",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000132",
+      "record_index": 132,
+      "source_group": "how to succeed with a startup - idea generators",
+      "split_group": "how to succeed with a startup - idea generators",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000133",
+      "record_index": 133,
+      "source_group": "how to succeed with a startup - huge if it works",
+      "split_group": "how to succeed with a startup - huge if it works",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000134",
+      "record_index": 134,
+      "source_group": "how to succeed with a startup - confident and definite view of future (but flexible!)",
+      "split_group": "how to succeed with a startup - confident and definite view of future (but flexible!)",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000135",
+      "record_index": 135,
+      "source_group": "how to succeed with a startup - evangelical founder",
+      "split_group": "how to succeed with a startup - evangelical founder",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000136",
+      "record_index": 136,
+      "source_group": "how to succeed with a startup - hard startup vs easy startup",
+      "split_group": "how to succeed with a startup - hard startup vs easy startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000137",
+      "record_index": 137,
+      "source_group": "how to lead - no single archetype",
+      "split_group": "how to lead - no single archetype",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000138",
+      "record_index": 138,
+      "source_group": "how to lead - clear communication",
+      "split_group": "how to lead - clear communication",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000139",
+      "record_index": 139,
+      "source_group": "how to lead - personal integrity and commitment",
+      "split_group": "how to lead - personal integrity and commitment",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000140",
+      "record_index": 140,
+      "source_group": "how to lead - earning trust",
+      "split_group": "how to lead - earning trust",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000141",
+      "record_index": 141,
+      "source_group": "how to lead - introduction",
+      "split_group": "how to lead - introduction",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000142",
+      "record_index": 142,
+      "source_group": "how to lead - good judgement about people",
+      "split_group": "how to lead - good judgement about people",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000143",
+      "record_index": 143,
+      "source_group": "nine business models and the metrics investors want - user retention",
+      "split_group": "nine business models and the metrics investors want - user retention",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000144",
+      "record_index": 144,
+      "source_group": "nine business models and the metrics investors want - common mistakes",
+      "split_group": "nine business models and the metrics investors want - common mistakes",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000145",
+      "record_index": 145,
+      "source_group": "nine business models and the metrics investors want - subscription",
+      "split_group": "nine business models and the metrics investors want - subscription",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000146",
+      "record_index": 146,
+      "source_group": "nine business models and the metrics investors want - gross transaction volume",
+      "split_group": "nine business models and the metrics investors want - gross transaction volume",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000147",
+      "record_index": 147,
+      "source_group": "nine business models and the metrics investors want - reflect on your user behavior",
+      "split_group": "nine business models and the metrics investors want - reflect on your user behavior",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000148",
+      "record_index": 148,
+      "source_group": "nine business models and the metrics investors want - transactional businesses",
+      "split_group": "nine business models and the metrics investors want - transactional businesses",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000149",
+      "record_index": 149,
+      "source_group": "nine business models and the metrics investors want - changing y axis scale",
+      "split_group": "nine business models and the metrics investors want - changing y axis scale",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000150",
+      "record_index": 150,
+      "source_group": "nine business models and the metrics investors want - gross mrl churn",
+      "split_group": "nine business models and the metrics investors want - gross mrl churn",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000151",
+      "record_index": 151,
+      "source_group": "nine business models and the metrics investors want - ecommerce",
+      "split_group": "nine business models and the metrics investors want - ecommerce",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000152",
+      "record_index": 152,
+      "source_group": "nine business models and the metrics investors want - revenue churn",
+      "split_group": "nine business models and the metrics investors want - revenue churn",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000153",
+      "record_index": 153,
+      "source_group": "michael seibel - spec the ideas out and assign tasks",
+      "split_group": "michael seibel - spec the ideas out and assign tasks",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000154",
+      "record_index": 154,
+      "source_group": "michael seibel - pick the hards first",
+      "split_group": "michael seibel - pick the hards first",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000155",
+      "record_index": 155,
+      "source_group": "michael seibel - sort each into: easy, medium, or hard",
+      "split_group": "michael seibel - sort each into: easy, medium, or hard",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000156",
+      "record_index": 156,
+      "source_group": "michael seibel - decide on a release schedule",
+      "split_group": "michael seibel - decide on a release schedule",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000157",
+      "record_index": 157,
+      "source_group": "michael seibel - create a theme for the product cycle based on a kpi",
+      "split_group": "michael seibel - create a theme for the product cycle based on a kpi",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000158",
+      "record_index": 158,
+      "source_group": "michael seibel - have a process to get product out the door",
+      "split_group": "michael seibel - have a process to get product out the door",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000159",
+      "record_index": 159,
+      "source_group": "michael seibel - put someone in charge of product",
+      "split_group": "michael seibel - put someone in charge of product",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000160",
+      "record_index": 160,
+      "source_group": "michael seibel - testing",
+      "split_group": "michael seibel - testing",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000161",
+      "record_index": 161,
+      "source_group": "michael seibel - brainstorm new features, bugs, and tests",
+      "split_group": "michael seibel - brainstorm new features, bugs, and tests",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000162",
+      "record_index": 162,
+      "source_group": "michael seibel - product meeting",
+      "split_group": "michael seibel - product meeting",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000163",
+      "record_index": 163,
+      "source_group": "michael seibel - establish kpis",
+      "split_group": "michael seibel - establish kpis",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000164",
+      "record_index": 164,
+      "source_group": "sam altman on choosing projects, creating value, and finding purpose - poker",
+      "split_group": "sam altman on choosing projects, creating value, and finding purpose - poker",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000165",
+      "record_index": 165,
+      "source_group": "keys to successful co-founder relationships | startup school - technical co-founder vs. dev shops",
+      "split_group": "keys to successful co-founder relationships | startup school - technical co-founder vs. dev shops",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000166",
+      "record_index": 166,
+      "source_group": "all about pivoting - scoring ideas",
+      "split_group": "all about pivoting - scoring ideas",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000167",
+      "record_index": 167,
+      "source_group": "all about pivoting - the best time to pivot",
+      "split_group": "all about pivoting - the best time to pivot",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000168",
+      "record_index": 168,
+      "source_group": "all about pivoting - people wait too long to pivot",
+      "split_group": "all about pivoting - people wait too long to pivot",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000169",
+      "record_index": 169,
+      "source_group": "all about pivoting - good and bad reasons to pivot",
+      "split_group": "all about pivoting - good and bad reasons to pivot",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000170",
+      "record_index": 170,
+      "source_group": "all about pivoting - finding a better idea",
+      "split_group": "all about pivoting - finding a better idea",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000171",
+      "record_index": 171,
+      "source_group": "all about pivoting - introduction",
+      "split_group": "all about pivoting - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000172",
+      "record_index": 172,
+      "source_group": "all about pivoting - product⧸market fit",
+      "split_group": "all about pivoting - product⧸market fit",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000173",
+      "record_index": 173,
+      "source_group": "all about pivoting - conclusion",
+      "split_group": "all about pivoting - conclusion",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000174",
+      "record_index": 174,
+      "source_group": "all about pivoting - why pivot?",
+      "split_group": "all about pivoting - why pivot?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000175",
+      "record_index": 175,
+      "source_group": "all about pivoting - what is a \"pivot\"?",
+      "split_group": "all about pivoting - what is a \"pivot\"?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000176",
+      "record_index": 176,
+      "source_group": "how to build an mvp | startup school - stripe",
+      "split_group": "how to build an mvp | startup school - stripe",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000177",
+      "record_index": 177,
+      "source_group": "how to build an mvp | startup school - twitch",
+      "split_group": "how to build an mvp | startup school - twitch",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000178",
+      "record_index": 178,
+      "source_group": "how to build an mvp | startup school - examples - software mvp",
+      "split_group": "how to build an mvp | startup school - examples - software mvp",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000179",
+      "record_index": 179,
+      "source_group": "how to build an mvp | startup school - outro",
+      "split_group": "how to build an mvp | startup school - outro",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000180",
+      "record_index": 180,
+      "source_group": "how to build an mvp | startup school - airbnb",
+      "split_group": "how to build an mvp | startup school - airbnb",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000181",
+      "record_index": 181,
+      "source_group": "how to build an mvp | startup school - how to build an minimum viable product (mvp)?",
+      "split_group": "how to build an mvp | startup school - how to build an minimum viable product (mvp)?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000182",
+      "record_index": 182,
+      "source_group": "how to build an mvp | startup school - solving hair on fire problem",
+      "split_group": "how to build an mvp | startup school - solving hair on fire problem",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000183",
+      "record_index": 183,
+      "source_group": "how to build an mvp | startup school - pre-launch startup goals",
+      "split_group": "how to build an mvp | startup school - pre-launch startup goals",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000184",
+      "record_index": 184,
+      "source_group": "how to build an mvp | startup school - build an mvp quickly",
+      "split_group": "how to build an mvp | startup school - build an mvp quickly",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000185",
+      "record_index": 185,
+      "source_group": "how to build an mvp | startup school - founders biggest fear",
+      "split_group": "how to build an mvp | startup school - founders biggest fear",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000186",
+      "record_index": 186,
+      "source_group": "how to pitch your startup - example pitches",
+      "split_group": "how to pitch your startup - example pitches",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000187",
+      "record_index": 187,
+      "source_group": "how to pitch your startup - conclusion",
+      "split_group": "how to pitch your startup - conclusion",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000188",
+      "record_index": 188,
+      "source_group": "how to pitch your startup - be clear",
+      "split_group": "how to pitch your startup - be clear",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000189",
+      "record_index": 189,
+      "source_group": "how to pitch your startup - yc application",
+      "split_group": "how to pitch your startup - yc application",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000190",
+      "record_index": 190,
+      "source_group": "how to pitch your startup - introduction",
+      "split_group": "how to pitch your startup - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000191",
+      "record_index": 191,
+      "source_group": "how to get and evaluate startup ideas | startup school - finding a promising idea",
+      "split_group": "how to get and evaluate startup ideas | startup school - finding a promising idea",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000192",
+      "record_index": 192,
+      "source_group": "how to get and evaluate startup ideas | startup school - where does this advice come from?",
+      "split_group": "how to get and evaluate startup ideas | startup school - where does this advice come from?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000193",
+      "record_index": 193,
+      "source_group": "how to get and evaluate startup ideas | startup school - 10 key questions to ask about any startup idea",
+      "split_group": "how to get and evaluate startup ideas | startup school - 10 key questions to ask about any startup idea",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000194",
+      "record_index": 194,
+      "source_group": "how to get and evaluate startup ideas | startup school - how to come up with startup ideas",
+      "split_group": "how to get and evaluate startup ideas | startup school - how to come up with startup ideas",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000195",
+      "record_index": 195,
+      "source_group": "the best way to launch your startup | startup school - summary",
+      "split_group": "the best way to launch your startup | startup school - summary",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000196",
+      "record_index": 196,
+      "source_group": "the best way to launch your startup | startup school - when should i launch my startup?",
+      "split_group": "the best way to launch your startup | startup school - when should i launch my startup?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000197",
+      "record_index": 197,
+      "source_group": "the best way to launch your startup | startup school - launching your startup",
+      "split_group": "the best way to launch your startup | startup school - launching your startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000198",
+      "record_index": 198,
+      "source_group": "the best way to launch your startup | startup school - one sentence pitch",
+      "split_group": "the best way to launch your startup | startup school - one sentence pitch",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000199",
+      "record_index": 199,
+      "source_group": "the best way to launch your startup | startup school - how to create a short memorable description",
+      "split_group": "the best way to launch your startup | startup school - how to create a short memorable description",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000200",
+      "record_index": 200,
+      "source_group": "the best way to launch your startup | startup school - when is the x for y construction not too cliche?",
+      "split_group": "the best way to launch your startup | startup school - when is the x for y construction not too cliche?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000201",
+      "record_index": 201,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - business advice",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - business advice",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000202",
+      "record_index": 202,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - passion",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - passion",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000203",
+      "record_index": 203,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - know about competition",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - know about competition",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000204",
+      "record_index": 204,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - what causes startups to fail",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - what causes startups to fail",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000205",
+      "record_index": 205,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - extraordinary",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - extraordinary",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000206",
+      "record_index": 206,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - late application",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - late application",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000207",
+      "record_index": 207,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - the cold hard reality",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - the cold hard reality",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000208",
+      "record_index": 208,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - early decision",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - early decision",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000209",
+      "record_index": 209,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - hero worship",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - hero worship",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000210",
+      "record_index": 210,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - losing the faith",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - losing the faith",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000211",
+      "record_index": 211,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - investors",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - investors",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000212",
+      "record_index": 212,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - work at a startup",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - work at a startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000213",
+      "record_index": 213,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - introduction",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000214",
+      "record_index": 214,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - conclusion",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - conclusion",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000215",
+      "record_index": 215,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - where you get advice",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - where you get advice",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000216",
+      "record_index": 216,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - too much emphasis on ideas",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - too much emphasis on ideas",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000217",
+      "record_index": 217,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - your support system",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - your support system",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000218",
+      "record_index": 218,
+      "source_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - startup analogy",
+      "split_group": "michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - startup analogy",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000219",
+      "record_index": 219,
+      "source_group": "why should i start a startup? by michael seibel - how do you decide what type of person you are?",
+      "split_group": "why should i start a startup? by michael seibel - how do you decide what type of person you are?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000220",
+      "record_index": 220,
+      "source_group": "sam altman | how to get funded by y combinator - why y combinator",
+      "split_group": "sam altman | how to get funded by y combinator - why y combinator",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000221",
+      "record_index": 221,
+      "source_group": "sam altman | how to get funded by y combinator - silicon valley vs new york",
+      "split_group": "sam altman | how to get funded by y combinator - silicon valley vs new york",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000222",
+      "record_index": 222,
+      "source_group": "sam altman | how to get funded by y combinator - ambitious startups",
+      "split_group": "sam altman | how to get funded by y combinator - ambitious startups",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000223",
+      "record_index": 223,
+      "source_group": "sam altman | how to get funded by y combinator - introduction",
+      "split_group": "sam altman | how to get funded by y combinator - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000224",
+      "record_index": 224,
+      "source_group": "how to improve conversion rates - real-world examples",
+      "split_group": "how to improve conversion rates - real-world examples",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000225",
+      "record_index": 225,
+      "source_group": "how to improve conversion rates - the knowledge gap",
+      "split_group": "how to improve conversion rates - the knowledge gap",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000226",
+      "record_index": 226,
+      "source_group": "how to improve conversion rates - introduction",
+      "split_group": "how to improve conversion rates - introduction",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000227",
+      "record_index": 227,
+      "source_group": "opportunities and challenges in entrepreneurship | ceo of y combinator | michael seibel - <untitled chapter 1>",
+      "split_group": "opportunities and challenges in entrepreneurship | ceo of y combinator | michael seibel - <untitled chapter 1>",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000228",
+      "record_index": 228,
+      "source_group": "opportunities and challenges in entrepreneurship | ceo of y combinator | michael seibel - what has been some of your biggest struggles",
+      "split_group": "opportunities and challenges in entrepreneurship | ceo of y combinator | michael seibel - what has been some of your biggest struggles",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000229",
+      "record_index": 229,
+      "source_group": "opportunities and challenges in entrepreneurship | ceo of y combinator | michael seibel - the biggest reason right now why startups die",
+      "split_group": "opportunities and challenges in entrepreneurship | ceo of y combinator | michael seibel - the biggest reason right now why startups die",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000230",
+      "record_index": 230,
+      "source_group": "sam altman : how to build the future - <untitled chapter 1>",
+      "split_group": "sam altman : how to build the future - <untitled chapter 1>",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000231",
+      "record_index": 231,
+      "source_group": "sam altman : how to build the future - the trough of sorrow",
+      "split_group": "sam altman : how to build the future - the trough of sorrow",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000232",
+      "record_index": 232,
+      "source_group": "sam altman : how to build the future - have you noticed a change in what motivates you over the last say 10 or 12 years",
+      "split_group": "sam altman : how to build the future - have you noticed a change in what motivates you over the last say 10 or 12 years",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000233",
+      "record_index": 233,
+      "source_group": "how to apply and succeed at y combinator | startup school - what makes a successful interview at yc?",
+      "split_group": "how to apply and succeed at y combinator | startup school - what makes a successful interview at yc?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000234",
+      "record_index": 234,
+      "source_group": "how to apply and succeed at y combinator | startup school - being a yc founder is different than watching yc youtube videos",
+      "split_group": "how to apply and succeed at y combinator | startup school - being a yc founder is different than watching yc youtube videos",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000235",
+      "record_index": 235,
+      "source_group": "how to apply and succeed at y combinator | startup school - post interview feedback",
+      "split_group": "how to apply and succeed at y combinator | startup school - post interview feedback",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000236",
+      "record_index": 236,
+      "source_group": "how to apply and succeed at y combinator | startup school - intro",
+      "split_group": "how to apply and succeed at y combinator | startup school - intro",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000237",
+      "record_index": 237,
+      "source_group": "how to apply and succeed at y combinator | startup school - why it's worth applying to yc",
+      "split_group": "how to apply and succeed at y combinator | startup school - why it's worth applying to yc",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000238",
+      "record_index": 238,
+      "source_group": "how to apply and succeed at y combinator | startup school - what are your odds of getting an interview at yc?",
+      "split_group": "how to apply and succeed at y combinator | startup school - what are your odds of getting an interview at yc?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000239",
+      "record_index": 239,
+      "source_group": "how to apply and succeed at y combinator | startup school - creating luck",
+      "split_group": "how to apply and succeed at y combinator | startup school - creating luck",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000240",
+      "record_index": 240,
+      "source_group": "how to apply and succeed at y combinator | startup school - other reasons why people don't apply to yc",
+      "split_group": "how to apply and succeed at y combinator | startup school - other reasons why people don't apply to yc",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000241",
+      "record_index": 241,
+      "source_group": "how to apply and succeed at y combinator | startup school - yc's application tips",
+      "split_group": "how to apply and succeed at y combinator | startup school - yc's application tips",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000242",
+      "record_index": 242,
+      "source_group": "how to apply and succeed at y combinator | startup school - weird reasons not to apply to yc",
+      "split_group": "how to apply and succeed at y combinator | startup school - weird reasons not to apply to yc",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000243",
+      "record_index": 243,
+      "source_group": "how to apply and succeed at y combinator | startup school - outro",
+      "split_group": "how to apply and succeed at y combinator | startup school - outro",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000244",
+      "record_index": 244,
+      "source_group": "how to apply and succeed at y combinator | startup school - don't overthink",
+      "split_group": "how to apply and succeed at y combinator | startup school - don't overthink",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000245",
+      "record_index": 245,
+      "source_group": "building culture - culture drives behavior",
+      "split_group": "building culture - culture drives behavior",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000246",
+      "record_index": 246,
+      "source_group": "building culture - create a long-term vision",
+      "split_group": "building culture - create a long-term vision",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000247",
+      "record_index": 247,
+      "source_group": "building culture - list values; model behavior",
+      "split_group": "building culture - list values; model behavior",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000248",
+      "record_index": 248,
+      "source_group": "building culture - hiring process",
+      "split_group": "building culture - hiring process",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000249",
+      "record_index": 249,
+      "source_group": "building culture - introduction",
+      "split_group": "building culture - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000250",
+      "record_index": 250,
+      "source_group": "building culture - be proud of the problem you're solving",
+      "split_group": "building culture - be proud of the problem you're solving",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000251",
+      "record_index": 251,
+      "source_group": "building culture - discuss diversity",
+      "split_group": "building culture - discuss diversity",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000252",
+      "record_index": 252,
+      "source_group": "building culture - conclusion",
+      "split_group": "building culture - conclusion",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000253",
+      "record_index": 253,
+      "source_group": "building culture - align culture with customer",
+      "split_group": "building culture - align culture with customer",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000254",
+      "record_index": 254,
+      "source_group": "building culture - why think about culture now?",
+      "split_group": "building culture - why think about culture now?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000255",
+      "record_index": 255,
+      "source_group": "how to talk to users - best founders maintain a direct connection to users",
+      "split_group": "how to talk to users - best founders maintain a direct connection to users",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000256",
+      "record_index": 256,
+      "source_group": "how to talk to users - the mom test book - three common errors when conducting user interviews",
+      "split_group": "how to talk to users - the mom test book - three common errors when conducting user interviews",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000257",
+      "record_index": 257,
+      "source_group": "how to talk to users - 3.1. launched stage – superhuman product-market fit engine",
+      "split_group": "how to talk to users - 3.1. launched stage – superhuman product-market fit engine",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000258",
+      "record_index": 258,
+      "source_group": "how to talk to users - 2. talk specifics, not hypotheticals",
+      "split_group": "how to talk to users - 2. talk specifics, not hypotheticals",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000259",
+      "record_index": 259,
+      "source_group": "how to talk to users - 2. when is the last time you encountered this problem?",
+      "split_group": "how to talk to users - 2. when is the last time you encountered this problem?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000260",
+      "record_index": 260,
+      "source_group": "how to talk to users - conclusion",
+      "split_group": "how to talk to users - conclusion",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000261",
+      "record_index": 261,
+      "source_group": "how to talk to users - 3. listen, don’t talk",
+      "split_group": "how to talk to users - 3. listen, don’t talk",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000262",
+      "record_index": 262,
+      "source_group": "how to talk to users - five great questions that everyone can ask during their early customer interviews",
+      "split_group": "how to talk to users - five great questions that everyone can ask during their early customer interviews",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000263",
+      "record_index": 263,
+      "source_group": "how to talk to users - 3. why was this hard?",
+      "split_group": "how to talk to users - 3. why was this hard?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000264",
+      "record_index": 264,
+      "source_group": "how to talk to users - 2.2. prototype stage – framework to identify your best first customer",
+      "split_group": "how to talk to users - 2.2. prototype stage – framework to identify your best first customer",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000265",
+      "record_index": 265,
+      "source_group": "how to talk to users - 3.2 launched stage – tips",
+      "split_group": "how to talk to users - 3.2 launched stage – tips",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000266",
+      "record_index": 266,
+      "source_group": "how to talk to users - three critical phases to a early-stage company – talking to users is extremely beneficial",
+      "split_group": "how to talk to users - three critical phases to a early-stage company – talking to users is extremely beneficial",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000267",
+      "record_index": 267,
+      "source_group": "how to talk to users - 1. what is the hardest part about [doing this thing]?",
+      "split_group": "how to talk to users - 1. what is the hardest part about [doing this thing]?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000268",
+      "record_index": 268,
+      "source_group": "how to talk to users - introduction",
+      "split_group": "how to talk to users - introduction",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000269",
+      "record_index": 269,
+      "source_group": "how to talk to users - 2.1. prototype stage - identify your best first customer",
+      "split_group": "how to talk to users - 2.1. prototype stage - identify your best first customer",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000270",
+      "record_index": 270,
+      "source_group": "how to talk to users - write code and talk to users",
+      "split_group": "how to talk to users - write code and talk to users",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000271",
+      "record_index": 271,
+      "source_group": "how to talk to users - 1. talk about their life, not your idea",
+      "split_group": "how to talk to users - 1. talk about their life, not your idea",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000272",
+      "record_index": 272,
+      "source_group": "how to talk to users - 5. what don’t you love about the solution you already tried?",
+      "split_group": "how to talk to users - 5. what don’t you love about the solution you already tried?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000273",
+      "record_index": 273,
+      "source_group": "how to talk to users - 1.2. idea stage – tips",
+      "split_group": "how to talk to users - 1.2. idea stage – tips",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000274",
+      "record_index": 274,
+      "source_group": "how to talk to users - 4. what, if anything, have you done to solve this problem?",
+      "split_group": "how to talk to users - 4. what, if anything, have you done to solve this problem?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000275",
+      "record_index": 275,
+      "source_group": "how to find product market fit - building a brand",
+      "split_group": "how to find product market fit - building a brand",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000276",
+      "record_index": 276,
+      "source_group": "how to find product market fit - scaling the team",
+      "split_group": "how to find product market fit - scaling the team",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000277",
+      "record_index": 277,
+      "source_group": "how to find product market fit - metrics",
+      "split_group": "how to find product market fit - metrics",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000278",
+      "record_index": 278,
+      "source_group": "how to find product market fit - running out of money",
+      "split_group": "how to find product market fit - running out of money",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000279",
+      "record_index": 279,
+      "source_group": "how to find product market fit - pricing",
+      "split_group": "how to find product market fit - pricing",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000280",
+      "record_index": 280,
+      "source_group": "how to find product market fit - motivation",
+      "split_group": "how to find product market fit - motivation",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000281",
+      "record_index": 281,
+      "source_group": "how to find product market fit - wrap up",
+      "split_group": "how to find product market fit - wrap up",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000282",
+      "record_index": 282,
+      "source_group": "how to find product market fit - beyond product market fit",
+      "split_group": "how to find product market fit - beyond product market fit",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000283",
+      "record_index": 283,
+      "source_group": "how to find product market fit - prioritize",
+      "split_group": "how to find product market fit - prioritize",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000284",
+      "record_index": 284,
+      "source_group": "how to find product market fit - discontinuous improvement",
+      "split_group": "how to find product market fit - discontinuous improvement",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000285",
+      "record_index": 285,
+      "source_group": "how to find product market fit - rapid prototyping and user testing",
+      "split_group": "how to find product market fit - rapid prototyping and user testing",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000286",
+      "record_index": 286,
+      "source_group": "how to find product market fit - building a remarkable product",
+      "split_group": "how to find product market fit - building a remarkable product",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000287",
+      "record_index": 287,
+      "source_group": "how to find product market fit - list of steps",
+      "split_group": "how to find product market fit - list of steps",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000288",
+      "record_index": 288,
+      "source_group": "how to find product market fit - key kpi",
+      "split_group": "how to find product market fit - key kpi",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000289",
+      "record_index": 289,
+      "source_group": "how to find product market fit - when should we launch",
+      "split_group": "how to find product market fit - when should we launch",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000290",
+      "record_index": 290,
+      "source_group": "how to find product market fit - testing a solution with customers",
+      "split_group": "how to find product market fit - testing a solution with customers",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000291",
+      "record_index": 291,
+      "source_group": "how to find product market fit - how does it feel",
+      "split_group": "how to find product market fit - how does it feel",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000292",
+      "record_index": 292,
+      "source_group": "how to find product market fit - product market fit",
+      "split_group": "how to find product market fit - product market fit",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000293",
+      "record_index": 293,
+      "source_group": "how to find product market fit - metrics not included",
+      "split_group": "how to find product market fit - metrics not included",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000294",
+      "record_index": 294,
+      "source_group": "how to find product market fit - ux testing sessions",
+      "split_group": "how to find product market fit - ux testing sessions",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000295",
+      "record_index": 295,
+      "source_group": "how to find product market fit - listen to customers",
+      "split_group": "how to find product market fit - listen to customers",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000296",
+      "record_index": 296,
+      "source_group": "sept. 23, 1997",
+      "split_group": "sept. 23, 1997",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000297",
+      "record_index": 297,
+      "source_group": "modern startup funding - preferred stock",
+      "split_group": "modern startup funding - preferred stock",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000298",
+      "record_index": 298,
+      "source_group": "modern startup funding - modern earlystage financing",
+      "split_group": "modern startup funding - modern earlystage financing",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000299",
+      "record_index": 299,
+      "source_group": "modern startup funding - the safe",
+      "split_group": "modern startup funding - the safe",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000300",
+      "record_index": 300,
+      "source_group": "modern startup funding - convertible securities",
+      "split_group": "modern startup funding - convertible securities",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000301",
+      "record_index": 301,
+      "source_group": "modern startup funding - what is a corporation",
+      "split_group": "modern startup funding - what is a corporation",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000302",
+      "record_index": 302,
+      "source_group": "modern startup funding - intro",
+      "split_group": "modern startup funding - intro",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000303",
+      "record_index": 303,
+      "source_group": "modern startup funding - debt",
+      "split_group": "modern startup funding - debt",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000304",
+      "record_index": 304,
+      "source_group": "modern startup funding - series a financing",
+      "split_group": "modern startup funding - series a financing",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000305",
+      "record_index": 305,
+      "source_group": "modern startup funding - when do priced rounds happen",
+      "split_group": "modern startup funding - when do priced rounds happen",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000306",
+      "record_index": 306,
+      "source_group": "modern startup funding - bridge financing",
+      "split_group": "modern startup funding - bridge financing",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000307",
+      "record_index": 307,
+      "source_group": "modern startup funding - safe",
+      "split_group": "modern startup funding - safe",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000308",
+      "record_index": 308,
+      "source_group": "modern startup funding - what hasnt changed",
+      "split_group": "modern startup funding - what hasnt changed",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000309",
+      "record_index": 309,
+      "source_group": "modern startup funding - convertiblepromissory notes",
+      "split_group": "modern startup funding - convertiblepromissory notes",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000310",
+      "record_index": 310,
+      "source_group": "modern startup funding - structure",
+      "split_group": "modern startup funding - structure",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000311",
+      "record_index": 311,
+      "source_group": "modern startup funding - summary",
+      "split_group": "modern startup funding - summary",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000312",
+      "record_index": 312,
+      "source_group": "advice for hard-tech and biotech founders - astranis - start with a proof of concept",
+      "split_group": "advice for hard-tech and biotech founders - astranis - start with a proof of concept",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000313",
+      "record_index": 313,
+      "source_group": "advice for hard-tech and biotech founders - boom - do things that don't cost money",
+      "split_group": "advice for hard-tech and biotech founders - boom - do things that don't cost money",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000314",
+      "record_index": 314,
+      "source_group": "advice for hard-tech and biotech founders - story about boom",
+      "split_group": "advice for hard-tech and biotech founders - story about boom",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000315",
+      "record_index": 315,
+      "source_group": "advice for hard-tech and biotech founders - solugen - start small",
+      "split_group": "advice for hard-tech and biotech founders - solugen - start small",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000316",
+      "record_index": 316,
+      "source_group": "advice for hard-tech and biotech founders - notable labs - bootstrap with a service",
+      "split_group": "advice for hard-tech and biotech founders - notable labs - bootstrap with a service",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000317",
+      "record_index": 317,
+      "source_group": "advice for hard-tech and biotech founders - airx - launch a simplified version",
+      "split_group": "advice for hard-tech and biotech founders - airx - launch a simplified version",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000318",
+      "record_index": 318,
+      "source_group": "advice for hard-tech and biotech founders - ginkgo bioworks - sell it before you make it",
+      "split_group": "advice for hard-tech and biotech founders - ginkgo bioworks - sell it before you make it",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000319",
+      "record_index": 319,
+      "source_group": "advice for hard-tech and biotech founders - two biggest problems specific to hard-tech",
+      "split_group": "advice for hard-tech and biotech founders - two biggest problems specific to hard-tech",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000320",
+      "record_index": 320,
+      "source_group": "advice for hard-tech and biotech founders - why start a hard-tech company?",
+      "split_group": "advice for hard-tech and biotech founders - why start a hard-tech company?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000321",
+      "record_index": 321,
+      "source_group": "advice for hard-tech and biotech founders - advice about lois",
+      "split_group": "advice for hard-tech and biotech founders - advice about lois",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000322",
+      "record_index": 322,
+      "source_group": "advice for hard-tech and biotech founders - letter of intent (loi)",
+      "split_group": "advice for hard-tech and biotech founders - letter of intent (loi)",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000323",
+      "record_index": 323,
+      "source_group": "advice for hard-tech and biotech founders - what is a hard tech company?",
+      "split_group": "advice for hard-tech and biotech founders - what is a hard tech company?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000324",
+      "record_index": 324,
+      "source_group": "advice for hard-tech and biotech founders - pre sales",
+      "split_group": "advice for hard-tech and biotech founders - pre sales",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000325",
+      "record_index": 325,
+      "source_group": "advice for hard-tech and biotech founders - market vs technical risk",
+      "split_group": "advice for hard-tech and biotech founders - market vs technical risk",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000326",
+      "record_index": 326,
+      "source_group": "advice for hard-tech and biotech founders - hard-tech and biotech - big part of yc",
+      "split_group": "advice for hard-tech and biotech founders - hard-tech and biotech - big part of yc",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000327",
+      "record_index": 327,
+      "source_group": "advice for hard-tech and biotech founders - how much of yc's advice applies to hard-tech founders?",
+      "split_group": "advice for hard-tech and biotech founders - how much of yc's advice applies to hard-tech founders?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000328",
+      "record_index": 328,
+      "source_group": "advice for hard-tech and biotech founders - a better fundraising plan",
+      "split_group": "advice for hard-tech and biotech founders - a better fundraising plan",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000329",
+      "record_index": 329,
+      "source_group": "advice for hard-tech and biotech founders - outline",
+      "split_group": "advice for hard-tech and biotech founders - outline",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000330",
+      "record_index": 330,
+      "source_group": "advice for hard-tech and biotech founders - fundraising for hard-tech and biotech companies",
+      "split_group": "advice for hard-tech and biotech founders - fundraising for hard-tech and biotech companies",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000331",
+      "record_index": 331,
+      "source_group": "advice for hard-tech and biotech founders - sales",
+      "split_group": "advice for hard-tech and biotech founders - sales",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000332",
+      "record_index": 332,
+      "source_group": "advice for hard-tech and biotech founders - introduction",
+      "split_group": "advice for hard-tech and biotech founders - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000333",
+      "record_index": 333,
+      "source_group": "advice for hard-tech and biotech founders - heavy mvp",
+      "split_group": "advice for hard-tech and biotech founders - heavy mvp",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000334",
+      "record_index": 334,
+      "source_group": "advice for hard-tech and biotech founders - q&a",
+      "split_group": "advice for hard-tech and biotech founders - q&a",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000335",
+      "record_index": 335,
+      "source_group": "advice for hard-tech and biotech founders - how do you prove people will want your product if it is not built yet?",
+      "split_group": "advice for hard-tech and biotech founders - how do you prove people will want your product if it is not built yet?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000336",
+      "record_index": 336,
+      "source_group": "advice for hard-tech and biotech founders - find founder and early employees for hard-tech companies",
+      "split_group": "advice for hard-tech and biotech founders - find founder and early employees for hard-tech companies",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000337",
+      "record_index": 337,
+      "source_group": "advice for hard-tech and biotech founders - startup school",
+      "split_group": "advice for hard-tech and biotech founders - startup school",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000338",
+      "record_index": 338,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - why now",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - why now",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000339",
+      "record_index": 339,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - flexibility",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - flexibility",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000340",
+      "record_index": 340,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - when this might be true",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - when this might be true",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000341",
+      "record_index": 341,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - metrics",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - metrics",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000342",
+      "record_index": 342,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - organic growth",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - organic growth",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000343",
+      "record_index": 343,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - great idea",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - great idea",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000344",
+      "record_index": 344,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - sound good",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - sound good",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000345",
+      "record_index": 345,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - manual",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - manual",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000346",
+      "record_index": 346,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - wait",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - wait",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000347",
+      "record_index": 347,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - building a great product",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - building a great product",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000348",
+      "record_index": 348,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - stress",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - stress",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000349",
+      "record_index": 349,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - introduction",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000350",
+      "record_index": 350,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - your job",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - your job",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000351",
+      "record_index": 351,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - the big one",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - the big one",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000352",
+      "record_index": 352,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - why start a startup",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - why start a startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000353",
+      "record_index": 353,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - simple",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - simple",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000354",
+      "record_index": 354,
+      "source_group": "how to start a startup (sam altman, dustin moskovitz) - narrative",
+      "split_group": "how to start a startup (sam altman, dustin moskovitz) - narrative",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000355",
+      "record_index": 355,
+      "source_group": "how to set kpis and goals - the two best primary metrics",
+      "split_group": "how to set kpis and goals - the two best primary metrics",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000356",
+      "record_index": 356,
+      "source_group": "how to set kpis and goals - why do kpis matter?",
+      "split_group": "how to set kpis and goals - why do kpis matter?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000357",
+      "record_index": 357,
+      "source_group": "how to set kpis and goals - setting metric-based goals",
+      "split_group": "how to set kpis and goals - setting metric-based goals",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000358",
+      "record_index": 358,
+      "source_group": "how to set kpis and goals - what is a key performance indicator (kpi)?",
+      "split_group": "how to set kpis and goals - what is a key performance indicator (kpi)?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000359",
+      "record_index": 359,
+      "source_group": "how to set kpis and goals - tracking progress",
+      "split_group": "how to set kpis and goals - tracking progress",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000360",
+      "record_index": 360,
+      "source_group": "how to set kpis and goals - how fast should i grow?",
+      "split_group": "how to set kpis and goals - how fast should i grow?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000361",
+      "record_index": 361,
+      "source_group": "how to set kpis and goals - setting your primary metric",
+      "split_group": "how to set kpis and goals - setting your primary metric",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000362",
+      "record_index": 362,
+      "source_group": "how to set kpis and goals - guidelines for defining a goal",
+      "split_group": "how to set kpis and goals - guidelines for defining a goal",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000363",
+      "record_index": 363,
+      "source_group": "how to set kpis and goals - what does success look like for you?",
+      "split_group": "how to set kpis and goals - what does success look like for you?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000364",
+      "record_index": 364,
+      "source_group": "how to set kpis and goals - using the startup school weekly update",
+      "split_group": "how to set kpis and goals - using the startup school weekly update",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000365",
+      "record_index": 365,
+      "source_group": "how to set kpis and goals - secondary metrics",
+      "split_group": "how to set kpis and goals - secondary metrics",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000366",
+      "record_index": 366,
+      "source_group": "how to set kpis and goals - kpis for bio and hardtech businesses",
+      "split_group": "how to set kpis and goals - kpis for bio and hardtech businesses",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000367",
+      "record_index": 367,
+      "source_group": "how to set kpis and goals - how to pick a goal",
+      "split_group": "how to set kpis and goals - how to pick a goal",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000368",
+      "record_index": 368,
+      "source_group": "how to set kpis and goals - leveraging your primary goal",
+      "split_group": "how to set kpis and goals - leveraging your primary goal",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000369",
+      "record_index": 369,
+      "source_group": "how to set kpis and goals - what are the right kpis to set?",
+      "split_group": "how to set kpis and goals - what are the right kpis to set?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000370",
+      "record_index": 370,
+      "source_group": "how to set kpis and goals - when should you consider active users as a metric?",
+      "split_group": "how to set kpis and goals - when should you consider active users as a metric?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000371",
+      "record_index": 371,
+      "source_group": "50 entrepreneurs share priceless advice - 4) michael dell - dell",
+      "split_group": "50 entrepreneurs share priceless advice - 4) michael dell - dell",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000372",
+      "record_index": 372,
+      "source_group": "50 entrepreneurs share priceless advice - 27) elon musk - tesla, spacex",
+      "split_group": "50 entrepreneurs share priceless advice - 27) elon musk - tesla, spacex",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000373",
+      "record_index": 373,
+      "source_group": "50 entrepreneurs share priceless advice - 21) reid hoffman - linkedin",
+      "split_group": "50 entrepreneurs share priceless advice - 21) reid hoffman - linkedin",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000374",
+      "record_index": 374,
+      "source_group": "50 entrepreneurs share priceless advice - 12) guy kawasaki - apple",
+      "split_group": "50 entrepreneurs share priceless advice - 12) guy kawasaki - apple",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000375",
+      "record_index": 375,
+      "source_group": "50 entrepreneurs share priceless advice - 5) sergey brin - google",
+      "split_group": "50 entrepreneurs share priceless advice - 5) sergey brin - google",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000376",
+      "record_index": 376,
+      "source_group": "50 entrepreneurs share priceless advice - 37) palmer luckey - oculus rift",
+      "split_group": "50 entrepreneurs share priceless advice - 37) palmer luckey - oculus rift",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000377",
+      "record_index": 377,
+      "source_group": "50 entrepreneurs share priceless advice - 32) eric ries - the lean startup",
+      "split_group": "50 entrepreneurs share priceless advice - 32) eric ries - the lean startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000378",
+      "record_index": 378,
+      "source_group": "50 entrepreneurs share priceless advice - 30) paul graham - y combinator",
+      "split_group": "50 entrepreneurs share priceless advice - 30) paul graham - y combinator",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000379",
+      "record_index": 379,
+      "source_group": "50 entrepreneurs share priceless advice - 20) evan williams - blogger, twitter, medium",
+      "split_group": "50 entrepreneurs share priceless advice - 20) evan williams - blogger, twitter, medium",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000380",
+      "record_index": 380,
+      "source_group": "50 entrepreneurs share priceless advice - 13) steve wozniak - apple",
+      "split_group": "50 entrepreneurs share priceless advice - 13) steve wozniak - apple",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000381",
+      "record_index": 381,
+      "source_group": "50 entrepreneurs share priceless advice - 24) drew houston - dropbox",
+      "split_group": "50 entrepreneurs share priceless advice - 24) drew houston - dropbox",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000382",
+      "record_index": 382,
+      "source_group": "50 entrepreneurs share priceless advice - 10) james altucher - 'choose yourself",
+      "split_group": "50 entrepreneurs share priceless advice - 10) james altucher - 'choose yourself",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000383",
+      "record_index": 383,
+      "source_group": "50 entrepreneurs share priceless advice - 33) leah busque - taskrabbit",
+      "split_group": "50 entrepreneurs share priceless advice - 33) leah busque - taskrabbit",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000384",
+      "record_index": 384,
+      "source_group": "50 entrepreneurs share priceless advice - 7) gary vaynerchuk - wine library",
+      "split_group": "50 entrepreneurs share priceless advice - 7) gary vaynerchuk - wine library",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000385",
+      "record_index": 385,
+      "source_group": "50 entrepreneurs share priceless advice - 15) sam altman - loopt",
+      "split_group": "50 entrepreneurs share priceless advice - 15) sam altman - loopt",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000386",
+      "record_index": 386,
+      "source_group": "50 entrepreneurs share priceless advice - 11) robert greene - 'mastery",
+      "split_group": "50 entrepreneurs share priceless advice - 11) robert greene - 'mastery",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000387",
+      "record_index": 387,
+      "source_group": "50 entrepreneurs share priceless advice - 48) dustin moskovitz - facebook",
+      "split_group": "50 entrepreneurs share priceless advice - 48) dustin moskovitz - facebook",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000388",
+      "record_index": 388,
+      "source_group": "50 entrepreneurs share priceless advice - 18) simon sinek - 'start with why",
+      "split_group": "50 entrepreneurs share priceless advice - 18) simon sinek - 'start with why",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000389",
+      "record_index": 389,
+      "source_group": "50 entrepreneurs share priceless advice - 3) pierre omidyar - ebay",
+      "split_group": "50 entrepreneurs share priceless advice - 3) pierre omidyar - ebay",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000390",
+      "record_index": 390,
+      "source_group": "50 entrepreneurs share priceless advice - 35) alexis ohanian - reddit, hipmunk",
+      "split_group": "50 entrepreneurs share priceless advice - 35) alexis ohanian - reddit, hipmunk",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000391",
+      "record_index": 391,
+      "source_group": "50 entrepreneurs share priceless advice - 23) kevin systrom - instagram",
+      "split_group": "50 entrepreneurs share priceless advice - 23) kevin systrom - instagram",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000392",
+      "record_index": 392,
+      "source_group": "50 entrepreneurs share priceless advice - 6) biz stone - twitter",
+      "split_group": "50 entrepreneurs share priceless advice - 6) biz stone - twitter",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000393",
+      "record_index": 393,
+      "source_group": "50 entrepreneurs share priceless advice - 38) kamal ravikant - angellist",
+      "split_group": "50 entrepreneurs share priceless advice - 38) kamal ravikant - angellist",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000394",
+      "record_index": 394,
+      "source_group": "50 entrepreneurs share priceless advice - 28) alan schaaf - imgur",
+      "split_group": "50 entrepreneurs share priceless advice - 28) alan schaaf - imgur",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000395",
+      "record_index": 395,
+      "source_group": "50 entrepreneurs share priceless advice - 44) justin kan - justin.tv",
+      "split_group": "50 entrepreneurs share priceless advice - 44) justin kan - justin.tv",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000396",
+      "record_index": 396,
+      "source_group": "50 entrepreneurs share priceless advice - 19) seth godin - marketing guru",
+      "split_group": "50 entrepreneurs share priceless advice - 19) seth godin - marketing guru",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000397",
+      "record_index": 397,
+      "source_group": "50 entrepreneurs share priceless advice - 34) anthony casalena - squarespace",
+      "split_group": "50 entrepreneurs share priceless advice - 34) anthony casalena - squarespace",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000398",
+      "record_index": 398,
+      "source_group": "50 entrepreneurs share priceless advice - 8) daniel ek - spotify",
+      "split_group": "50 entrepreneurs share priceless advice - 8) daniel ek - spotify",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000399",
+      "record_index": 399,
+      "source_group": "50 entrepreneurs share priceless advice - 17) danae ringelmann -indiegogo",
+      "split_group": "50 entrepreneurs share priceless advice - 17) danae ringelmann -indiegogo",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000400",
+      "record_index": 400,
+      "source_group": "50 entrepreneurs share priceless advice - 9) kevin rose - digg, tiiny",
+      "split_group": "50 entrepreneurs share priceless advice - 9) kevin rose - digg, tiiny",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000401",
+      "record_index": 401,
+      "source_group": "50 entrepreneurs share priceless advice - 31) dennis crowley - foursquare",
+      "split_group": "50 entrepreneurs share priceless advice - 31) dennis crowley - foursquare",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000402",
+      "record_index": 402,
+      "source_group": "50 entrepreneurs share priceless advice - 25) brian chesky - airbnb",
+      "split_group": "50 entrepreneurs share priceless advice - 25) brian chesky - airbnb",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000403",
+      "record_index": 403,
+      "source_group": "50 entrepreneurs share priceless advice - 39) ben silbermann - pinterest",
+      "split_group": "50 entrepreneurs share priceless advice - 39) ben silbermann - pinterest",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000404",
+      "record_index": 404,
+      "source_group": "50 entrepreneurs share priceless advice - 36) jason fried, basecamp",
+      "split_group": "50 entrepreneurs share priceless advice - 36) jason fried, basecamp",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000405",
+      "record_index": 405,
+      "source_group": "50 entrepreneurs share priceless advice - 49) tim ferriss - 4 hour work week",
+      "split_group": "50 entrepreneurs share priceless advice - 49) tim ferriss - 4 hour work week",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000406",
+      "record_index": 406,
+      "source_group": "50 entrepreneurs share priceless advice - 14) mark cuban - broadcast",
+      "split_group": "50 entrepreneurs share priceless advice - 14) mark cuban - broadcast",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000407",
+      "record_index": 407,
+      "source_group": "50 entrepreneurs share priceless advice - 22) jack dorsey - twitter, square",
+      "split_group": "50 entrepreneurs share priceless advice - 22) jack dorsey - twitter, square",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000408",
+      "record_index": 408,
+      "source_group": "50 entrepreneurs share priceless advice - 41) andrew mason - groupon",
+      "split_group": "50 entrepreneurs share priceless advice - 41) andrew mason - groupon",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000409",
+      "record_index": 409,
+      "source_group": "50 entrepreneurs share priceless advice - 26) peter thiel - paypal",
+      "split_group": "50 entrepreneurs share priceless advice - 26) peter thiel - paypal",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000410",
+      "record_index": 410,
+      "source_group": "50 entrepreneurs share priceless advice - 1) jeff bezos - amazon",
+      "split_group": "50 entrepreneurs share priceless advice - 1) jeff bezos - amazon",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000411",
+      "record_index": 411,
+      "source_group": "50 entrepreneurs share priceless advice - 50) emmett shear - twitch",
+      "split_group": "50 entrepreneurs share priceless advice - 50) emmett shear - twitch",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000412",
+      "record_index": 412,
+      "source_group": "50 entrepreneurs share priceless advice - 42) richard branson - virgin",
+      "split_group": "50 entrepreneurs share priceless advice - 42) richard branson - virgin",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000413",
+      "record_index": 413,
+      "source_group": "50 entrepreneurs share priceless advice - 40) tony hsieh - zappos",
+      "split_group": "50 entrepreneurs share priceless advice - 40) tony hsieh - zappos",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000414",
+      "record_index": 414,
+      "source_group": "50 entrepreneurs share priceless advice - 29) chris sacca - baller investor",
+      "split_group": "50 entrepreneurs share priceless advice - 29) chris sacca - baller investor",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000415",
+      "record_index": 415,
+      "source_group": "50 entrepreneurs share priceless advice - 2) steve jobs - apple",
+      "split_group": "50 entrepreneurs share priceless advice - 2) steve jobs - apple",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000416",
+      "record_index": 416,
+      "source_group": "50 entrepreneurs share priceless advice - 45) jessica livingston - y combinator",
+      "split_group": "50 entrepreneurs share priceless advice - 45) jessica livingston - y combinator",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000417",
+      "record_index": 417,
+      "source_group": "50 entrepreneurs share priceless advice - 43) andrew ljung - soundcloud",
+      "split_group": "50 entrepreneurs share priceless advice - 43) andrew ljung - soundcloud",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000418",
+      "record_index": 418,
+      "source_group": "50 entrepreneurs share priceless advice - 46) mark zuckerberg - facebook",
+      "split_group": "50 entrepreneurs share priceless advice - 46) mark zuckerberg - facebook",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000419",
+      "record_index": 419,
+      "source_group": "50 entrepreneurs share priceless advice - 16) tony fadell - nest",
+      "split_group": "50 entrepreneurs share priceless advice - 16) tony fadell - nest",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000420",
+      "record_index": 420,
+      "source_group": "startup school q&a week 1 - <untitled chapter 1>",
+      "split_group": "startup school q&a week 1 - <untitled chapter 1>",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000421",
+      "record_index": 421,
+      "source_group": "tips for technical startup founders | startup school - choose the tech stack that makes sense for your startup",
+      "split_group": "tips for technical startup founders | startup school - choose the tech stack that makes sense for your startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000422",
+      "record_index": 422,
+      "source_group": "tips for technical startup founders | startup school - how the role evolved from ideating to hiring",
+      "split_group": "tips for technical startup founders | startup school - how the role evolved from ideating to hiring",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000423",
+      "record_index": 423,
+      "source_group": "tips for technical startup founders | startup school - when you launch: the right way to build tech",
+      "split_group": "tips for technical startup founders | startup school - when you launch: the right way to build tech",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000424",
+      "record_index": 424,
+      "source_group": "tips for technical startup founders | startup school - outro",
+      "split_group": "tips for technical startup founders | startup school - outro",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000425",
+      "record_index": 425,
+      "source_group": "tips for technical startup founders | startup school - build an mvp: the startup process",
+      "split_group": "tips for technical startup founders | startup school - build an mvp: the startup process",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000426",
+      "record_index": 426,
+      "source_group": "tips for technical startup founders | startup school - what happens in the launch stage?",
+      "split_group": "tips for technical startup founders | startup school - what happens in the launch stage?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000427",
+      "record_index": 427,
+      "source_group": "tips for technical startup founders | startup school - principles for building your mvp",
+      "split_group": "tips for technical startup founders | startup school - principles for building your mvp",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000428",
+      "record_index": 428,
+      "source_group": "tips for technical startup founders | startup school - summary",
+      "split_group": "tips for technical startup founders | startup school - summary",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000429",
+      "record_index": 429,
+      "source_group": "tips for technical startup founders | startup school - what does a technical founder do?",
+      "split_group": "tips for technical startup founders | startup school - what does a technical founder do?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000430",
+      "record_index": 430,
+      "source_group": "managing startup finances - undervaluing expenses",
+      "split_group": "managing startup finances - undervaluing expenses",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000431",
+      "record_index": 431,
+      "source_group": "managing startup finances - introduction",
+      "split_group": "managing startup finances - introduction",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000432",
+      "record_index": 432,
+      "source_group": "the real product market fit by michael seibel - socialcam didn’t hit product market fit",
+      "split_group": "the real product market fit by michael seibel - socialcam didn’t hit product market fit",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000433",
+      "record_index": 433,
+      "source_group": "the real product market fit by michael seibel - building a successful company is not a single variable problem",
+      "split_group": "the real product market fit by michael seibel - building a successful company is not a single variable problem",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000434",
+      "record_index": 434,
+      "source_group": "the real product market fit by michael seibel - the real product market fit",
+      "split_group": "the real product market fit by michael seibel - the real product market fit",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000435",
+      "record_index": 435,
+      "source_group": "the real product market fit by michael seibel - some companies take a long time",
+      "split_group": "the real product market fit by michael seibel - some companies take a long time",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000436",
+      "record_index": 436,
+      "source_group": "how startup fundraising works | startup school - i need a fancy network to raise money",
+      "split_group": "how startup fundraising works | startup school - i need a fancy network to raise money",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000437",
+      "record_index": 437,
+      "source_group": "how startup fundraising works | startup school - i am going to lose control of my company",
+      "split_group": "how startup fundraising works | startup school - i am going to lose control of my company",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000438",
+      "record_index": 438,
+      "source_group": "how startup fundraising works | startup school - the need to raise money before starting a startup",
+      "split_group": "how startup fundraising works | startup school - the need to raise money before starting a startup",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000439",
+      "record_index": 439,
+      "source_group": "how startup fundraising works | startup school - fundraising resources",
+      "split_group": "how startup fundraising works | startup school - fundraising resources",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000440",
+      "record_index": 440,
+      "source_group": "how startup fundraising works | startup school - intro",
+      "split_group": "how startup fundraising works | startup school - intro",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000441",
+      "record_index": 441,
+      "source_group": "how startup fundraising works | startup school - wrap up - this isn't for you",
+      "split_group": "how startup fundraising works | startup school - wrap up - this isn't for you",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000442",
+      "record_index": 442,
+      "source_group": "how startup fundraising works | startup school - my startup need to be impressive to raise money",
+      "split_group": "how startup fundraising works | startup school - my startup need to be impressive to raise money",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000443",
+      "record_index": 443,
+      "source_group": "how startup fundraising works | startup school - raising money is glamorous",
+      "split_group": "how startup fundraising works | startup school - raising money is glamorous",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000444",
+      "record_index": 444,
+      "source_group": "startup pricing 101 - 10 - 5 - 20 rule",
+      "split_group": "startup pricing 101 - 10 - 5 - 20 rule",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000445",
+      "record_index": 445,
+      "source_group": "startup pricing 101 - how to optimize prices",
+      "split_group": "startup pricing 101 - how to optimize prices",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000446",
+      "record_index": 446,
+      "source_group": "startup pricing 101 - the pricing thermometer",
+      "split_group": "startup pricing 101 - the pricing thermometer",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000447",
+      "record_index": 447,
+      "source_group": "startup pricing 101 - introduction",
+      "split_group": "startup pricing 101 - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000448",
+      "record_index": 448,
+      "source_group": "startup pricing 101 - conclusion",
+      "split_group": "startup pricing 101 - conclusion",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000449",
+      "record_index": 449,
+      "source_group": "startup pricing 101 - stages of a company",
+      "split_group": "startup pricing 101 - stages of a company",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000450",
+      "record_index": 450,
+      "source_group": "startup pricing 101 - pricing mistakes",
+      "split_group": "startup pricing 101 - pricing mistakes",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000451",
+      "record_index": 451,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - <untitled chapter 1>",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - <untitled chapter 1>",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000452",
+      "record_index": 452,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - how do you think investors should best add value to founders what have you seen the best investors do that are meaningful and helpful to startups",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - how do you think investors should best add value to founders what have you seen the best investors do that are meaningful and helpful to startups",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000453",
+      "record_index": 453,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - no prereqs for starting a startup",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - no prereqs for starting a startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000454",
+      "record_index": 454,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - plan for how you want to start a startup",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - plan for how you want to start a startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000455",
+      "record_index": 455,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - can student founders be successful",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - can student founders be successful",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000456",
+      "record_index": 456,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - how long should you stick to an idea before ditching it",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - how long should you stick to an idea before ditching it",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000457",
+      "record_index": 457,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - does management consulting experience help founders work better",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - does management consulting experience help founders work better",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000458",
+      "record_index": 458,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - two mental models for investors",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - two mental models for investors",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000459",
+      "record_index": 459,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - reason why yc was created",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - reason why yc was created",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000460",
+      "record_index": 460,
+      "source_group": "how not to start a startup | michael seibel | talk and q&a - what happens to the 99 of startups that die",
+      "split_group": "how not to start a startup | michael seibel | talk and q&a - what happens to the 99 of startups that die",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000461",
+      "record_index": 461,
+      "source_group": "steve jobs on failure",
+      "split_group": "steve jobs on failure",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000462",
+      "record_index": 462,
+      "source_group": "should you start a startup? | startup school - getting ready to start a startup in the future",
+      "split_group": "should you start a startup? | startup school - getting ready to start a startup in the future",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000463",
+      "record_index": 463,
+      "source_group": "should you start a startup? | startup school - as a curious founder ask \"what do i have to lose\"?",
+      "split_group": "should you start a startup? | startup school - as a curious founder ask \"what do i have to lose\"?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000464",
+      "record_index": 464,
+      "source_group": "should you start a startup? | startup school - when to take the leap and start a company?",
+      "split_group": "should you start a startup? | startup school - when to take the leap and start a company?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000465",
+      "record_index": 465,
+      "source_group": "should you start a startup? | startup school - startup resilience - initial motivation isn't important",
+      "split_group": "should you start a startup? | startup school - startup resilience - initial motivation isn't important",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000466",
+      "record_index": 466,
+      "source_group": "should you start a startup? | startup school - founder of benchling (s12)",
+      "split_group": "should you start a startup? | startup school - founder of benchling (s12)",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000467",
+      "record_index": 467,
+      "source_group": "should you start a startup? | startup school - best environment is working at a startup",
+      "split_group": "should you start a startup? | startup school - best environment is working at a startup",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000468",
+      "record_index": 468,
+      "source_group": "should you start a startup? | startup school - resilience is the most important quality",
+      "split_group": "should you start a startup? | startup school - resilience is the most important quality",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000469",
+      "record_index": 469,
+      "source_group": "should you start a startup? | startup school - introduction",
+      "split_group": "should you start a startup? | startup school - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000470",
+      "record_index": 470,
+      "source_group": "should you start a startup? | startup school - advice",
+      "split_group": "should you start a startup? | startup school - advice",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000471",
+      "record_index": 471,
+      "source_group": "should you start a startup? | startup school - how to decide whether to be a startup founder.",
+      "split_group": "should you start a startup? | startup school - how to decide whether to be a startup founder.",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000472",
+      "record_index": 472,
+      "source_group": "how to get your first customers | startup school - charging your first customer",
+      "split_group": "how to get your first customers | startup school - charging your first customer",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000473",
+      "record_index": 473,
+      "source_group": "how to get your first customers | startup school - outline",
+      "split_group": "how to get your first customers | startup school - outline",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000474",
+      "record_index": 474,
+      "source_group": "how to get your first customers | startup school - do things that don't scale",
+      "split_group": "how to get your first customers | startup school - do things that don't scale",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000475",
+      "record_index": 475,
+      "source_group": "how to get your first customers | startup school - introduction",
+      "split_group": "how to get your first customers | startup school - introduction",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000476",
+      "record_index": 476,
+      "source_group": "how to get your first customers | startup school - summary",
+      "split_group": "how to get your first customers | startup school - summary",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000477",
+      "record_index": 477,
+      "source_group": "how to get your first customers | startup school - founders should learn how to do sales",
+      "split_group": "how to get your first customers | startup school - founders should learn how to do sales",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000478",
+      "record_index": 478,
+      "source_group": "building product - what problem are you solving?",
+      "split_group": "building product - what problem are you solving?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000479",
+      "record_index": 479,
+      "source_group": "building product - summary",
+      "split_group": "building product - summary",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000480",
+      "record_index": 480,
+      "source_group": "building product - does your mvp actually solve the problem?",
+      "split_group": "building product - does your mvp actually solve the problem?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000481",
+      "record_index": 481,
+      "source_group": "building product - pivot vs iterate",
+      "split_group": "building product - pivot vs iterate",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000482",
+      "record_index": 482,
+      "source_group": "building product - what allowed us to survive?",
+      "split_group": "building product - what allowed us to survive?",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000483",
+      "record_index": 483,
+      "source_group": "building product - which customers should you go after first? (the easy ones!)",
+      "split_group": "building product - which customers should you go after first? (the easy ones!)",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000484",
+      "record_index": 484,
+      "source_group": "building product - how to setup metrics",
+      "split_group": "building product - how to setup metrics",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000485",
+      "record_index": 485,
+      "source_group": "building product - fake vs real steve jobs",
+      "split_group": "building product - fake vs real steve jobs",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000486",
+      "record_index": 486,
+      "source_group": "building product - should you discount or start with a super low price? (no!)",
+      "split_group": "building product - should you discount or start with a super low price? (no!)",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000487",
+      "record_index": 487,
+      "source_group": "how to work together - marriage advice",
+      "split_group": "how to work together - marriage advice",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000488",
+      "record_index": 488,
+      "source_group": "how to work together - non-violent communication",
+      "split_group": "how to work together - non-violent communication",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000489",
+      "record_index": 489,
+      "source_group": "how to work together - four things to avoid when fighting",
+      "split_group": "how to work together - four things to avoid when fighting",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000490",
+      "record_index": 490,
+      "source_group": "how to work together - conclusion",
+      "split_group": "how to work together - conclusion",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000491",
+      "record_index": 491,
+      "source_group": "how to work together - introduction",
+      "split_group": "how to work together - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000492",
+      "record_index": 492,
+      "source_group": "analytics for startups - real data flow",
+      "split_group": "analytics for startups - real data flow",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000493",
+      "record_index": 493,
+      "source_group": "analytics for startups - which metric do you pick?",
+      "split_group": "analytics for startups - which metric do you pick?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000494",
+      "record_index": 494,
+      "source_group": "analytics for startups - 2. retention cohorts",
+      "split_group": "analytics for startups - 2. retention cohorts",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000495",
+      "record_index": 495,
+      "source_group": "analytics for startups - and advisor updates",
+      "split_group": "analytics for startups - and advisor updates",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000496",
+      "record_index": 496,
+      "source_group": "analytics for startups - add an analytics tool",
+      "split_group": "analytics for startups - add an analytics tool",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000497",
+      "record_index": 497,
+      "source_group": "analytics for startups - tools change, don't stress",
+      "split_group": "analytics for startups - tools change, don't stress",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000498",
+      "record_index": 498,
+      "source_group": "analytics for startups - 1. signups per week",
+      "split_group": "analytics for startups - 1. signups per week",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000499",
+      "record_index": 499,
+      "source_group": "analytics for startups - improve product usability",
+      "split_group": "analytics for startups - improve product usability",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000500",
+      "record_index": 500,
+      "source_group": "analytics for startups - have i reached product-market fit?",
+      "split_group": "analytics for startups - have i reached product-market fit?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000501",
+      "record_index": 501,
+      "source_group": "analytics for startups - collect the data",
+      "split_group": "analytics for startups - collect the data",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000502",
+      "record_index": 502,
+      "source_group": "analytics for startups - stack over time",
+      "split_group": "analytics for startups - stack over time",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000503",
+      "record_index": 503,
+      "source_group": "analytics for startups - segment today",
+      "split_group": "analytics for startups - segment today",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000504",
+      "record_index": 504,
+      "source_group": "analytics for startups - 43-min founder email",
+      "split_group": "analytics for startups - 43-min founder email",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000505",
+      "record_index": 505,
+      "source_group": "analytics for startups - democratize data access",
+      "split_group": "analytics for startups - democratize data access",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000506",
+      "record_index": 506,
+      "source_group": "analytics for startups - revenue",
+      "split_group": "analytics for startups - revenue",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000507",
+      "record_index": 507,
+      "source_group": "analytics for startups - qa the data",
+      "split_group": "analytics for startups - qa the data",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000508",
+      "record_index": 508,
+      "source_group": "startup business models and pricing | startup school - business model lessons from the top 100 yc companies",
+      "split_group": "startup business models and pricing | startup school - business model lessons from the top 100 yc companies",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000509",
+      "record_index": 509,
+      "source_group": "startup business models and pricing | startup school - outline",
+      "split_group": "startup business models and pricing | startup school - outline",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000510",
+      "record_index": 510,
+      "source_group": "startup business models and pricing | startup school - wrap-up - key pricing insights",
+      "split_group": "startup business models and pricing | startup school - wrap-up - key pricing insights",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000511",
+      "record_index": 511,
+      "source_group": "startup business models and pricing | startup school - introduction",
+      "split_group": "startup business models and pricing | startup school - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000512",
+      "record_index": 512,
+      "source_group": "startup business models and pricing | startup school - story of segment - how to charge for your product",
+      "split_group": "startup business models and pricing | startup school - story of segment - how to charge for your product",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000513",
+      "record_index": 513,
+      "source_group": "startup business models and pricing | startup school - 9 business models that build billion-dollar companies",
+      "split_group": "startup business models and pricing | startup school - 9 business models that build billion-dollar companies",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000514",
+      "record_index": 514,
+      "source_group": "brutally honest advice from steve jobs | best speech ever! (hq version) - no one wants to die",
+      "split_group": "brutally honest advice from steve jobs | best speech ever! (hq version) - no one wants to die",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000515",
+      "record_index": 515,
+      "source_group": "brutally honest advice from steve jobs | best speech ever! (hq version) - how can you get fired from a company you've started",
+      "split_group": "brutally honest advice from steve jobs | best speech ever! (hq version) - how can you get fired from a company you've started",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000516",
+      "record_index": 516,
+      "source_group": "brutally honest advice from steve jobs | best speech ever! (hq version) - the whole earth catalog",
+      "split_group": "brutally honest advice from steve jobs | best speech ever! (hq version) - the whole earth catalog",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000517",
+      "record_index": 517,
+      "source_group": "growth for startups - growth channels and tactics",
+      "split_group": "growth for startups - growth channels and tactics",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000518",
+      "record_index": 518,
+      "source_group": "growth for startups - paid growth",
+      "split_group": "growth for startups - paid growth",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000519",
+      "record_index": 519,
+      "source_group": "growth for startups - conclusion",
+      "split_group": "growth for startups - conclusion",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000520",
+      "record_index": 520,
+      "source_group": "growth for startups - case study: airbnb",
+      "split_group": "growth for startups - case study: airbnb",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000521",
+      "record_index": 521,
+      "source_group": "growth for startups - conversion rate optimization",
+      "split_group": "growth for startups - conversion rate optimization",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000522",
+      "record_index": 522,
+      "source_group": "growth for startups - search engine optimizaion (seo)",
+      "split_group": "growth for startups - search engine optimizaion (seo)",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000523",
+      "record_index": 523,
+      "source_group": "growth for startups - introduction",
+      "split_group": "growth for startups - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000524",
+      "record_index": 524,
+      "source_group": "growth for startups - do things that don't scale",
+      "split_group": "growth for startups - do things that don't scale",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000525",
+      "record_index": 525,
+      "source_group": "how to prioritize your time - real vs. fake progress",
+      "split_group": "how to prioritize your time - real vs. fake progress",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000526",
+      "record_index": 526,
+      "source_group": "how to prioritize your time - how well am i prioritizing?",
+      "split_group": "how to prioritize your time - how well am i prioritizing?",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000527",
+      "record_index": 527,
+      "source_group": "how to prioritize your time - maker's⧸manager's schedule",
+      "split_group": "how to prioritize your time - maker's⧸manager's schedule",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000528",
+      "record_index": 528,
+      "source_group": "how to prioritize your time - weekly updates",
+      "split_group": "how to prioritize your time - weekly updates",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000529",
+      "record_index": 529,
+      "source_group": "how to prioritize your time - be decisive",
+      "split_group": "how to prioritize your time - be decisive",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000530",
+      "record_index": 530,
+      "source_group": "how to prioritize your time - grading complexity",
+      "split_group": "how to prioritize your time - grading complexity",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000531",
+      "record_index": 531,
+      "source_group": "how to prioritize your time - introduction",
+      "split_group": "how to prioritize your time - introduction",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000532",
+      "record_index": 532,
+      "source_group": "how to prioritize your time - conclusion",
+      "split_group": "how to prioritize your time - conclusion",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000533",
+      "record_index": 533,
+      "source_group": "how to prioritize your time - grading impact",
+      "split_group": "how to prioritize your time - grading impact",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000534",
+      "record_index": 534,
+      "source_group": "how to prioritize your time - task prioritization",
+      "split_group": "how to prioritize your time - task prioritization",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000535",
+      "record_index": 535,
+      "source_group": "michael seibel - build a network",
+      "split_group": "michael seibel - build a network",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000536",
+      "record_index": 536,
+      "source_group": "michael seibel - learn how to code",
+      "split_group": "michael seibel - learn how to code",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000537",
+      "record_index": 537,
+      "source_group": "michael seibel - make an offer",
+      "split_group": "michael seibel - make an offer",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000538",
+      "record_index": 538,
+      "source_group": "michael seibel - work through friends",
+      "split_group": "michael seibel - work through friends",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000539",
+      "record_index": 539,
+      "source_group": "michael seibel - start with your friends",
+      "split_group": "michael seibel - start with your friends",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000540",
+      "record_index": 540,
+      "source_group": "product-market fit with michael seibel (y combinator) - advice for founders",
+      "split_group": "product-market fit with michael seibel (y combinator) - advice for founders",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000541",
+      "record_index": 541,
+      "source_group": "product-market fit with michael seibel (y combinator) - intro",
+      "split_group": "product-market fit with michael seibel (y combinator) - intro",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000542",
+      "record_index": 542,
+      "source_group": "product-market fit with michael seibel (y combinator) - journey of justin tv",
+      "split_group": "product-market fit with michael seibel (y combinator) - journey of justin tv",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000543",
+      "record_index": 543,
+      "source_group": "virality and why it's ok to not know the answer in a startup | y combinator partner michael seibel - <untitled chapter 1>",
+      "split_group": "virality and why it's ok to not know the answer in a startup | y combinator partner michael seibel - <untitled chapter 1>",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000544",
+      "record_index": 544,
+      "source_group": "virality and why it's ok to not know the answer in a startup | y combinator partner michael seibel - implement one of their suggested changes",
+      "split_group": "virality and why it's ok to not know the answer in a startup | y combinator partner michael seibel - implement one of their suggested changes",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000545",
+      "record_index": 545,
+      "source_group": "virality and why it's ok to not know the answer in a startup | y combinator partner michael seibel - integrated mixpanel",
+      "split_group": "virality and why it's ok to not know the answer in a startup | y combinator partner michael seibel - integrated mixpanel",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000546",
+      "record_index": 546,
+      "source_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - <untitled chapter 1>",
+      "split_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - <untitled chapter 1>",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000547",
+      "record_index": 547,
+      "source_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - assignments",
+      "split_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - assignments",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000548",
+      "record_index": 548,
+      "source_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - expected returns",
+      "split_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - expected returns",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000549",
+      "record_index": 549,
+      "source_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - accelerators",
+      "split_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - accelerators",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000550",
+      "record_index": 550,
+      "source_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - four the economic argument doing a startup versus working at a big company",
+      "split_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - four the economic argument doing a startup versus working at a big company",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000551",
+      "record_index": 551,
+      "source_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - agenda",
+      "split_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - agenda",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000552",
+      "record_index": 552,
+      "source_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - what makes an effective social enterprise accelerator",
+      "split_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - what makes an effective social enterprise accelerator",
+      "split": "train"
+    },
+    {
+      "record_id": "startup_interviews_000553",
+      "record_index": 553,
+      "source_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - seed funds",
+      "split_group": "building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - seed funds",
+      "split": "test"
+    },
+    {
+      "record_id": "startup_interviews_000554",
+      "record_index": 554,
+      "source_group": "steve jobs secrets of life",
+      "split_group": "steve jobs secrets of life",
+      "split": "test"
+    },
+    {
+      "record_id": "pilot_interviews_000009",
+      "record_index": 555,
+      "source_group": "ethica – anne raudaskoski",
+      "split_group": "ethica – anne raudaskoski",
+      "split": "train"
+    },
+    {
+      "record_id": "pilot_interviews_000010",
+      "record_index": 556,
+      "source_group": "ethica – anne raudaskoski",
+      "split_group": "ethica – anne raudaskoski",
+      "split": "train"
+    },
+    {
+      "record_id": "pilot_interviews_000011",
+      "record_index": 557,
+      "source_group": "ethica – anne raudaskoski",
+      "split_group": "ethica – anne raudaskoski",
+      "split": "train"
+    },
+    {
+      "record_id": "pilot_interviews_000021",
+      "record_index": 558,
+      "source_group": "francie – anna woodruff",
+      "split_group": "francie – anna woodruff",
+      "split": "test"
+    },
+    {
+      "record_id": "pilot_interviews_000022",
+      "record_index": 559,
+      "source_group": "francie – anna woodruff",
+      "split_group": "francie – anna woodruff",
+      "split": "test"
+    },
+    {
+      "record_id": "pilot_interviews_000023",
+      "record_index": 560,
+      "source_group": "francie – anna woodruff",
+      "split_group": "francie – anna woodruff",
+      "split": "test"
+    },
+    {
+      "record_id": "pilot_interviews_000025",
+      "record_index": 561,
+      "source_group": "nimbus – william diggins",
+      "split_group": "nimbus – william diggins",
+      "split": "test"
+    },
+    {
+      "record_id": "external_ip_001",
+      "record_index": 562,
+      "source_group": "stephen key — outlier patent attorneys",
+      "split_group": "stephen key — outlier patent attorneys",
+      "split": "train"
+    },
+    {
+      "record_id": "external_ip_002",
+      "record_index": 563,
+      "source_group": "stanford ovshinsky — the henry ford",
+      "split_group": "stanford ovshinsky — the henry ford",
+      "split": "train"
+    },
+    {
+      "record_id": "external_ip_003",
+      "record_index": 564,
+      "source_group": "blake mycoskie — the human upgrade / dave asprey",
+      "split_group": "blake mycoskie — the human upgrade / dave asprey",
+      "split": "test"
+    },
+    {
+      "record_id": "external_ip_004",
+      "record_index": 565,
+      "source_group": "european enterprises — eurostat",
+      "split_group": "european enterprises — eurostat",
+      "split": "train"
+    },
+    {
+      "record_id": "external_ip_005",
+      "record_index": 566,
+      "source_group": "enterprises in cis — eurostat",
+      "split_group": "enterprises in cis — eurostat",
+      "split": "train"
+    },
+    {
+      "record_id": "external_ip_006",
+      "record_index": 567,
+      "source_group": "honeywell engineer — honeywell",
+      "split_group": "honeywell engineer — honeywell",
+      "split": "train"
+    },
+    {
+      "record_id": "external_go_007",
+      "record_index": 568,
+      "source_group": "d. ellinas — enterprise europe network",
+      "split_group": "d. ellinas — enterprise europe network",
+      "split": "test"
+    },
+    {
+      "record_id": "external_go_008",
+      "record_index": 569,
+      "source_group": "tilz prosperitas — uk export finance",
+      "split_group": "tilz prosperitas — uk export finance",
+      "split": "train"
+    },
+    {
+      "record_id": "external_go_009",
+      "record_index": 570,
+      "source_group": "the pentagon food group — companies house",
+      "split_group": "the pentagon food group — companies house",
+      "split": "test"
+    },
+    {
+      "record_id": "external_go_010",
+      "record_index": 571,
+      "source_group": "eu business economy — eurostat",
+      "split_group": "eu business economy — eurostat",
+      "split": "train"
+    },
+    {
+      "record_id": "external_go_011",
+      "record_index": 572,
+      "source_group": "anonymous freight forwarding sme — uk department for international trade",
+      "split_group": "anonymous freight forwarding sme — uk department for international trade",
+      "split": "train"
+    },
+    {
+      "record_id": "external_go_012",
+      "record_index": 573,
+      "source_group": "all market europe — companies house",
+      "split_group": "all market europe — companies house",
+      "split": "train"
+    },
+    {
+      "record_id": "external_ceo_013",
+      "record_index": 574,
+      "source_group": "ecox — european circular economy stakeholder platform",
+      "split_group": "ecox — european circular economy stakeholder platform",
+      "split": "train"
+    },
+    {
+      "record_id": "external_ceo_014",
+      "record_index": 575,
+      "source_group": "ecodair — european circular economy stakeholder platform",
+      "split_group": "ecodair — european circular economy stakeholder platform",
+      "split": "train"
+    },
+    {
+      "record_id": "external_ceo_015",
+      "record_index": 576,
+      "source_group": "pa-ri materia — european circular economy stakeholder platform",
+      "split_group": "pa-ri materia — european circular economy stakeholder platform",
+      "split": "train"
+    },
+    {
+      "record_id": "external_ceo_016",
+      "record_index": 577,
+      "source_group": "viessmann — european commission emas",
+      "split_group": "viessmann — european commission emas",
+      "split": "test"
+    },
+    {
+      "record_id": "external_ceo_017",
+      "record_index": 578,
+      "source_group": "european union — eurostat",
+      "split_group": "european union — eurostat",
+      "split": "test"
+    },
+    {
+      "record_id": "external_ceo_018",
+      "record_index": 579,
+      "source_group": "va techtrade case introduction — european circular economy stakeholder platform",
+      "split_group": "va techtrade case introduction — european circular economy stakeholder platform",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ip_001",
+      "record_index": 580,
+      "source_group": "lanny smoot — acm siggraph",
+      "split_group": "lanny smoot — acm siggraph",
+      "split": "test"
+    },
+    {
+      "record_id": "external_pos_ip_002",
+      "record_index": 581,
+      "source_group": "kristine chen — design that matters",
+      "split_group": "kristine chen — design that matters",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ip_003",
+      "record_index": 582,
+      "source_group": "dakota welker — design pod",
+      "split_group": "dakota welker — design pod",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ip_004",
+      "record_index": 583,
+      "source_group": "spencer travis — kikkerland design",
+      "split_group": "spencer travis — kikkerland design",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ip_005",
+      "record_index": 584,
+      "source_group": "anonymous early-career researcher (quote 1) — elife",
+      "split_group": "anonymous early-career researcher (quote 1) — elife",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ip_006",
+      "record_index": 585,
+      "source_group": "harry zimmerman — harry zimmerman / linkedin",
+      "split_group": "harry zimmerman — harry zimmerman / linkedin",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ip_007",
+      "record_index": 586,
+      "source_group": "brandon sweeney — industryweek",
+      "split_group": "brandon sweeney — industryweek",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ip_008",
+      "record_index": 587,
+      "source_group": "syed khalid — kaiser permanente",
+      "split_group": "syed khalid — kaiser permanente",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ceo_009",
+      "record_index": 588,
+      "source_group": "green pulse health — european circular economy stakeholder platform",
+      "split_group": "green pulse health — european circular economy stakeholder platform",
+      "split": "test"
+    },
+    {
+      "record_id": "external_pos_ceo_010",
+      "record_index": 589,
+      "source_group": "afterwind / julia minici — european commission / womeninvesteu",
+      "split_group": "afterwind / julia minici — european commission / womeninvesteu",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ceo_011",
+      "record_index": 590,
+      "source_group": "rekrabička — european circular economy stakeholder platform",
+      "split_group": "rekrabička — european circular economy stakeholder platform",
+      "split": "test"
+    },
+    {
+      "record_id": "external_pos_ceo_012",
+      "record_index": 591,
+      "source_group": "inrego — european circular economy stakeholder platform",
+      "split_group": "inrego — european circular economy stakeholder platform",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ceo_013",
+      "record_index": 592,
+      "source_group": "eichler gmbh — european circular economy stakeholder platform",
+      "split_group": "eichler gmbh — european circular economy stakeholder platform",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ceo_014",
+      "record_index": 593,
+      "source_group": "forewear — european circular economy stakeholder platform",
+      "split_group": "forewear — european circular economy stakeholder platform",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ceo_015",
+      "record_index": 594,
+      "source_group": "solicycle — european social fund plus",
+      "split_group": "solicycle — european social fund plus",
+      "split": "train"
+    },
+    {
+      "record_id": "external_pos_ceo_016",
+      "record_index": 595,
+      "source_group": "akra — european circular economy stakeholder platform",
+      "split_group": "akra — european circular economy stakeholder platform",
+      "split": "test"
+    },
+    {
+      "record_id": "external_boundary_ceo_001",
+      "record_index": 596,
+      "source_group": "aquestia — company report",
+      "split_group": "aquestia — company report",
+      "split": "train"
+    },
+    {
+      "record_id": "external_boundary_ceo_002",
+      "record_index": 597,
+      "source_group": "elas — company report",
+      "split_group": "elas — company report",
+      "split": "train"
+    },
+    {
+      "record_id": "external_boundary_ceo_003",
+      "record_index": 598,
+      "source_group": "new balance — company report",
+      "split_group": "new balance — company report",
+      "split": "train"
+    },
+    {
+      "record_id": "external_boundary_ceo_004",
+      "record_index": 599,
+      "source_group": "aquestia — company report",
+      "split_group": "aquestia — company report",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_001",
+      "record_index": 600,
+      "source_group": "marian croak — uspto",
+      "split_group": "marian croak — uspto",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_002",
+      "record_index": 601,
+      "source_group": "lonnie johnson — uspto",
+      "split_group": "lonnie johnson — uspto",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_003",
+      "record_index": 602,
+      "source_group": "arlyne simon — uspto",
+      "split_group": "arlyne simon — uspto",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_004",
+      "record_index": 603,
+      "source_group": "susann keohane — uspto",
+      "split_group": "susann keohane — uspto",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_005",
+      "record_index": 604,
+      "source_group": "angela belcher — infinite mit",
+      "split_group": "angela belcher — infinite mit",
+      "split": "test"
+    },
+    {
+      "record_id": "external_mid_ip_006",
+      "record_index": 605,
+      "source_group": "prabhat kumar — ucsf library",
+      "split_group": "prabhat kumar — ucsf library",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_007",
+      "record_index": 606,
+      "source_group": "chi-hao chiang — designers.org",
+      "split_group": "chi-hao chiang — designers.org",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_008",
+      "record_index": 607,
+      "source_group": "brandon gamm — creative parent",
+      "split_group": "brandon gamm — creative parent",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_009",
+      "record_index": 608,
+      "source_group": "austin guevara — salesforce admins",
+      "split_group": "austin guevara — salesforce admins",
+      "split": "test"
+    },
+    {
+      "record_id": "external_mid_ip_010",
+      "record_index": 609,
+      "source_group": "thomas swart — thomas swart",
+      "split_group": "thomas swart — thomas swart",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_011",
+      "record_index": 610,
+      "source_group": "chris palassis — xylem / ysi",
+      "split_group": "chris palassis — xylem / ysi",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ip_012",
+      "record_index": 611,
+      "source_group": "guy corral — product creation studio",
+      "split_group": "guy corral — product creation studio",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ceo_013",
+      "record_index": 612,
+      "source_group": "hema — hema",
+      "split_group": "hema — hema",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ceo_014",
+      "record_index": 613,
+      "source_group": "tosca — tosca",
+      "split_group": "tosca — tosca",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ceo_015",
+      "record_index": 614,
+      "source_group": "pilgrim's — pilgrim's",
+      "split_group": "pilgrim's — pilgrim's",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ceo_016",
+      "record_index": 615,
+      "source_group": "smurfit westrock — smurfit westrock",
+      "split_group": "smurfit westrock — smurfit westrock",
+      "split": "test"
+    },
+    {
+      "record_id": "external_mid_ceo_017",
+      "record_index": 616,
+      "source_group": "rwe — rwe",
+      "split_group": "rwe — rwe",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ceo_018",
+      "record_index": 617,
+      "source_group": "solitek — european commission / cordis",
+      "split_group": "solitek — european commission / cordis",
+      "split": "train"
+    },
+    {
+      "record_id": "external_mid_ceo_019",
+      "record_index": 618,
+      "source_group": "dw reusables — cinea / life",
+      "split_group": "dw reusables — cinea / life",
+      "split": "train"
+    },
+    {
+      "record_id": "founder_repair_circle_001",
+      "record_index": 619,
+      "source_group": "mohan raj ramadoss – repair circle",
+      "split_group": "mohan raj ramadoss – repair circle",
+      "split": "train"
+    },
+    {
+      "record_id": "founder_sojo_001",
+      "record_index": 620,
+      "source_group": "josephine philips – sojo",
+      "split_group": "josephine philips – sojo",
+      "split": "train"
+    },
+    {
+      "record_id": "founder_recycleye_001",
+      "record_index": 621,
+      "source_group": "victor dewulf – recycleye",
+      "split_group": "victor dewulf – recycleye",
+      "split": "train"
+    },
+    {
+      "record_id": "founder_recycleye_002",
+      "record_index": 622,
+      "source_group": "victor dewulf – recycleye",
+      "split_group": "victor dewulf – recycleye",
+      "split": "train"
+    },
+    {
+      "record_id": "founder_concular_001",
+      "record_index": 623,
+      "source_group": "dominik campanella – concular",
+      "split_group": "dominik campanella – concular",
+      "split": "test"
+    },
+    {
+      "record_id": "founder_evrnu_001",
+      "record_index": 624,
+      "source_group": "stacy flynn – evrnu",
+      "split_group": "stacy flynn – evrnu",
+      "split": "train"
+    },
+    {
+      "record_id": "founder_library_of_things_001",
+      "record_index": 625,
+      "source_group": "rebecca trevalyan – library of things",
+      "split_group": "rebecca trevalyan – library of things",
+      "split": "train"
+    },
+    {
+      "record_id": "founder_olio_001",
+      "record_index": 626,
+      "source_group": "tessa clarke – olio",
+      "split_group": "tessa clarke – olio",
+      "split": "train"
+    },
+    {
+      "record_id": "profile_bureo_001",
+      "record_index": 627,
+      "source_group": "david stover – bureo",
+      "split_group": "david stover – bureo",
+      "split": "train"
+    },
+    {
+      "record_id": "founder_bureo_002",
+      "record_index": 628,
+      "source_group": "david stover – bureo",
+      "split_group": "david stover – bureo",
+      "split": "train"
+    },
+    {
+      "record_id": "profile_algramo_001",
+      "record_index": 629,
+      "source_group": "josé manuel moller – algramo",
+      "split_group": "josé manuel moller – algramo",
+      "split": "train"
+    }
+  ],
+  "duplicates_removed": [],
+  "excluded": []
+}
