@@ -13,7 +13,7 @@ from typing import Any, Iterable
 from urllib.request import urlopen
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parent
 DATA_DIR = PROJECT_ROOT / "data" / "startup_interviews"
 DATASET_REVISION = "53b60be6fd664850b4d8bb4a653c81a93bf9e7c9"
 DATASET_URL = (

@@ -1,6 +1,6 @@
 """Train and evaluate a source-grouped TF-IDF + linear SVM baseline.
 
-Run with python -m research_pipeline.train_baseline in the original project.
+Run with python train_baseline.py from the project root.
 Only output text is used by default. U and blank labels are never made negative.
 """
 from __future__ import annotations
@@ -18,14 +18,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-try:
-    from research_pipeline.prepare_startup_interviews import DATASET_REVISION, DATA_DIR, PROJECT_ROOT
-except ModuleNotFoundError as error:
-    if error.name not in {"research_pipeline", "research_pipeline.prepare_startup_interviews"}:
-        raise
-    PROJECT_ROOT = Path(__file__).resolve().parents[1]
-    DATA_DIR = PROJECT_ROOT / "data" / "startup_interviews"
-    DATASET_REVISION = None  # Standalone copy: do not invent upstream provenance.
+from prepare_startup_interviews import DATASET_REVISION, DATA_DIR, PROJECT_ROOT
 
 LABEL_FIELDS = ("label_ip", "label_go", "label_ceo")
 TEXT_FIELDS = ("output",)
@@ -204,7 +197,7 @@ def evaluate(input_path: Path, output_dir: Path, test_size: float, seed: int,
         from sklearn.pipeline import Pipeline
         from sklearn.svm import LinearSVC
     except ImportError as error:
-        raise RuntimeError("Install scikit-learn and joblib using research_pipeline/requirements.txt.") from error
+        raise RuntimeError("Install scikit-learn and joblib using requirements.txt.") from error
 
     content = input_path.read_bytes()
     all_rows, excluded = _read_rows(content, text_fields, group_field)

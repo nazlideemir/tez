@@ -11,7 +11,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.pipeline import make_pipeline
 from sklearn.svm import LinearSVC
 
-from research_pipeline.train_baseline import binary_metrics, normalize, read_labeled_rows
+from train_baseline import binary_metrics, normalize, read_labeled_rows
 
 
 def read_csv(path):

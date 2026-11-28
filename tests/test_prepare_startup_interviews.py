@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from research_pipeline.prepare_startup_interviews import (
+from prepare_startup_interviews import (
     load_records,
     normalize_record,
     write_annotation_template,

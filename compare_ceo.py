@@ -12,8 +12,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.svm import LinearSVC
 
-from research_pipeline.improve_ceo import load_experiment
-from research_pipeline.train_baseline import binary_metrics
+from improve_ceo import load_experiment
+from train_baseline import binary_metrics
 
 BERT_MODEL = "google-bert/bert-base-uncased"
 BERT_REVISION = "86b5e0934494bd15c9632b12f734a8a67f723594"
