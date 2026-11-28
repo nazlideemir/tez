@@ -10,7 +10,7 @@ Bu temel, [Glavin001/startup-interviews](https://huggingface.co/datasets/Glavin0
 
 Veri kümesi İngilizcedir, 554 satırlık bir podcast/girişimcilik görüşmesi derlemesidir ve `instruction`, `input`, `output`, `title`, `start` alanlarını içerir. Konuşmacıların tamamı doğrulanmış kurucular değildir; dolayısıyla bu veri, kurucu iletişimini temsil ettiği varsayılarak nihai tez korpusu veya geçerleme verisi olarak kullanılmamalıdır. Öncelikle kodlama şemasını pilotlamak ve araç zincirini denemek için kullanın; kaynağın araştırma sorusuna uygunluğunu insan incelemesiyle doğrulayın.
 
-Kaynak veri kümesi `CC-BY-NC-2.0` lisanslıdır (atıf gerekir, ticari kullanım yasaktır). Revizyon sabitlenmiştir. Kaynak JSONL ve üretilen çalışma verileri `data/` altında tutulur; bu klasör Git'e eklenmemelidir. Kişisel veya lisans koşulları belirsiz metinleri herkese açık servislere göndermeyin.
+Kaynak veri kümesi `CC-BY-NC-2.0` lisanslıdır (atıf gerekir, ticari kullanım yasaktır). Revizyon sabitlenmiştir. Kaynak JSONL ve üretilen çalışma verileri özel tez deposunda `data/` altında tutulur. Kişisel veya lisans koşulları belirsiz metinleri herkese açık servislere göndermeyin.
 
 ## 1. Ortamı hazırlama ve anotasyon şablonu üretme
 
@@ -47,6 +47,41 @@ python3 compare_ceo.py
 ```
 
 Karşılaştırma önceki eğitim ve test ayrımını kullanır. Varsayılan olarak `outputs/startup_interviews_svm_v4/` altındaki temel model ve ayrım dosyasını, `data/startup_interviews/` altındaki etiketli veri ile CE_O eğitim ve test CSV’lerini okur. Temel model farklı bir klasördeyse `--baseline-dir` verin. Yeni sonuçlar `outputs/ce_o_model_comparison/` altında oluşur. Bu klasör zaten varsa yeni bir `--output-dir` seçin.
+
+SVM ve Random Forest ayarlarını grup bazlı çapraz doğrulamayla denemek için:
+
+```bash
+python3 compare_ceo.py --tune --output-dir outputs/ce_o_tuned
+```
+
+SVM için sözcük ve karakter özellikleri ile `C` değerleri, Random Forest için ağaç derinliği ve SVD denenir. TF-IDF ve SVD her katın eğitim bölümünde öğrenilir. Model ayarları ve karar eşiği, eğitim satırlarının kendi katı dışında üretilen tahminlerindeki CE_O F1 skoruna göre seçilir. Bu F1 skoru ayar seçimi için kullanılır. Daha önce incelenen test bölümü geliştirme amaçlıdır.
+
+`metrics.json` tüm adayları, seçilen ayarları ve BERT çalıştırıldığında token uzunluklarını gösterir. `error_analysis.csv` yanlış pozitif ve yanlış negatif metinlerini içerir. Ayarlanmış model dosyalarında tahmin için ilgili puanı (`score_method`) `decision_threshold` ile karşılaştırın. Puan eşiğe eşit veya yüksekse tahmin pozitiftir. BERT bağımlılıkları yoksa komuta `--skip-bert` ekleyin.
+
+Aynı CE_O verisinde BERT'in ilk 256 tokenı, ilk 512 tokenı ve metnin tamamını kullanan üç sürümünü karşılaştırmak için:
+
+```bash
+python3 compare_ceo.py --bert-length-study
+```
+
+Üç sürüm de aynı dondurulmuş BERT kodlayıcısını kullanır. Parçalı sürüm, her cevabı 256 tokenlık pencerelerle okur. Ardışık pencereler 64 içerik tokenı boyunca örtüşür. Pencere vektörlerinin ortalaması alınır ve her cevap için tek bir tahmin üretilir. Her sürümün lojistik regresyonu aynı eğitim örnekleri üzerinde eğitilir.
+
+`outputs/ce_o_bert_lengths/metrics.json` gerçek ve yapay test sonuçlarını ve 256 tokenı aşan gerçek test alt kümesini gösterir. `test_predictions.csv` her cevabın uzunluğunu, tahminleri ve model puanlarını içerir. Model dosyaları lojistik regresyon başlığını ve girdi işleme ayarlarını içerir. Tahmin için aynı BERT kodlayıcısı gerekir. Farklı bir sonuç klasörü için `--output-dir` verin.
+
+CE_O için soru bağlamı ve uçtan uca BERT eğitimi ayrı ayrı çalıştırılabilir:
+
+```bash
+python3 bert_ceo_experiments.py context
+python3 bert_ceo_experiments.py finetune --save-model
+```
+
+Bağlam deneyinde dondurulmuş BERT ve lojistik regresyon kullanılır. `instruction` sorusu olan örneklerde soru ve cevap birer BERT segmenti olarak işlenir. Soru en fazla 48 içerik tokenı alır ve toplam bütçe 256 tokendır. Soru bulunmayan satırlarda cevap tek başına kullanılır. Rapor, soru bulunan test satırlarında kaç CE_O pozitif örnek olduğunu da gösterir.
+
+Fine-tuning deneyinde sınıf ağırlıklı kayıp ve `2e-5` öğrenme oranı ile 1–3 epoch denenir. Epoch sayısı eğitimden ayrılan, kaynak grupları çakışmayan bir doğrulama bölümünde CE_O F1 ile seçilir. Ardından tüm eğitim verisiyle iki farklı rastgele başlangıçtan model eğitilir. İki koşunun da test sonuçları raporlanır. `--save-model` ilk koşunun BERT modelini ve tokenizer dosyalarını kaydeder.
+
+Sonuçlar `outputs/ce_o_bert_context/` ve `outputs/ce_o_bert_finetune/` klasörlerindeki `metrics.json` ve `test_predictions.csv` dosyalarına yazılır. Farklı koşular için `--output-dir` kullanın.
+
+Eğitilmiş BERT ağırlıkları Git LFS ile saklanır. Yeni bir klonda ağırlıkları indirmek için [Git LFS](https://git-lfs.com/) kurup `git lfs install` ve `git lfs pull` komutlarını çalıştırın.
 
 ## 4. Kısa kodlama hatırlatması
 

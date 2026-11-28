@@ -1,0 +1,639 @@
+{
+  "schema_version": 2,
+  "dataset_revision": "53b60be6fd664850b4d8bb4a653c81a93bf9e7c9",
+  "input_file": "/Users/nazlidemir/Desktop/tez/tez/data/startup_interviews/annotation_template.csv",
+  "input_sha256": "89e6807f13cb2433980dbd2550cebe1ff5e938119e9765e22e453ac5bbdc29de",
+  "rows_annotated": 456,
+  "rows_used": 456,
+  "rows_skipped_incomplete": 105,
+  "rows_removed_duplicate": 0,
+  "train_rows": 365,
+  "test_rows": 91,
+  "train_sources": 361,
+  "test_sources": 91,
+  "train_split_groups": 361,
+  "test_split_groups": 91,
+  "split_group": "title",
+  "split_method": "GroupShuffleSplit; exact-duplicate-linked sources merged",
+  "requested_test_group_fraction": 0.2,
+  "actual_test_row_fraction": 0.19956140350877194,
+  "text_fields": [
+    "output"
+  ],
+  "seed": 42,
+  "parameters": {
+    "C": 1.0,
+    "max_iter": 10000,
+    "class_weight": "balanced",
+    "decision_threshold": 0.0,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 100000
+  },
+  "software": {
+    "python": "3.12.2",
+    "scikit_learn": "1.9.1",
+    "numpy": "1.26.4",
+    "joblib": "1.6.0"
+  },
+  "subset_accuracy": 0.9010989010989011,
+  "hamming_loss": 0.03296703296703297,
+  "micro_precision": 0.8,
+  "micro_recall": 0.3333333333333333,
+  "micro_f1": 0.47058823529411764,
+  "macro_f1_supported_labels": 0.2857142857142857,
+  "macro_f1_included_labels": [
+    "label_ip",
+    "label_go"
+  ],
+  "macro_f1_all_labels_zero_division_0": 0.19047619047619047,
+  "per_label": {
+    "label_ip": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.967032967032967,
+      "balanced_accuracy": 0.5,
+      "support_positive": 3,
+      "support_negative": 88,
+      "predicted_positive": 0,
+      "confusion_matrix": {
+        "tn": 88,
+        "fp": 0,
+        "fn": 3,
+        "tp": 0
+      },
+      "positive_class_evaluable": true,
+      "train_support_positive": 6,
+      "train_support_negative": 359,
+      "train_positive_groups": 6,
+      "test_positive_groups": 3
+    },
+    "label_go": {
+      "precision": 0.8,
+      "recall": 0.4444444444444444,
+      "f1": 0.5714285714285714,
+      "accuracy": 0.9340659340659341,
+      "balanced_accuracy": 0.7161246612466124,
+      "support_positive": 9,
+      "support_negative": 82,
+      "predicted_positive": 5,
+      "confusion_matrix": {
+        "tn": 81,
+        "fp": 1,
+        "fn": 5,
+        "tp": 4
+      },
+      "positive_class_evaluable": true,
+      "train_support_positive": 50,
+      "train_support_negative": 315,
+      "train_positive_groups": 50,
+      "test_positive_groups": 9
+    },
+    "label_ceo": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "accuracy": 1.0,
+      "balanced_accuracy": null,
+      "support_positive": 0,
+      "support_negative": 91,
+      "predicted_positive": 0,
+      "confusion_matrix": {
+        "tn": 91,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0
+      },
+      "positive_class_evaluable": false,
+      "train_support_positive": 7,
+      "train_support_negative": 358,
+      "train_positive_groups": 3,
+      "test_positive_groups": 0
+    }
+  },
+  "baselines": {
+    "all_zero": {
+      "subset_accuracy": 0.8681318681318682,
+      "hamming_loss": 0.04395604395604396,
+      "micro_precision": null,
+      "micro_recall": 0.0,
+      "micro_f1": 0.0,
+      "macro_f1_supported_labels": 0.0,
+      "macro_f1_included_labels": [
+        "label_ip",
+        "label_go"
+      ],
+      "macro_f1_all_labels_zero_division_0": 0.0,
+      "per_label": {
+        "label_ip": {
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.967032967032967,
+          "balanced_accuracy": 0.5,
+          "support_positive": 3,
+          "support_negative": 88,
+          "predicted_positive": 0,
+          "confusion_matrix": {
+            "tn": 88,
+            "fp": 0,
+            "fn": 3,
+            "tp": 0
+          },
+          "positive_class_evaluable": true
+        },
+        "label_go": {
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.9010989010989011,
+          "balanced_accuracy": 0.5,
+          "support_positive": 9,
+          "support_negative": 82,
+          "predicted_positive": 0,
+          "confusion_matrix": {
+            "tn": 82,
+            "fp": 0,
+            "fn": 9,
+            "tp": 0
+          },
+          "positive_class_evaluable": true
+        },
+        "label_ceo": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "support_positive": 0,
+          "support_negative": 91,
+          "predicted_positive": 0,
+          "confusion_matrix": {
+            "tn": 91,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0
+          },
+          "positive_class_evaluable": false
+        }
+      }
+    },
+    "train_majority": {
+      "subset_accuracy": 0.8681318681318682,
+      "hamming_loss": 0.04395604395604396,
+      "micro_precision": null,
+      "micro_recall": 0.0,
+      "micro_f1": 0.0,
+      "macro_f1_supported_labels": 0.0,
+      "macro_f1_included_labels": [
+        "label_ip",
+        "label_go"
+      ],
+      "macro_f1_all_labels_zero_division_0": 0.0,
+      "per_label": {
+        "label_ip": {
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.967032967032967,
+          "balanced_accuracy": 0.5,
+          "support_positive": 3,
+          "support_negative": 88,
+          "predicted_positive": 0,
+          "confusion_matrix": {
+            "tn": 88,
+            "fp": 0,
+            "fn": 3,
+            "tp": 0
+          },
+          "positive_class_evaluable": true
+        },
+        "label_go": {
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "accuracy": 0.9010989010989011,
+          "balanced_accuracy": 0.5,
+          "support_positive": 9,
+          "support_negative": 82,
+          "predicted_positive": 0,
+          "confusion_matrix": {
+            "tn": 82,
+            "fp": 0,
+            "fn": 9,
+            "tp": 0
+          },
+          "positive_class_evaluable": true
+        },
+        "label_ceo": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "support_positive": 0,
+          "support_negative": 91,
+          "predicted_positive": 0,
+          "confusion_matrix": {
+            "tn": 91,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0
+          },
+          "positive_class_evaluable": false
+        }
+      }
+    }
+  },
+  "top_terms": {
+    "label_ip": {
+      "positive": [
+        {
+          "term": "think and",
+          "weight": 0.5721424770578003
+        },
+        {
+          "term": "got no",
+          "weight": 0.4831228300183241
+        },
+        {
+          "term": "mission",
+          "weight": 0.4632816743010888
+        },
+        {
+          "term": "we",
+          "weight": 0.46171994945009764
+        },
+        {
+          "term": "for fun",
+          "weight": 0.43963552230526365
+        },
+        {
+          "term": "and got",
+          "weight": 0.42160778592970966
+        },
+        {
+          "term": "and better",
+          "weight": 0.40230619189013506
+        },
+        {
+          "term": "in in",
+          "weight": 0.37894371362330487
+        },
+        {
+          "term": "better",
+          "weight": 0.3559140117441959
+        },
+        {
+          "term": "better and",
+          "weight": 0.34583224061271084
+        },
+        {
+          "term": "apple",
+          "weight": 0.34088396853749886
+        },
+        {
+          "term": "got",
+          "weight": 0.3370210035791823
+        },
+        {
+          "term": "not to",
+          "weight": 0.3259475364826078
+        },
+        {
+          "term": "time in",
+          "weight": 0.3079946129309021
+        },
+        {
+          "term": "and",
+          "weight": 0.30385431250453865
+        }
+      ],
+      "negative": [
+        {
+          "term": "so",
+          "weight": -0.25563883234182017
+        },
+        {
+          "term": "you",
+          "weight": -0.2240292915116424
+        },
+        {
+          "term": "your",
+          "weight": -0.20285836734489604
+        },
+        {
+          "term": "like",
+          "weight": -0.20214387040594056
+        },
+        {
+          "term": "thing",
+          "weight": -0.15160457120373022
+        },
+        {
+          "term": "yc",
+          "weight": -0.1478994132707411
+        },
+        {
+          "term": "he",
+          "weight": -0.13673468878251746
+        },
+        {
+          "term": "are",
+          "weight": -0.13524516142126822
+        },
+        {
+          "term": "here",
+          "weight": -0.1270702042655607
+        },
+        {
+          "term": "or",
+          "weight": -0.12655044671847382
+        },
+        {
+          "term": "problem",
+          "weight": -0.12534750601722427
+        },
+        {
+          "term": "very",
+          "weight": -0.12450735156457124
+        },
+        {
+          "term": "these",
+          "weight": -0.12419067674245217
+        },
+        {
+          "term": "is",
+          "weight": -0.12212364721392441
+        },
+        {
+          "term": "people",
+          "weight": -0.11998125008539118
+        }
+      ]
+    },
+    "label_go": {
+      "positive": [
+        {
+          "term": "growth",
+          "weight": 1.7551615381479577
+        },
+        {
+          "term": "grow",
+          "weight": 1.2685421623668092
+        },
+        {
+          "term": "users",
+          "weight": 0.9529800312364063
+        },
+        {
+          "term": "week",
+          "weight": 0.9431578214980278
+        },
+        {
+          "term": "revenue",
+          "weight": 0.7582077390121335
+        },
+        {
+          "term": "growing",
+          "weight": 0.7031737639335545
+        },
+        {
+          "term": "idea",
+          "weight": 0.642695179871772
+        },
+        {
+          "term": "markets",
+          "weight": 0.6370403289102738
+        },
+        {
+          "term": "month",
+          "weight": 0.6146461464513984
+        },
+        {
+          "term": "weekly",
+          "weight": 0.6033677939341541
+        },
+        {
+          "term": "to grow",
+          "weight": 0.5792535504759985
+        },
+        {
+          "term": "percent",
+          "weight": 0.5624751347028498
+        },
+        {
+          "term": "put it",
+          "weight": 0.5528466194493437
+        },
+        {
+          "term": "go after",
+          "weight": 0.544387120481558
+        },
+        {
+          "term": "to",
+          "weight": 0.5368746326116537
+        }
+      ],
+      "negative": [
+        {
+          "term": "who",
+          "weight": -0.4620801509802282
+        },
+        {
+          "term": "know",
+          "weight": -0.4471019536071526
+        },
+        {
+          "term": "you know",
+          "weight": -0.4031600445172265
+        },
+        {
+          "term": "founders",
+          "weight": -0.36977112337507007
+        },
+        {
+          "term": "customers",
+          "weight": -0.3417139993778666
+        },
+        {
+          "term": "with",
+          "weight": -0.3168259963599092
+        },
+        {
+          "term": "mvp",
+          "weight": -0.2982733555889296
+        },
+        {
+          "term": "whether",
+          "weight": -0.29327507474378095
+        },
+        {
+          "term": "working",
+          "weight": -0.2921629873285781
+        },
+        {
+          "term": "launch",
+          "weight": -0.28265764725782444
+        },
+        {
+          "term": "think",
+          "weight": -0.28133387553869393
+        },
+        {
+          "term": "he",
+          "weight": -0.275454428125065
+        },
+        {
+          "term": "is not",
+          "weight": -0.26941884473000466
+        },
+        {
+          "term": "me",
+          "weight": -0.26405252364739784
+        },
+        {
+          "term": "how to",
+          "weight": -0.2558957838162015
+        }
+      ]
+    },
+    "label_ceo": {
+      "positive": [
+        {
+          "term": "dramatically increasing",
+          "weight": 0.746251919359335
+        },
+        {
+          "term": "increasing lifetime",
+          "weight": 0.746251919359335
+        },
+        {
+          "term": "dramatically",
+          "weight": 0.6973468001031935
+        },
+        {
+          "term": "increasing",
+          "weight": 0.662949951827823
+        },
+        {
+          "term": "lifetime",
+          "weight": 0.5756224429882838
+        },
+        {
+          "term": "economy approach",
+          "weight": 0.5720967477179703
+        },
+        {
+          "term": "to harness",
+          "weight": 0.5720967477179703
+        },
+        {
+          "term": "circular",
+          "weight": 0.5720967477179703
+        },
+        {
+          "term": "harness",
+          "weight": 0.5720967477179703
+        },
+        {
+          "term": "harness circular",
+          "weight": 0.5720967477179703
+        },
+        {
+          "term": "circular economy",
+          "weight": 0.5720967477179703
+        },
+        {
+          "term": "our range",
+          "weight": 0.5720881603177231
+        },
+        {
+          "term": "with longevity",
+          "weight": 0.5720881603177231
+        },
+        {
+          "term": "longevity in",
+          "weight": 0.5720881603177231
+        },
+        {
+          "term": "range with",
+          "weight": 0.5720881603177231
+        }
+      ],
+      "negative": [
+        {
+          "term": "you",
+          "weight": -0.5419662978968836
+        },
+        {
+          "term": "the",
+          "weight": -0.44967074365737625
+        },
+        {
+          "term": "that",
+          "weight": -0.423304442211191
+        },
+        {
+          "term": "to",
+          "weight": -0.3678086040379538
+        },
+        {
+          "term": "is",
+          "weight": -0.2930058714858169
+        },
+        {
+          "term": "of",
+          "weight": -0.2592631648529388
+        },
+        {
+          "term": "so",
+          "weight": -0.24858413305570667
+        },
+        {
+          "term": "we",
+          "weight": -0.22308695014745222
+        },
+        {
+          "term": "it",
+          "weight": -0.21265027972810097
+        },
+        {
+          "term": "they",
+          "weight": -0.20458793032329153
+        },
+        {
+          "term": "what",
+          "weight": -0.20293492136849628
+        },
+        {
+          "term": "this",
+          "weight": -0.20154759891253535
+        },
+        {
+          "term": "your",
+          "weight": -0.18933825325537815
+        },
+        {
+          "term": "like",
+          "weight": -0.1717816677269668
+        },
+        {
+          "term": "was",
+          "weight": -0.16435581099101634
+        }
+      ]
+    }
+  },
+  "warnings": [
+    "Exploratory held-out baseline; no hyperparameter tuning or independent construct validation performed.",
+    "Source groups and normalized exact-text duplicates are isolated. Near duplicates and founder identity across different titles are not verified.",
+    "Dataset revision identifies the upstream source only. input_sha256 identifies the actual annotated CSV including manual additions.",
+    "Title grouping does not guarantee founder independence. Use --group-field founder_id if that column is verified.",
+    "label_ceo: no test positives; recall and positive-class F1 are null, not evidence of success."
+  ],
+  "metric_policy": "Undefined precision/recall are null. Positive-class F1 is null when test support is zero. Supported macro-F1 lists included labels; the all-label zero-division variant is reported separately."
+}

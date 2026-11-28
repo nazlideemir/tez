@@ -1,0 +1,17 @@
+sample_id,title,output,label_ceo,origin,split,predicted_ce_o,svm_score
+synthetic_ceo_001,Synthetic CE-O 001,Our board made recovering sold units a yearly target and assigned a team to collect them from customers.,1,synthetic,test,0,-0.3314638136374076
+synthetic_ceo_002,Synthetic CE-O 002,We set aside part of next year's budget to refurbish returned devices and sell them again.,1,synthetic,test,0,-0.6405554576183803
+synthetic_ceo_003,Synthetic CE-O 003,Every new product must meet our repairability standard before management approves it for sale.,1,synthetic,test,0,-0.625489582220184
+synthetic_ceo_004,Synthetic CE-O 004,We are investing in a washing line so the same containers can go back to customers after each delivery.,1,synthetic,test,0,-0.726869153478184
+synthetic_ceo_005,Synthetic CE-O 005,Our packaging policy commits us to taking used crates back and putting them into service again.,1,synthetic,test,0,-0.604630207504589
+synthetic_ceo_006,Synthetic CE-O 006,We've assigned staff to salvage usable components from old units because putting them into new builds is a production priority.,1,synthetic,test,0,-0.6878030144956937
+synthetic_ceo_007,Synthetic CE-O 007,We train our production team to sort offcuts for reintegration into new batches and track the share returned to production.,1,synthetic,test,0,-0.6935690768297527
+synthetic_ceo_008,Synthetic CE-O 008,Next year we will measure each product line by how much material it recovers at end of life.,1,synthetic,test,0,-0.6918694452204894
+synthetic_ceo_009,Synthetic CE-O 009,Our management set a target to lower electricity use at the factory by ten percent.,0,synthetic,test,0,-0.6714538474850014
+synthetic_ceo_010,Synthetic CE-O 010,We reused a few boxes once when we ran out of packaging at an event.,0,synthetic,test,0,-0.49113827654611186
+synthetic_ceo_011,Synthetic CE-O 011,We attended a circular economy conference and heard how other companies refurbish their products.,0,synthetic,test,0,-0.09580709487372663
+synthetic_ceo_012,Synthetic CE-O 012,We want to expand into two new markets and increase the number of products we sell.,0,synthetic,test,0,-0.7415469090467246
+synthetic_ceo_013,Synthetic CE-O 013,We considered a take-back program but decided against committing staff or money to it.,0,synthetic,test,0,-0.7040538101917805
+synthetic_ceo_014,Synthetic CE-O 014,Our new coating lengthens the lifetime of the display during shipping tests.,0,synthetic,test,0,-0.46871490326981824
+synthetic_ceo_015,Synthetic CE-O 015,We track our carbon footprint and plan to switch to renewable electricity.,0,synthetic,test,0,-0.6438522299287186
+synthetic_ceo_016,Synthetic CE-O 016,One of our suppliers repairs its old machinery and we mentioned it in our newsletter.,0,synthetic,test,0,-0.6377329730459662

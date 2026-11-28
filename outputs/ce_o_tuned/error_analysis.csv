@@ -1,0 +1,58 @@
+﻿test_set,sample_id,source_group,model,error,expected_ce_o,predicted_ce_o,score,threshold,output
+original,startup_interviews_000262,How to Talk to Users - Five great questions that everyone can ask during their early customer interviews,random_forest_tuned,FP,0,1,0.7192381639831467,0.715169923049246,I think that there are 5 great questions that everyone can ask during their early customer interviews. The
+original,startup_interviews_000420,Startup School Q&A Week 1 - ＜Untitled Chapter 1＞,random_forest_tuned,FP,0,1,0.7226687388997926,0.715169923049246,Okay. Any questions? Have you experienced any difference between doing a in person interview versus a online of it. Awesome.
+original,startup_interviews_000424,Tips For Technical Startup Founders ｜ Startup School - Outro,svm_tuned,FP,0,1,-0.12458952424647148,-0.15059333330058813,"Quickly. So, thank you everyone."
+original,startup_interviews_000424,Tips For Technical Startup Founders ｜ Startup School - Outro,random_forest_tuned,FP,0,1,0.772777101561605,0.715169923049246,"Quickly. So, thank you everyone."
+original,startup_interviews_000424,Tips For Technical Startup Founders ｜ Startup School - Outro,bert,FP,0,1,,,"Quickly. So, thank you everyone."
+new_founder_quotes,ceo_real_7,Fairphone,svm,FN,1,0,,,We also have programmes that focus on recycling and the reuse of old phones.
+new_founder_quotes,ceo_real_7,Fairphone,random_forest,FN,1,0,,,We also have programmes that focus on recycling and the reuse of old phones.
+new_founder_quotes,ceo_real_8,Fairphone,random_forest,FP,0,1,,,"one day, my son came to me with a broken Nintendo."
+new_founder_quotes,ceo_real_8,Fairphone,svm_tuned,FP,0,1,-0.035101158261734024,-0.15059333330058813,"one day, my son came to me with a broken Nintendo."
+new_founder_quotes,ceo_real_8,Fairphone,random_forest_tuned,FP,0,1,0.7913046803225708,0.715169923049246,"one day, my son came to me with a broken Nintendo."
+new_founder_quotes,ceo_real_8,Fairphone,bert,FP,0,1,,,"one day, my son came to me with a broken Nintendo."
+new_founder_quotes,ceo_real_9,Back Market,svm,FN,1,0,,,Back Market is a marketplace dedicated to the sales of refurbished products.
+new_founder_quotes,ceo_real_9,Back Market,random_forest,FN,1,0,,,Back Market is a marketplace dedicated to the sales of refurbished products.
+new_founder_quotes,ceo_real_10,Back Market,svm_tuned,FP,0,1,-0.101866011590786,-0.15059333330058813,"It's operating in 17 countries, so in Europe, in the US , and also in Asia now"
+new_founder_quotes,ceo_real_10,Back Market,random_forest_tuned,FP,0,1,0.7294247555155885,0.715169923049246,"It's operating in 17 countries, so in Europe, in the US , and also in Asia now"
+new_founder_quotes,ceo_real_11,TerraCycle / Loop,svm,FN,1,0,,,"Loop was effectively created to be a global platform for reuse, and also act as the waste management function of reuse."
+prior_synthetic,synthetic_ceo_001,Synthetic CE-O 001,svm,FN,1,0,,,Our board made recovering sold units a yearly target and assigned a team to collect them from customers.
+prior_synthetic,synthetic_ceo_002,Synthetic CE-O 002,svm,FN,1,0,,,We set aside part of next year's budget to refurbish returned devices and sell them again.
+prior_synthetic,synthetic_ceo_003,Synthetic CE-O 003,svm,FN,1,0,,,Every new product must meet our repairability standard before management approves it for sale.
+prior_synthetic,synthetic_ceo_004,Synthetic CE-O 004,svm,FN,1,0,,,We are investing in a washing line so the same containers can go back to customers after each delivery.
+prior_synthetic,synthetic_ceo_004,Synthetic CE-O 004,random_forest,FN,1,0,,,We are investing in a washing line so the same containers can go back to customers after each delivery.
+prior_synthetic,synthetic_ceo_005,Synthetic CE-O 005,svm,FN,1,0,,,Our packaging policy commits us to taking used crates back and putting them into service again.
+prior_synthetic,synthetic_ceo_006,Synthetic CE-O 006,svm,FN,1,0,,,We've assigned staff to salvage usable components from old units because putting them into new builds is a production priority.
+prior_synthetic,synthetic_ceo_006,Synthetic CE-O 006,random_forest,FN,1,0,,,We've assigned staff to salvage usable components from old units because putting them into new builds is a production priority.
+prior_synthetic,synthetic_ceo_006,Synthetic CE-O 006,random_forest_tuned,FN,1,0,0.710791011612878,0.715169923049246,We've assigned staff to salvage usable components from old units because putting them into new builds is a production priority.
+prior_synthetic,synthetic_ceo_007,Synthetic CE-O 007,svm,FN,1,0,,,We train our production team to sort offcuts for reintegration into new batches and track the share returned to production.
+prior_synthetic,synthetic_ceo_008,Synthetic CE-O 008,svm,FN,1,0,,,Next year we will measure each product line by how much material it recovers at end of life.
+prior_synthetic,synthetic_ceo_008,Synthetic CE-O 008,random_forest,FN,1,0,,,Next year we will measure each product line by how much material it recovers at end of life.
+prior_synthetic,synthetic_ceo_009,Synthetic CE-O 009,svm_tuned,FP,0,1,-0.040505601800272344,-0.15059333330058813,Our management set a target to lower electricity use at the factory by ten percent.
+prior_synthetic,synthetic_ceo_009,Synthetic CE-O 009,random_forest_tuned,FP,0,1,0.7645476752408431,0.715169923049246,Our management set a target to lower electricity use at the factory by ten percent.
+prior_synthetic,synthetic_ceo_009,Synthetic CE-O 009,bert,FP,0,1,,,Our management set a target to lower electricity use at the factory by ten percent.
+prior_synthetic,synthetic_ceo_010,Synthetic CE-O 010,svm_tuned,FP,0,1,-0.09448780478586503,-0.15059333330058813,We reused a few boxes once when we ran out of packaging at an event.
+prior_synthetic,synthetic_ceo_010,Synthetic CE-O 010,random_forest_tuned,FP,0,1,0.7435857420790044,0.715169923049246,We reused a few boxes once when we ran out of packaging at an event.
+prior_synthetic,synthetic_ceo_010,Synthetic CE-O 010,bert,FP,0,1,,,We reused a few boxes once when we ran out of packaging at an event.
+prior_synthetic,synthetic_ceo_011,Synthetic CE-O 011,random_forest,FP,0,1,,,We attended a circular economy conference and heard how other companies refurbish their products.
+prior_synthetic,synthetic_ceo_011,Synthetic CE-O 011,svm_tuned,FP,0,1,0.0869407851716767,-0.15059333330058813,We attended a circular economy conference and heard how other companies refurbish their products.
+prior_synthetic,synthetic_ceo_011,Synthetic CE-O 011,random_forest_tuned,FP,0,1,0.7865928259099395,0.715169923049246,We attended a circular economy conference and heard how other companies refurbish their products.
+prior_synthetic,synthetic_ceo_011,Synthetic CE-O 011,bert,FP,0,1,,,We attended a circular economy conference and heard how other companies refurbish their products.
+prior_synthetic,synthetic_ceo_012,Synthetic CE-O 012,random_forest,FP,0,1,,,We want to expand into two new markets and increase the number of products we sell.
+prior_synthetic,synthetic_ceo_012,Synthetic CE-O 012,svm_tuned,FP,0,1,-0.07369941390246142,-0.15059333330058813,We want to expand into two new markets and increase the number of products we sell.
+prior_synthetic,synthetic_ceo_012,Synthetic CE-O 012,random_forest_tuned,FP,0,1,0.7575485004456952,0.715169923049246,We want to expand into two new markets and increase the number of products we sell.
+prior_synthetic,synthetic_ceo_012,Synthetic CE-O 012,bert,FP,0,1,,,We want to expand into two new markets and increase the number of products we sell.
+prior_synthetic,synthetic_ceo_013,Synthetic CE-O 013,svm_tuned,FP,0,1,-0.07395040175374713,-0.15059333330058813,We considered a take-back program but decided against committing staff or money to it.
+prior_synthetic,synthetic_ceo_013,Synthetic CE-O 013,random_forest_tuned,FP,0,1,0.7581695175011567,0.715169923049246,We considered a take-back program but decided against committing staff or money to it.
+prior_synthetic,synthetic_ceo_013,Synthetic CE-O 013,bert,FP,0,1,,,We considered a take-back program but decided against committing staff or money to it.
+prior_synthetic,synthetic_ceo_014,Synthetic CE-O 014,random_forest,FP,0,1,,,Our new coating lengthens the lifetime of the display during shipping tests.
+prior_synthetic,synthetic_ceo_014,Synthetic CE-O 014,svm_tuned,FP,0,1,0.057368285799813026,-0.15059333330058813,Our new coating lengthens the lifetime of the display during shipping tests.
+prior_synthetic,synthetic_ceo_014,Synthetic CE-O 014,random_forest_tuned,FP,0,1,0.7726755363641605,0.715169923049246,Our new coating lengthens the lifetime of the display during shipping tests.
+prior_synthetic,synthetic_ceo_014,Synthetic CE-O 014,bert,FP,0,1,,,Our new coating lengthens the lifetime of the display during shipping tests.
+prior_synthetic,synthetic_ceo_015,Synthetic CE-O 015,random_forest,FP,0,1,,,We track our carbon footprint and plan to switch to renewable electricity.
+prior_synthetic,synthetic_ceo_015,Synthetic CE-O 015,svm_tuned,FP,0,1,0.010530742042301795,-0.15059333330058813,We track our carbon footprint and plan to switch to renewable electricity.
+prior_synthetic,synthetic_ceo_015,Synthetic CE-O 015,random_forest_tuned,FP,0,1,0.8220400862285704,0.715169923049246,We track our carbon footprint and plan to switch to renewable electricity.
+prior_synthetic,synthetic_ceo_015,Synthetic CE-O 015,bert,FP,0,1,,,We track our carbon footprint and plan to switch to renewable electricity.
+prior_synthetic,synthetic_ceo_016,Synthetic CE-O 016,random_forest,FP,0,1,,,One of our suppliers repairs its old machinery and we mentioned it in our newsletter.
+prior_synthetic,synthetic_ceo_016,Synthetic CE-O 016,svm_tuned,FP,0,1,0.08234524788618022,-0.15059333330058813,One of our suppliers repairs its old machinery and we mentioned it in our newsletter.
+prior_synthetic,synthetic_ceo_016,Synthetic CE-O 016,random_forest_tuned,FP,0,1,0.7950118355088406,0.715169923049246,One of our suppliers repairs its old machinery and we mentioned it in our newsletter.
+prior_synthetic,synthetic_ceo_016,Synthetic CE-O 016,bert,FP,0,1,,,One of our suppliers repairs its old machinery and we mentioned it in our newsletter.

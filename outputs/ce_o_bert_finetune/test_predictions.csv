@@ -1,0 +1,113 @@
+﻿test_set,sample_id,source_group,expected_ce_o,finetuned_seed_42,finetuned_seed_42_probability,finetuned_seed_43,finetuned_seed_43_probability
+original,startup_interviews_000001,The Secrets to YC's Essential Startup Advice with Y Combinator with Michael Seibel - Don't make decisions based on fear alone Take some time to think about what happens if things go right,0,0,0.001163707347586751,0,0.0009379757102578878
+original,startup_interviews_000004,The Secrets to YC's Essential Startup Advice with Y Combinator with Michael Seibel - Take care of your mental health Because no one else will..,0,0,0.001170411822386086,0,0.0009404267184436321
+original,startup_interviews_000015,How to Launch (Again and Again) - Types of launch,0,0,0.0011291265254840255,0,0.0009103756165131927
+original,startup_interviews_000017,How to Launch (Again and Again) - Friends and family launch,0,0,0.0010734774405136704,0,0.0009789674077183008
+original,startup_interviews_000020,How To Talk To Users ｜ Startup School - Follow ups & Don't ask these questions,0,0,0.0011838373029604554,0,0.0009032540256157517
+original,startup_interviews_000031,"Elon Musk ： How to Build the Future - If you were 22 today, what would the five problems that you would think about working on？",0,0,0.0011565026361495256,0,0.0010689113987609744
+original,startup_interviews_000045,Setting KPIs and Goals ｜ Startup School - Setting Targets - Top Down & Bottom Up,0,0,0.0011250488460063934,0,0.0008824166725389659
+original,startup_interviews_000046,Setting KPIs and Goals ｜ Startup School - Setting the Right KPI Goals for Prioritization,0,0,0.001125712413340807,0,0.0008982675499282777
+original,startup_interviews_000047,Setting KPIs and Goals ｜ Startup School - 5 Things That Should & Should Not End Up on Your Task List,0,0,0.0012690604198724031,0,0.0009112426778301597
+original,startup_interviews_000050,Setting KPIs and Goals ｜ Startup School - How to Prioritize Your Time in the Startup,0,0,0.0013087989063933492,0,0.0010076550533995032
+original,startup_interviews_000051,How to Plan an MVP - Lean MVP,0,0,0.0011367626721039414,0,0.0009692956227809191
+original,startup_interviews_000062,If It Takes More than a Month to Build it's not MVP ｜ Y Combinator Partner Michael Seibel - What Is Important for a Startup,0,0,0.0010768206557258964,0,0.0009167070966213942
+original,startup_interviews_000066,Michael Seibel - Internal motivation,0,0,0.0011802819790318608,0,0.0009592418209649622
+original,startup_interviews_000070,How Investors Measure Startups Q&A - Intro,0,0,0.0010869213147088885,0,0.0010215401416644454
+original,startup_interviews_000071,How Investors Measure Startups Q&A - Should I raise or not,0,0,0.0011263146298006177,0,0.0008804807439446449
+original,startup_interviews_000072,How Investors Measure Startups Q&A - Clarity,0,0,0.0011218056315556169,0,0.0009676385088823736
+original,startup_interviews_000082,How to Evaluate Startup Ideas - YC doesn't just fund companies with traction,0,0,0.0011852867901325226,0,0.0009449481149204075
+original,startup_interviews_000094,How to Start a Hard Tech Startup with Sam Altman @ MIT - Silicon Valley,0,0,0.001142625231295824,0,0.0009763401467353106
+original,startup_interviews_000097,How to Start a Hard Tech Startup with Sam Altman @ MIT - Intro,0,0,0.0014068210730329156,0,0.001096530118957162
+original,startup_interviews_000100,How to Start a Hard Tech Startup with Sam Altman @ MIT - How to get good at business,0,0,0.0011137296678498387,0,0.0009724670089781284
+original,startup_interviews_000105,"The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator - ＜Untitled Chapter 1＞",0,0,0.0011416194029152393,0,0.0010475420858711004
+original,startup_interviews_000109,"The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator - Ordinary vs Extraordinary Copying those around you and expecting success",0,0,0.0012179740006104112,0,0.0009450052166357636
+original,startup_interviews_000113,How to Succeed with a Startup - ‘I’ve got it’,0,0,0.0013077155454084277,0,0.0012767128646373749
+original,startup_interviews_000116,How to Succeed with a Startup - Platform shifts,0,0,0.0010993977775797248,0,0.0009422662551514804
+original,startup_interviews_000117,How to Succeed with a Startup - Sensible business model,0,0,0.001171567477285862,0,0.0013406624784693122
+original,startup_interviews_000130,How to Succeed with a Startup - Momentum,0,0,0.0012106490321457386,0,0.0009798071114346385
+original,startup_interviews_000139,How to Lead - Personal integrity and commitment,0,0,0.0012020716676488519,0,0.0009427000186406076
+original,startup_interviews_000150,Nine Business Models and the Metrics Investors Want - Gross Mrl Churn,0,0,0.0010854839347302914,0,0.0009565316722728312
+original,startup_interviews_000153,Michael Seibel - Spec the ideas out and assign tasks,0,0,0.0018113289261236787,0,0.0011614072136580944
+original,startup_interviews_000154,Michael Seibel - Pick the hards first,0,0,0.0012080962769687176,0,0.0013486735988408327
+original,startup_interviews_000159,Michael Seibel - Put someone in charge of product,0,0,0.0015363278798758984,0,0.0015136179281398654
+original,startup_interviews_000164,"Sam Altman on Choosing Projects, Creating Value, and Finding Purpose - Poker",0,0,0.0011967773316428065,0,0.0010202120756730437
+original,startup_interviews_000166,All About Pivoting - Scoring ideas,0,0,0.0011763866059482098,0,0.0009125028154812753
+original,startup_interviews_000168,All About Pivoting - People wait too long to pivot,0,0,0.0010574396001175046,0,0.0009212453151121736
+original,startup_interviews_000171,All About Pivoting - Introduction,0,0,0.0015775604406371713,0,0.0012339060194790363
+original,startup_interviews_000176,How to Build An MVP ｜ Startup School - Stripe,0,0,0.001243735197931528,0,0.000989023596048355
+original,startup_interviews_000189,How to Pitch Your Startup - YC application,0,0,0.001121513545513153,0,0.0009189391857944429
+original,startup_interviews_000191,How to Get and Evaluate Startup Ideas ｜ Startup School - Finding a promising idea,0,0,0.0014251330867409706,0,0.0010850140824913979
+original,startup_interviews_000197,The Best Way To Launch Your Startup ｜ Startup School - Launching Your Startup,0,0,0.0014190184883773327,0,0.0009854105301201344
+original,startup_interviews_000203,Michael Seibel's Advice For Young Entrepreneurs (CEO@Y Combinator) ｜ Decode Innovation Conference - Know About Competition,0,0,0.001308534061536193,0,0.0011794930323958397
+original,startup_interviews_000210,Michael Seibel's Advice For Young Entrepreneurs (CEO@Y Combinator) ｜ Decode Innovation Conference - Losing the faith,0,0,0.0011434364132583141,0,0.000903336622286588
+original,startup_interviews_000227,Opportunities and Challenges in Entrepreneurship ｜ CEO of Y Combinator ｜ Michael Seibel - ＜Untitled Chapter 1＞,0,0,0.0011951938504353166,0,0.00105621840339154
+original,startup_interviews_000240,How to Apply And Succeed at Y Combinator ｜ Startup School - Other Reasons Why People Don't Apply to YC,0,0,0.0011588763445615768,0,0.0009929711231961846
+original,startup_interviews_000242,How to Apply And Succeed at Y Combinator ｜ Startup School - Weird Reasons Not to Apply to YC,0,0,0.0013948313426226377,0,0.0021708854474127293
+original,startup_interviews_000245,Building Culture - Culture drives behavior,0,0,0.0013243764406070113,0,0.0010090903379023075
+original,startup_interviews_000249,Building Culture - Introduction,0,0,0.0013107374543324113,0,0.0010295636020600796
+original,startup_interviews_000251,Building Culture - Discuss diversity,0,0,0.0012781613040715456,0,0.0009607350220903754
+original,startup_interviews_000252,Building Culture - Conclusion,0,0,0.0013635760406032205,0,0.0012313853949308395
+original,startup_interviews_000253,Building Culture - Align culture with customer,0,0,0.0010696470271795988,0,0.0009542224579490721
+original,startup_interviews_000258,"How to Talk to Users - 2. Talk specifics, not hypotheticals",0,0,0.0011506984010338783,0,0.0009139463654719293
+original,startup_interviews_000260,How to Talk to Users - conclusion,0,0,0.00164376525208354,0,0.0018395299557596445
+original,startup_interviews_000261,"How to Talk to Users - 3. Listen, don’t talk",0,0,0.0012252639280632138,0,0.0010326146148145199
+original,startup_interviews_000262,How to Talk to Users - Five great questions that everyone can ask during their early customer interviews,0,1,0.6090449094772339,0,0.005648273508995771
+original,startup_interviews_000264,How to Talk to Users - 2.2. Prototype stage – Framework to identify your best first customer,0,0,0.001156467478722334,0,0.0009507680661045015
+original,startup_interviews_000268,How to Talk to Users - Introduction,0,0,0.0012773009948432446,0,0.0011407193960621953
+original,startup_interviews_000269,How to Talk to Users - 2.1. Prototype stage - Identify your best first customer,0,0,0.001607406884431839,0,0.0013704245211556554
+original,startup_interviews_000270,How to Talk to Users - Write code and talk to users,0,0,0.0013914196752011776,0,0.0010157715296372771
+original,startup_interviews_000298,Modern Startup Funding - Modern earlystage financing,0,0,0.0011078064562752843,0,0.000953280134126544
+original,startup_interviews_000299,Modern Startup Funding - The Safe,0,0,0.0011916318908333778,0,0.0010818728478625417
+original,startup_interviews_000304,Modern Startup Funding - Series A Financing,0,0,0.0011174024548381567,0,0.0009425657335668802
+original,startup_interviews_000317,Advice for Hard-tech and Biotech Founders - AirX - Launch a simplified version,0,0,0.0012281910749152303,0,0.001129321288317442
+original,startup_interviews_000329,Advice for Hard-tech and Biotech Founders - Outline,0,0,0.0018859548727050424,0,0.001666736090555787
+original,startup_interviews_000332,Advice for Hard-tech and Biotech Founders - Introduction,0,0,0.0011776518076658249,0,0.0010256057139486074
+original,startup_interviews_000333,Advice for Hard-tech and Biotech Founders - Heavy MVP,0,0,0.001217035809531808,0,0.0009241399238817394
+original,startup_interviews_000361,How to Set KPIs and Goals - Setting your primary metric,0,0,0.0012546440120786428,0,0.001215460360981524
+original,startup_interviews_000362,How to Set KPIs and Goals - Guidelines for defining a goal,0,0,0.0014110531192272902,0,0.000994869857095182
+original,startup_interviews_000372,"50 Entrepreneurs share priceless advice - 27) Elon Musk - Tesla, SpaceX",0,0,0.0016582459211349487,0,0.001560753327794373
+original,startup_interviews_000378,50 Entrepreneurs share priceless advice - 30) Paul Graham - Y Combinator,0,0,0.0013259099796414375,0,0.0013197176158428192
+original,startup_interviews_000386,50 Entrepreneurs share priceless advice - 11) Robert Greene - 'Mastery,0,0,0.0015482973540201783,0,0.0015303748659789562
+original,startup_interviews_000402,50 Entrepreneurs share priceless advice - 25) Brian Chesky - Airbnb,0,0,0.0022766783367842436,0,0.002716097282245755
+original,startup_interviews_000404,"50 Entrepreneurs share priceless advice - 36) Jason Fried, Basecamp",0,0,0.0015735975466668606,0,0.0011836106423288584
+original,startup_interviews_000405,50 Entrepreneurs share priceless advice - 49) Tim Ferriss - 4 Hour Work Week,0,0,0.001257559866644442,0,0.0010926603572443128
+original,startup_interviews_000413,50 Entrepreneurs share priceless advice - 40) Tony Hsieh - Zappos,0,0,0.0013183689443394542,0,0.001110872020944953
+original,startup_interviews_000417,50 Entrepreneurs share priceless advice - 43) Andrew Ljung - Soundcloud,0,0,0.0014146413886919618,0,0.0012427547480911016
+original,startup_interviews_000420,Startup School Q&A Week 1 - ＜Untitled Chapter 1＞,0,0,0.004671005066484213,0,0.004058963619172573
+original,startup_interviews_000422,Tips For Technical Startup Founders ｜ Startup School - How the role evolved from ideating to hiring,0,0,0.0010823290795087814,0,0.0008956108940765262
+original,startup_interviews_000424,Tips For Technical Startup Founders ｜ Startup School - Outro,0,0,0.34116703271865845,0,0.0066993748769164085
+original,startup_interviews_000426,Tips For Technical Startup Founders ｜ Startup School - What Happens In The Launch Stage？,0,0,0.0011004427215084434,0,0.0008807111880742013
+original,startup_interviews_000429,Tips For Technical Startup Founders ｜ Startup School - What Does a Technical Founder Do？,0,0,0.001285891979932785,0,0.0008991144713945687
+original,startup_interviews_000433,The Real Product Market Fit by Michael Seibel - Building a successful company is not a single variable problem,0,0,0.0010960549116134644,0,0.0009538957383483648
+original,startup_interviews_000441,How Startup Fundraising Works ｜ Startup School - Wrap up - This isn't for you,0,0,0.0012785326689481735,0,0.0010007255477830768
+original,startup_interviews_000445,Startup Pricing 101 - How to optimize prices,0,0,0.0011884539853781462,0,0.0009246784611605108
+original,startup_interviews_000458,How Not To Start A Startup ｜ Michael Seibel ｜ Talk and Q&A - Two Mental Models for Investors,0,0,0.0011359589407220483,0,0.0009125829092226923
+original,startup_interviews_000465,Should You Start A Startup？ ｜ Startup School - Startup resilience - Initial motivation isn't important,0,0,0.001173078897409141,0,0.000939361983910203
+original,startup_interviews_000481,Building Product - Pivot vs Iterate,0,0,0.001295067835599184,0,0.0009397468529641628
+original,startup_interviews_000483,Building Product - Which customers should you go after first？ (the easy ones!),0,0,0.001110090408474207,0,0.000921340542845428
+original,startup_interviews_000491,How to Work Together - Introduction,0,0,0.0015936709241941571,0,0.0019427763763815165
+original,startup_interviews_000493,Analytics for Startups - Which metric do you pick？,0,0,0.001184695167466998,0,0.001034035230986774
+original,startup_interviews_000502,Analytics for Startups - Stack over Time,0,0,0.0010475806193426251,0,0.0009431203943677247
+original,startup_interviews_000515,Brutally Honest Advice From Steve Jobs ｜ BEST SPEECH Ever! (HQ Version) - How Can You Get Fired from a Company You'Ve Started,0,0,0.001502323430031538,0,0.001305058365687728
+original,startup_interviews_000549,Building Minimal Viable Product with Michael Seibel ｜ Decode Academy UC Berkeley Course Fall 2020 - Accelerators,0,0,0.0010759900324046612,0,0.0008779249037615955
+new_founder_quotes,ceo_real_7,Fairphone,1,1,0.8458400964736938,1,0.871196448802948
+new_founder_quotes,ceo_real_8,Fairphone,0,1,0.6900658011436462,0,0.048607587814331055
+new_founder_quotes,ceo_real_9,Back Market,1,1,0.7860944271087646,1,0.9118728041648865
+new_founder_quotes,ceo_real_10,Back Market,0,1,0.7256683111190796,1,0.6253395676612854
+new_founder_quotes,ceo_real_11,TerraCycle / Loop,1,1,0.8150516748428345,1,0.8903576731681824
+prior_synthetic,synthetic_ceo_001,Synthetic CE-O 001,1,1,0.8208577632904053,0,0.2682855427265167
+prior_synthetic,synthetic_ceo_002,Synthetic CE-O 002,1,1,0.8612696528434753,0,0.207818403840065
+prior_synthetic,synthetic_ceo_003,Synthetic CE-O 003,1,1,0.8407575488090515,1,0.9018368721008301
+prior_synthetic,synthetic_ceo_004,Synthetic CE-O 004,1,1,0.8425688743591309,1,0.8306593894958496
+prior_synthetic,synthetic_ceo_005,Synthetic CE-O 005,1,1,0.8558177351951599,1,0.8917868137359619
+prior_synthetic,synthetic_ceo_006,Synthetic CE-O 006,1,1,0.8041102886199951,0,0.17296364903450012
+prior_synthetic,synthetic_ceo_007,Synthetic CE-O 007,1,1,0.865039050579071,1,0.8372694849967957
+prior_synthetic,synthetic_ceo_008,Synthetic CE-O 008,1,1,0.8333425521850586,1,0.9473709464073181
+prior_synthetic,synthetic_ceo_009,Synthetic CE-O 009,0,1,0.8457165956497192,1,0.9010680317878723
+prior_synthetic,synthetic_ceo_010,Synthetic CE-O 010,0,1,0.8187811970710754,0,0.04268889129161835
+prior_synthetic,synthetic_ceo_011,Synthetic CE-O 011,0,1,0.8364438414573669,0,0.025785498321056366
+prior_synthetic,synthetic_ceo_012,Synthetic CE-O 012,0,1,0.8377504348754883,0,0.3775348365306854
+prior_synthetic,synthetic_ceo_013,Synthetic CE-O 013,0,1,0.832162618637085,0,0.023015091195702553
+prior_synthetic,synthetic_ceo_014,Synthetic CE-O 014,0,1,0.8605631589889526,1,0.9420689940452576
+prior_synthetic,synthetic_ceo_015,Synthetic CE-O 015,0,1,0.8612760305404663,1,0.9310643672943115
+prior_synthetic,synthetic_ceo_016,Synthetic CE-O 016,0,1,0.6781160235404968,0,0.01143109705299139

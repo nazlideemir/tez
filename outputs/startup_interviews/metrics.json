@@ -1,0 +1,144 @@
+{
+  "dataset_revision": "53b60be6fd664850b4d8bb4a653c81a93bf9e7c9",
+  "input_file": "data/startup_interviews/annotation_template.csv",
+  "rows_annotated": 456,
+  "rows_skipped_incomplete": 105,
+  "train_rows": 365,
+  "test_rows": 91,
+  "train_sources": 361,
+  "test_sources": 91,
+  "split_group": "title",
+  "seed": 42,
+  "subset_accuracy": 0.9010989010989011,
+  "per_label": {
+    "label_ip": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.978021978021978
+    },
+    "label_go": {
+      "precision": 0.8333333333333334,
+      "recall": 0.45454545454545453,
+      "f1": 0.5882352941176471,
+      "accuracy": 0.9230769230769231
+    },
+    "label_ceo": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 1.0
+    }
+  },
+  "top_terms": {
+    "label_ip": {
+      "positive": [
+        "think and",
+        "got no",
+        "they stay",
+        "we",
+        "mission",
+        "for fun",
+        "and got",
+        "things",
+        "in in",
+        "time in",
+        "stay",
+        "and better",
+        "apple",
+        "the world",
+        "better"
+      ],
+      "negative": [
+        "so",
+        "you",
+        "like",
+        "your",
+        "yc",
+        "are",
+        "people",
+        "is the",
+        "these",
+        "will",
+        "can",
+        "here",
+        "very",
+        "users",
+        "this"
+      ]
+    },
+    "label_go": {
+      "positive": [
+        "growth",
+        "grow",
+        "week",
+        "users",
+        "kpi",
+        "revenue",
+        "idea",
+        "month",
+        "to grow",
+        "growing",
+        "percent",
+        "kpis",
+        "metric",
+        "weekly",
+        "primary"
+      ],
+      "negative": [
+        "founders",
+        "who",
+        "with",
+        "mvp",
+        "know",
+        "think",
+        "you know",
+        "my",
+        "investors",
+        "launch",
+        "whether",
+        "stage",
+        "working",
+        "customers",
+        "yc"
+      ]
+    },
+    "label_ceo": {
+      "positive": [
+        "dramatically increasing",
+        "increasing lifetime",
+        "output dramatically",
+        "increasing",
+        "dramatically",
+        "to harness",
+        "economy approach",
+        "harness circular",
+        "harness",
+        "circular economy",
+        "circular",
+        "longevity in",
+        "with longevity",
+        "range with",
+        "our range"
+      ],
+      "negative": [
+        "you",
+        "the",
+        "to",
+        "that",
+        "is",
+        "of",
+        "what",
+        "your",
+        "so",
+        "it",
+        "we",
+        "they",
+        "and",
+        "instruction",
+        "for"
+      ]
+    }
+  },
+  "caution": "Exploratory baseline only; metrics depend on human annotation quality."
+}

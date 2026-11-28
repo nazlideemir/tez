@@ -1,0 +1,160 @@
+{
+  "baseline": "/Users/nazlidemir/Desktop/tez/tez/outputs/startup_interviews_svm_v4",
+  "original_sha256": "89e6807f13cb2433980dbd2550cebe1ff5e938119e9765e22e453ac5bbdc29de",
+  "expansion_sha256": "182bec5d3593fd5c24e3414311e5bb9cc717ac715dd45a625dafe9ff45d12577",
+  "training_rows": 377,
+  "training_positive_before": 7,
+  "training_positive_after": 11,
+  "training_added_real": 6,
+  "training_added_synthetic_negatives": 6,
+  "test_results": {
+    "original": {
+      "rows": 91,
+      "baseline": {
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "accuracy": 1.0,
+        "balanced_accuracy": null,
+        "support_positive": 0,
+        "support_negative": 91,
+        "predicted_positive": 0,
+        "confusion_matrix": {
+          "tn": 91,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        },
+        "positive_class_evaluable": false
+      },
+      "expanded_svm": {
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "accuracy": 1.0,
+        "balanced_accuracy": null,
+        "support_positive": 0,
+        "support_negative": 91,
+        "predicted_positive": 0,
+        "confusion_matrix": {
+          "tn": 91,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        },
+        "positive_class_evaluable": false
+      }
+    },
+    "new_founder_quotes": {
+      "rows": 5,
+      "baseline": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.4,
+        "balanced_accuracy": 0.5,
+        "support_positive": 3,
+        "support_negative": 2,
+        "predicted_positive": 0,
+        "confusion_matrix": {
+          "tn": 2,
+          "fp": 0,
+          "fn": 3,
+          "tp": 0
+        },
+        "positive_class_evaluable": true
+      },
+      "expanded_svm": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.4,
+        "balanced_accuracy": 0.5,
+        "support_positive": 3,
+        "support_negative": 2,
+        "predicted_positive": 0,
+        "confusion_matrix": {
+          "tn": 2,
+          "fp": 0,
+          "fn": 3,
+          "tp": 0
+        },
+        "positive_class_evaluable": true
+      }
+    },
+    "real_combined": {
+      "rows": 96,
+      "baseline": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.96875,
+        "balanced_accuracy": 0.5,
+        "support_positive": 3,
+        "support_negative": 93,
+        "predicted_positive": 0,
+        "confusion_matrix": {
+          "tn": 93,
+          "fp": 0,
+          "fn": 3,
+          "tp": 0
+        },
+        "positive_class_evaluable": true
+      },
+      "expanded_svm": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.96875,
+        "balanced_accuracy": 0.5,
+        "support_positive": 3,
+        "support_negative": 93,
+        "predicted_positive": 0,
+        "confusion_matrix": {
+          "tn": 93,
+          "fp": 0,
+          "fn": 3,
+          "tp": 0
+        },
+        "positive_class_evaluable": true
+      }
+    },
+    "prior_synthetic": {
+      "rows": 16,
+      "baseline": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "support_positive": 8,
+        "support_negative": 8,
+        "predicted_positive": 0,
+        "confusion_matrix": {
+          "tn": 8,
+          "fp": 0,
+          "fn": 8,
+          "tp": 0
+        },
+        "positive_class_evaluable": true
+      },
+      "expanded_svm": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "support_positive": 8,
+        "support_negative": 8,
+        "predicted_positive": 0,
+        "confusion_matrix": {
+          "tn": 8,
+          "fp": 0,
+          "fn": 8,
+          "tp": 0
+        },
+        "positive_class_evaluable": true
+      }
+    }
+  }
+}

@@ -12,36 +12,26 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.svm import LinearSVC
 
+from bert_ceo import BERT_MAX_LENGTH, BERT_MODEL, BERT_REVISION, encode_bert, load_bert, token_lengths
 from improve_ceo import load_experiment
 from train_baseline import binary_metrics
-
-BERT_MODEL = "google-bert/bert-base-uncased"
-BERT_REVISION = "86b5e0934494bd15c9632b12f734a8a67f723594"
-BERT_MAX_LENGTH = 256
+from tune_ceo import model_scores, tune_models
 
 
-def bert_features(texts, checkpoint):
-    import numpy as np
-    import torch
-    from transformers import AutoModel, AutoTokenizer
-
-    torch.set_num_threads(4)
-    tokenizer = AutoTokenizer.from_pretrained(checkpoint, revision=BERT_REVISION)
-    model = AutoModel.from_pretrained(checkpoint, revision=BERT_REVISION, use_safetensors=True)
-    model.eval()
-    embeddings = []
-    with torch.inference_mode():
-        for start in range(0, len(texts), 8):
-            inputs = tokenizer(texts[start:start + 8], padding=True, truncation=True,
-                               max_length=BERT_MAX_LENGTH, return_tensors="pt")
-            hidden = model(**inputs).last_hidden_state
-            mask = inputs.attention_mask.unsqueeze(-1)
-            pooled = (hidden * mask).sum(dim=1) / mask.sum(dim=1)
-            embeddings.append(torch.nn.functional.normalize(pooled).numpy())
-    return np.concatenate(embeddings)
+def bert_features(texts, checkpoint, audit=None):
+    tokenizer, model = load_bert(checkpoint)
+    if audit is not None:
+        for section, section_texts in audit.items():
+            lengths = token_lengths(tokenizer, section_texts)
+            audit[section] = {"rows": len(lengths), "max_tokens": max(lengths, default=0),
+                              "above_256": sum(n > 256 for n in lengths),
+                              "above_512": sum(n > 512 for n in lengths)}
+    return encode_bert(texts, tokenizer, model, BERT_MAX_LENGTH)
 
 
-def run(data, baseline, output, checkpoint=None):
+def run(data, baseline, output, checkpoint=None, tune=False):
+    if output.exists():
+        raise FileExistsError(f"Choose a new output directory: {output}")
     training, original, fresh, synthetic, manifest, _ = load_experiment(data, baseline)
     seed = manifest["seed"]
     cases = original + fresh + synthetic
@@ -56,12 +46,20 @@ def run(data, baseline, output, checkpoint=None):
                                        RandomForestClassifier(n_estimators=300, class_weight="balanced",
                                                               random_state=seed, n_jobs=4)),
     }
+    tuned, cv_report = tune_models(training, seed, classifiers) if tune else ({}, None)
     predictions = {}
     for name, classifier in classifiers.items():
         classifier.fit(train_text, train_y)
         predictions[name] = classifier.predict(test_text).tolist()
+    scores = {}
+    for name, (classifier, threshold) in tuned.items():
+        scores[name] = model_scores(classifier, test_text)
+        predictions[name] = (scores[name] >= threshold).astype(int).tolist()
+        classifiers[name] = classifier
+    token_audit = {"train": train_text, "real_test": test_text[:len(original) + len(fresh)],
+                   "synthetic_test": test_text[len(original) + len(fresh):]} if tune else None
     if checkpoint:
-        embeddings = bert_features(train_text + test_text, checkpoint)
+        embeddings = bert_features(train_text + test_text, checkpoint, token_audit)
         classifier = LogisticRegression(class_weight="balanced", max_iter=2000, random_state=seed)
         classifier.fit(embeddings[:len(training)], train_y)
         predictions["bert"] = classifier.predict(embeddings[len(training):]).tolist()
@@ -83,6 +81,11 @@ def run(data, baseline, output, checkpoint=None):
             name: binary_metrics(test_y[indices], pred[indices]) for name, pred in predictions.items()
         } for section, indices in sections.items()},
     }
+    if tune:
+        report["grouped_cv"] = cv_report
+        report["test_role"] = "Previously inspected development test; not an independent final evaluation."
+        if checkpoint:
+            report["bert"]["token_lengths"] = token_audit
     output.mkdir(parents=True, exist_ok=False)
     (output / "metrics.json").write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     with (output / "test_predictions.csv").open("w", encoding="utf-8-sig", newline="") as handle:
@@ -92,10 +95,26 @@ def run(data, baseline, output, checkpoint=None):
             section = "original" if i < first else "new_founder_quotes" if i < second else "prior_synthetic"
             writer.writerow([section, row["sample_id"], row["source_group"], test_y[i],
                              *(p[i] for p in predictions.values())])
+    if tune:
+        with (output / "error_analysis.csv").open("w", encoding="utf-8-sig", newline="") as handle:
+            writer = csv.writer(handle)
+            writer.writerow(["test_set", "sample_id", "source_group", "model", "error",
+                             "expected_ce_o", "predicted_ce_o", "score", "threshold", "output"])
+            for i, row in enumerate(cases):
+                section = "original" if i < first else "new_founder_quotes" if i < second else "prior_synthetic"
+                for name, pred in predictions.items():
+                    if pred[i] != test_y[i]:
+                        writer.writerow([section, row["sample_id"], row["source_group"], name,
+                                         "FP" if pred[i] else "FN", test_y[i], pred[i],
+                                         scores[name][i] if name in tuned else "",
+                                         tuned[name][1] if name in tuned else "", row["output"]])
     for name, classifier in classifiers.items():
         bundle = {"model": classifier, "label": "label_ceo", "text_fields": ("output",)}
         if name == "bert":
             bundle["feature_extractor"] = report["bert"]
+        if name in tuned:
+            bundle["decision_threshold"] = tuned[name][1]
+            bundle["score_method"] = "decision_function" if name.startswith("svm") else "predict_proba[:, 1]"
         joblib.dump(bundle, output / f"{name}.joblib")
     return report
 
@@ -104,9 +123,22 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=Path("data/startup_interviews"))
     parser.add_argument("--baseline-dir", type=Path, default=Path("outputs/startup_interviews_svm_v4"))
-    parser.add_argument("--output-dir", type=Path, default=Path("outputs/ce_o_model_comparison"))
+    parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--bert-checkpoint", default=BERT_MODEL, help="Official BERT identifier or local checkpoint directory.")
     parser.add_argument("--skip-bert", action="store_true")
+    parser.add_argument("--tune", action="store_true", help="Tune SVM and Random Forest on grouped training folds.")
+    parser.add_argument("--bert-length-study", action="store_true",
+                        help="Compare BERT 256, BERT 512 and overlapping 256-token windows.")
     args = parser.parse_args()
-    print(json.dumps(run(args.data_dir, args.baseline_dir, args.output_dir,
-                         None if args.skip_bert else args.bert_checkpoint), indent=2, allow_nan=False))
+    if args.bert_length_study:
+        if args.skip_bert or args.tune:
+            parser.error("--bert-length-study cannot be combined with --skip-bert or --tune.")
+        from compare_bert_lengths import run_length_study
+
+        destination = args.output_dir or Path("outputs/ce_o_bert_lengths")
+        report = run_length_study(args.data_dir, args.baseline_dir, destination, args.bert_checkpoint)
+        print(json.dumps(report, indent=2, allow_nan=False))
+        raise SystemExit(0)
+    destination = args.output_dir or Path("outputs/ce_o_model_comparison")
+    print(json.dumps(run(args.data_dir, args.baseline_dir, destination,
+                         None if args.skip_bert else args.bert_checkpoint, tune=args.tune), indent=2, allow_nan=False))

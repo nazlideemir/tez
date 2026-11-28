@@ -1,0 +1,5 @@
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+
+# Keep experiment inputs and outputs byte-for-byte reproducible.
+data/** -text
+outputs/** -text
