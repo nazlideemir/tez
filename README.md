@@ -99,7 +99,9 @@ Kelime listeleri kodlama ölçütlerinden yazıldı, v9 eğitim satırlarındaki
 
 `outputs/fuzzy_v9/model_comparison.csv` v9 testi (168 satır) ve iki harici setin birleşimi (54 satır) için sonuçları, `fuzzy_evidence.csv` her karar için seçilen cümleyi ve üyelikleri verir. `fuzzy_models.joblib` yaklaşık 70 MB olduğu için depoya eklenmez, komut onu yeniden üretir.
 
-**Sınırlar:** Pozitif örnek azdır ve F1 farklarının çoğunun %95 aralığı sıfırı içerir. Harici etiketleri ve eğitim etiketlerinin bir bölümünü yapay zekâ verdi, kuralları da yapay zekâ yazdı. Bu nedenle uyumun bir kısmı ortak yorumdan kaynaklanabilir. Kurallar eğitim satırlarında düzeltildiği için fuzzy modellerin kat dışı skorları iyimserdir. Test hatalarına bakılarak kural değiştirilirse yeni, insan etiketli bir test seti gerekir.
+**Sınırlar:** Pozitif örnek azdır ve F1 farklarının çoğunun %95 aralığı sıfırı içerir. Harici etiketleri ve eğitim etiketlerinin bir bölümünü yapay zekâ verdi, kuralları da yapay zekâ desteğiyle yazdık. Bu nedenle uyumun bir kısmı ortak yorumdan kaynaklanabilir. Kurallar eğitim satırlarında düzeltildiği için fuzzy modellerin kat dışı skorları iyimserdir. Test hatalarına bakılarak kural değiştirilirse yeni, insan etiketli bir test seti gerekir.
+
+**Etiket kontrolü:** Yapay zekânın (ChatGPT) verdiği etiketleri Nazlı Demir ve Eylül Önsal gözden geçirdi. Bu kontrol v9 tablosunda 173 satırı ve harici setteki 54 pasajı kapsar. Veri dosyalarındaki `ai_labeled` ve `single_ai_review` değerleri etiketin ilk kaynağını gösterir. İki bağımsız kodlayıcı arasındaki uyum ölçülmedi. İlk 114 metni 29 Kasım 2026’da Nazlı Demir, kalan 113 metni 30 Kasım 2026’da Eylül Önsal kontrol etti ve değiştirilmesi gereken etiket bulunmadı. Kayıt `data/startup_interviews/label_review_v1.csv` dosyasındadır ve 30 Aralık 2026’da yazarların beyanına göre oluşturuldu. v9 etiketleri, 28 Kasım 2026’da depoya eklenen v8 tablosunun etiketleriyle aynıdır.
 
 ## 5. Kısa kodlama hatırlatması
 
