@@ -1,0 +1,667 @@
+﻿test_set,sample_id,label,expected,degree,memberships,sentence
+test,startup_interviews_000026,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",okay.
+test,startup_interviews_000027,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","you know, in terms of things that i think are most likely to affect the the future of humanity, i think ai is probably the single biggest item in the near term that's likely to affect humanity."
+test,startup_interviews_000028,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",mostly not.
+test,startup_interviews_000029,label_ip,1,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","well, i think first of all, i should say that i do not expect to be involved in all these things."
+test,startup_interviews_000030,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",yeah.
+test,startup_interviews_000031,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","well, first of all, i think if if somebody is doing something that is useful to the the rest of society, i think that's a good thing."
+test,startup_interviews_000032,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","i think having a high bandwidth interface to the brain, like, we're currently bandwidth limited."
+test,startup_interviews_000033,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","and then then effectively, you become an an ai human symbiote and and if that then is widespread with anyone who wants it can have it, then we solve the control problem as well."
+test,startup_interviews_000034,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","well, first of all i'd say, i actually think i i think i feel fear quite strongly."
+test,startup_interviews_000035,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","so then, obviously, i think it's to do with with genetics."
+test,startup_interviews_000036,label_ip,0,0.0,"{""affect"": 0.7, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",it's amazing to watch the robots go here and these cars just happen.
+test,startup_interviews_000037,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","today, we have elon musk."
+test,startup_interviews_000038,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",old company?
+test,startup_interviews_000039,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","my time is mostly split was between spacex and and and tesla, and of course, i i try to spend it's a part of every week at openai."
+test,startup_interviews_000040,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",successful.
+test,startup_interviews_000041,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",do i do that?
+test,startup_interviews_000051,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}",so by that we mean you should be able to build it fast in weeks not months.
+test,startup_interviews_000052,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",okay.
+test,startup_interviews_000053,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","and then last, don't fall in love with your mvp."
+test,startup_interviews_000054,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","well, the only things that could be on my spec are things i can build in 3 weeks."
+test,startup_interviews_000055,label_ip,0,0.33,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}",i just invented that term heavy mvp when i made this presentation 2 days ago.
+test,startup_interviews_000056,label_ip,0,0.469,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 0.0}",a lot of founders once they've figured out how to build something fall in love with it.
+test,startup_interviews_000057,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","which always kind of confuses me because theoretically you decide to solve a problem that you know someone has, so the way you get your first user is you talk to that person that you know has the problem."
+test,startup_interviews_000058,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",it's michael.
+test,startup_interviews_000059,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",now i want to talk about launching for a second because a lot of founders have this misconception about launching.
+test,startup_interviews_000060,label_ip,0,0.0,"{""affect"": 0.7, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",special.
+test,startup_interviews_000077,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",and numbers and pricing.
+test,startup_interviews_000078,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","and so even before we start even building anything, we can have an understanding of like, oh, here's the potential path of this company, or here's the things i need to prove to show that this company could do well."
+test,startup_interviews_000079,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",that question is not the most important.
+test,startup_interviews_000080,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","product, so this is super simple, is your product 10 x better than the competition?"
+test,startup_interviews_000081,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","the last 1 is, do you do you do you have a monopoly?"
+test,startup_interviews_000082,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",yc only funds companies who have tons and tons of traction.
+test,startup_interviews_000083,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","do you know if you have a founder, unfair advantage?"
+test,startup_interviews_000084,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","and so a lot of companies will have like, oh, i i build something, but for some reason no one's signing up or like they're not using it."
+test,startup_interviews_000085,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",the last one's a little tricky.
+test,startup_interviews_000086,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",is it growing 20 percent a year?
+test,startup_interviews_000087,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}",and so we actually had started off with building a blog and building an audience as well.
+test,startup_interviews_000088,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","let's say it's like react native or whatever the new thing is and you're like, i wanna build something with this."
+test,startup_interviews_000089,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","so oftentimes, for me, it's like, oh, them building it."
+test,startup_interviews_000111,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",so you need optimists.
+test,startup_interviews_000112,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","so i think 1 difference is if you are a product manager at a big company and you wanna do something that sounds sounds like a bad idea, but is a good idea."
+test,startup_interviews_000113,label_ip,0,0.0,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",another thing that i love to hear from early team members is i've got it.
+test,startup_interviews_000114,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","again, this 1 is so common that i hesitate to put it in here."
+test,startup_interviews_000115,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","paul buhite once spent a bunch of time looking 1 of the yc partners spent a bunch of time looking at the traits of our best founders and tried to distill down what they were, and he came up with"
+test,startup_interviews_000116,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","and then finally, startups usually win on big platform shifts."
+test,startup_interviews_000117,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",another thing you wanna have a plan for is at least a sensible business model.
+test,startup_interviews_000118,label_ip,0,0.0,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",this spirit of we'll figure it out is my favorite thing to hear among early start up team members.
+test,startup_interviews_000119,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",another thing that startups need to look for is a market that is either started to undergo or is soon going to undergo exponential growth.
+test,startup_interviews_000120,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",another thing that we think startups need is is a competitive advantage over time.
+test,startup_interviews_000121,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","and finally, i wanna talk about why startups get to beat big companies."
+test,startup_interviews_000122,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",you want people to have a bias towards action.
+test,startup_interviews_000123,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",another area where startups usually be big companies are in very fast change in markets.
+test,startup_interviews_000124,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",that.
+test,startup_interviews_000125,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",1 important indicator for a product like that is a product that's simple to explain and easy to understand.
+test,startup_interviews_000126,label_ip,0,0.469,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 0.0}","real trends are ones where a new technology platform comes along and the early adopters use it obsessively, and tell the friends how much they love it."
+test,startup_interviews_000127,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}",number 1 lesson we try to teach startups is that the degree to which you're successful approximates the degree to which you build a product that is so good people spontaneously tell their friends about it.
+test,startup_interviews_000128,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",okay.
+test,startup_interviews_000129,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","the node coast says that the team you build is the company you build, and i really think that's true."
+test,startup_interviews_000130,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",that's the end of the topic on on on team.
+test,startup_interviews_000131,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",we talk also about the blessing of inexperience.
+test,startup_interviews_000132,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",you need at least some idea generators.
+test,startup_interviews_000133,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","and this comes back to having an ambitious vision, but the entire startup ecosystem is best set up to support companies that have a low chance of success, but are huge if they work."
+test,startup_interviews_000134,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",another thing that we've noticed among our best founders again and again and again is that they are have a confident and definite view of the future.
+test,startup_interviews_000135,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","another thing that startups need, at least 1 evangelical founder, usually the ceo."
+test,startup_interviews_000136,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","i think in 20 18, at least in silicon valley, it's easier to start a hard startup than it is to start an easy startup."
+test,startup_interviews_000165,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}",can't i just hire a dev shop to help me build out my product?
+test,startup_interviews_000201,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",turns out they were all wrong.
+test,startup_interviews_000202,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",you're hedging your bets.
+test,startup_interviews_000203,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","you should know about competition, right?"
+test,startup_interviews_000204,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",the first thing i wanna talk about is what causes startups to fail.
+test,startup_interviews_000205,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}",we say just about 5 of you will actually accomplish your goal build a large company that serves a large audience and provides them with a valuable service.
+test,startup_interviews_000206,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","the second thing, unlike college yc reads every single late application."
+test,startup_interviews_000207,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",so the competition isn't what kills you.
+test,startup_interviews_000208,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","to keep it really short, there are some things about y c that you should all know."
+test,startup_interviews_000209,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",so let's kind of stop hero worshiping the investors.
+test,startup_interviews_000210,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",1 thing that often kills startups is the founders lose the faith.
+test,startup_interviews_000211,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",i said i was gonna keep it short.
+test,startup_interviews_000212,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","next 1 is that if you're not clear on whether you want to be a founder, the fastest way to figure out whether you want to endure all the bullshit is to go work at a startup."
+test,startup_interviews_000213,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",started bscf 4 years ago.
+test,startup_interviews_000214,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","with that being said, that's all i got."
+test,startup_interviews_000215,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",thing you need to be careful about is where you get a device.
+test,startup_interviews_000216,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","there's too much emphasis put on ideas, period."
+test,startup_interviews_000217,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",what i will say though about your peers is that the most viable thing they could do is be your support system.
+test,startup_interviews_000218,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","people think startups are like universities and like, you know, the startup community is here to support everyone."
+test,startup_interviews_000230,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","i'm jack, sam's brother, and we are here in our backyard, where we also live with our other brother, and sam wanted to give some advice about how to have an impact on the world."
+test,startup_interviews_000231,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","what at yc we call the trough of sorrow, where no 1 even bothers to say it sucks because no 1 cares at all."
+test,startup_interviews_000232,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",the rest of the time they work.
+test,startup_interviews_000275,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","and then lastly, i'll talk a little bit about building a brand because i don't think it's worth spending too much time thinking about, but i think it's worth spending some time thinking about."
+test,startup_interviews_000276,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","build the team aggressively, but thoughtfully, i think that you should probably never more than double the size of your company in any given year."
+test,startup_interviews_000277,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",okay.
+test,startup_interviews_000278,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","and like and and we're like, thanks."
+test,startup_interviews_000279,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",flakes.
+test,startup_interviews_000280,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",questions.
+test,startup_interviews_000281,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",okay.
+test,startup_interviews_000282,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","i think the most important is just the very sort of tactical like how do you go and build a product, just talk to customers, listen to their problems, not their solutions, iterate its hon, and then keep launching until"
+test,startup_interviews_000283,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",i think there's 2 important points on prioritizing.
+test,startup_interviews_000284,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","but i think by definition if you're going to create a new market, oftentimes it's discontinuing some improvement."
+test,startup_interviews_000285,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}",building a fully that we we made this mistake a whole lot early on.
+test,startup_interviews_000286,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 0.0}",so the next is on building a remarkable product.
+test,startup_interviews_000287,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",so step 3 is literally this list of things.
+test,startup_interviews_000288,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",thank you.
+test,startup_interviews_000289,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}",i think this is really important because it it it basically incorporates this idea that that you should build something that's better than anything else out there and don't launch until you have that.
+test,startup_interviews_000290,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",okay.
+test,startup_interviews_000291,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",i i think this is the last point just how does it feel when you get product market fit?
+test,startup_interviews_000292,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","actually, if i was to modify this, i would say make something a lot of people want because that incorporates a little bit about the market."
+test,startup_interviews_000293,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",matter.
+test,startup_interviews_000294,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","and in the chances, if someone mistyped both their email and their password, then i guess they're gonna have to create a new account."
+test,startup_interviews_000295,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",so let's dig in on a few of them.
+test,startup_interviews_000312,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",astronis is a yc company that builds telecommunication satellites and launches them into space.
+test,startup_interviews_000313,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",so the first 1 is boom.
+test,startup_interviews_000314,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","i mean, as you guys know, like starting any kind of company is really intimidating, but it's seems like it's gonna be easier if you start a company that's building something simple like a mobile shopping app."
+test,startup_interviews_000315,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","called solugen, which does something really awesome, they use synthetic biology to produce hydrogen peroxide."
+test,startup_interviews_000316,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",notable labs is a yc company that is developing new drugs for cancer.
+test,startup_interviews_000317,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",airex is a yc company that originally planned to make their own medical device.
+test,startup_interviews_000318,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 0.0}",ginkgo bioworks is a yc company that does genetic engineering of organisms.
+test,startup_interviews_000319,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",2 biggest problems specific to hard tech companies.
+test,startup_interviews_000320,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",okay.
+test,startup_interviews_000321,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",quick advice about lois if you decide to go down this route.
+test,startup_interviews_000322,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",letter of intent or l o i and a letter of intent is a non binding contract to buy your product when it's ready.
+test,startup_interviews_000323,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",so what is a hard tech company?
+test,startup_interviews_000324,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",through presales.
+test,startup_interviews_000325,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",another way of thinking about this is the difference between market risk and technical risk.
+test,startup_interviews_000326,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","big a part of yc hardec and biotech are, so i just wanted to give you a few quick stats."
+test,startup_interviews_000327,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","really common question that i get from heartech companies is like, i am starting a biotech company."
+test,startup_interviews_000328,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",is a fundraising plan that looks like this.
+test,startup_interviews_000329,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}",and then i'm gonna talk a bit about fundraising specifically for heart attack companies building on what carolyn just talked about.
+test,startup_interviews_000330,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}",i need 50000000 dollars to go and build it.
+test,startup_interviews_000331,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","is for a hard tech company where you're selling it to an to an enterprise and there's 1 person who's like the decision maker about buying it, but there's another person who would actually be user."
+test,startup_interviews_000332,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",i'm jared.
+test,startup_interviews_000333,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",companies have a heavy mvp.
+test,startup_interviews_000334,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",do some questions.
+test,startup_interviews_000335,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",is how do you prove people will want your product if you haven't built it yet?
+test,startup_interviews_000336,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","is like how do you find like, yeah, like founders and early employees for hard tech companies."
+test,startup_interviews_000337,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",yc actually have about a 10 x higher acceptance rate than other kinds of applications.
+test,startup_interviews_000461,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","i i'm a student in high school, and i wanna build a frequency counter."
+test,startup_interviews_000478,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","i've met a lot of founders who are trying to solve a problem for someone else who they've never met, never talked to, and don't truly know whether that person exists in the world."
+test,startup_interviews_000479,label_ip,0,0.268,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 0.0}","is you can talk to a passionate user and then you can build what they want and then you can say, here it is."
+test,startup_interviews_000480,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}",because then you can always gut check yourself on am i actually solving the problem.
+test,startup_interviews_000481,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}",we need a new solution.
+test,startup_interviews_000482,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","the things that allowed us to survive were 1, our founding team was extremely technical."
+test,startup_interviews_000483,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}",so if you're using investors as a as a trigger for am i solving the right problem or like do they find this useful?
+test,startup_interviews_000484,label_ip,0,0.328,"{""affect"": 0.7, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 0.0}",and it's 1 of the number 1 sources of new product ideas and inspiration.
+test,startup_interviews_000485,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",wrapping up a little bit here.
+test,startup_interviews_000486,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",ray.
+test,startup_interviews_000525,label_ip,0,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","so when it comes to things to work on your startup, my guess is that you already have something like a task list in which you put new ideas on to eventually work on and you update that very frequently."
+test,startup_interviews_000526,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",how do i know i am prioritizing my time well?
+test,startup_interviews_000527,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",is maybe it is that your schedule needs to be rejiggered a little bit.
+test,startup_interviews_000528,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",do we know?
+test,startup_interviews_000529,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","so i'll end with 1 final piece of advice, which is moving fast."
+test,startup_interviews_000530,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","so we can create complexity in 3 ways, easy, medium, and hard."
+test,startup_interviews_000531,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",hello.
+test,startup_interviews_000532,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",that's all i have today on how to prioritize time to summarize what you should be doing.
+test,startup_interviews_000533,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",on achieving the weekly goal for your primary kpi.
+test,startup_interviews_000534,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","now that we have 1 way to filter what tasks you should be working on, let's go a little bit deeper and figure out how to determine if you're prioritizing the right tasks."
+test,startup_interviews_000554,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","the thing i would say is when you grow up, you tend to get told that the world is the way it is and your your life is just to live your life inside the world."
+test,external_go_009,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",the company plans to expand into new geographic markets and increase its product base.
+test,external_go_010,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",high-growth enterprises employed 14.1 million employees.
+test,external_go_011,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",they are currently exporting but have no plans to increase export capability.
+test,external_pos_ip_002,label_ip,1,1.0,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}",my favorite part of the design process is prototyping.
+test,external_mid_ip_003,label_ip,0,1.0,"{""affect"": 0.0, ""identity"": 1.0, ""invention"": 1.0, ""personal"": 1.0}","well, i think patents definitely showcase that i am an inventor as well as an innovator."
+test,external_mid_ip_006,label_ip,1,1.0,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}","my favorite part was seeing the prototype come to life—testing the handle, making design modifications, and witnessing the improved mechanism function as intended"
+test,external_mid_ip_008,label_ip,1,1.0,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}",this is probably why prototyping is still my favorite part of prixel.
+test,external_mid_ip_009,label_ip,1,0.7,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}",i love creating something that is sort of like a simulation of what the final thing is going to be
+test,external_mid_ip_010,label_ip,1,0.799,"{""affect"": 0.7, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}","i enjoy working with my hands, be it sketching or building prototypes."
+test,external_mid_ceo_013,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",hema is constantly exploring ways to make its products circular.
+test,external_mid_ceo_018,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",solitek focuses on the establishment of a regional reuse centre for pv modules in north-eastern europe.
+test,external_mid_ceo_019,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","dw reusables developed a pilot project, which introduces the first returnable beer packaging on shelves."
+test,founder_sojo_001,label_ip,0,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","i wanted to create a solution that would make clothing alterations and repairs convenient and mainstream, helping tackle the fashion waste problem."
+external,holdout_pilot_014,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 0.0}",you could do stuff with the things you build — from starting a business to changing the world.
+external,holdout_pilot_003,label_ip,1,0.67,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 0.0}",but the passion that stirs fogarty most is his love of inventing.
+external,holdout_pilot_011,label_ip,1,1.0,"{""affect"": 0.0, ""identity"": 1.0, ""invention"": 1.0, ""personal"": 1.0}","if there is one way i characterize myself, it's as an inventor."
+external,holdout_pilot_002,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 0.0}","after talking about the idea with mika'il and their mother, amanda, the three began researching different materials and building the initial prototypes."
+external,holdout_pilot_008,label_ip,0,0.33,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}",as of this month we created our first functioning prototype.
+external,holdout_pilot_017,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",devol's patent for the first digitally operated programmable robotic arm represents the foundation of the modern robotics industry.
+external,holdout_pilot_006,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",the funding will enable us to expand outside yorkshire for the first time in line with our long-term growth plans
+external,holdout_pilot_012,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",our plan includes opening more locations to provide more local service support across the uk
+external,holdout_pilot_016,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",will enable us to scale and reach more brands across more territories
+external,holdout_pilot_001,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",the company reported a 40% increase in revenue during the full-year 2024 and its headcount has grown by over 90%
+external,holdout_pilot_010,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","compass has seen year-on-year growth since it was established in 2005, by brothers, mark and jamie nelson."
+external,holdout_pilot_005,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","established in 2016, class 1 vehicle hire ltd has experienced rapid year on year growth."
+external,holdout_pilot_013,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","by the end of the pilot, 50% of customers brought their own reusable packaging for refill."
+external,holdout_pilot_018,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",rheaply keeps furniture and other resources out of landfills and into the hands of people who need them.
+external,holdout_pilot_007,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",tommy for life is a pioneering circular business model that takes pre-owned tommy hilfiger and tommy jeans pieces […] to repair for resale
+external,holdout_pilot_015,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 0.0}","h&m group needs its vast supply chain, as well as the industry as a whole, to collaborate and innovate towards a circular economy."
+external,holdout_pilot_004,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","at the new originals company, sustainability is not a statement, it is a shared responsibility."
+external,holdout_pilot_009,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","at itp we have always paid attention to environmental issues, investing in the constant improvement of our services to achieve low-impact objectives."
+external,holdout_expansion_019,label_ip,1,0.7,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","when i was little, i loved chemistry and being able to mix things together to make something new"
+external,holdout_expansion_020,label_ip,1,0.67,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 0.0}",his tenacity and love for inventing drove him to pursue his dreams.
+external,holdout_expansion_021,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 0.0}","the funding will enable fauna to expand its product range, strengthen marketing activity, purchase inventory, and hire new talent to support its ambitious growth plans."
+external,holdout_expansion_022,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",it looks to expand its presence in central and eastern europe.
+external,holdout_expansion_023,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",customers pay a monthly fee and can send headphones back to be repaired or upgraded as needed.
+external,holdout_expansion_024,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","subsequently, customers send the shipper back to repack for a central quality check and redistribution."
+external,external_followup_001,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",you can trade in used patagonia clothing that functions perfectly and is in good condition.
+external,external_followup_002,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",alyssa's next step is to open a bricks and mortar location with the start up loan whilst also growing the online side of the business.
+external,external_followup_003,label_ip,1,0.132,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 1.0}","i liked designing machines, and i figured out i couldn't do that at a university."
+external,external_followup_004,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","in fiscal 2025, we opened 72 net new cava restaurants, entering new markets such as indianapolis, south florida, pittsburgh, and detroit."
+external,external_followup_005,label_ip,1,0.231,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}","i did what i liked doing best, coming up with a new idea, going to the bench, and drawing schematics"
+external,external_followup_006,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",our buy back service offers you the possibility to trade in your sports equipment quickly and easily at any decathlon store
+external,external_followup_007,label_ip,0,0.33,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}",we got an altair which was a small unix-based machine for me to build the prototype on
+external,external_followup_008,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","system-wide comparable restaurant sales increased 4.1% in 2025, comprised of a 4.3% increase at company-owned restaurants"
+external,external_followup_009,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",we partner with a variety of conservation-focused nonprofit organizations that help us meet our shared goal of conserving the outdoors.
+external,external_followup_010,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.4, ""personal"": 0.0}","one project was to learn a little bit of the fortran computer language, design a project, write a program of reasonable complexity"
+external,external_followup_011,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",we plan to grow our business by opening new franchised restaurants and increasing our same store sales
+external,external_followup_012,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",lowe's is committed to mitigating climate change by pursuing our goal to reach net-zero greenhouse gas (ghg) emissions by 2050
+external,external_followup_013,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","the business generated sales of £600,000 in its first year of trading"
+external,external_followup_014,label_ip,0,0.33,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}",we built the prototype.
+external,external_followup_015,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",siemens healthineers has committed to achieving net zero across our entire value chain by 2050.
+external,external_followup_016,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",we refurbish open box returns we receive from customers and retailers.
+external,external_followup_017,label_ip,1,0.7,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 0.7, ""personal"": 1.0}",i loved building things.
+external,external_followup_018,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",we set a goal to reduce carbon emissions by 75% by 2030 (over a 2009 baseline) and to become carbon neutral by 2040.
+external,external_followup_019,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","the business plans to expand its modular, scalable manufacturing cells"
+external,external_followup_020,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",the team also have ambitious plans to expand the business to other locations in the future.
+external,external_followup_021,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",trade in used gear in exchange for an rei gift card
+external,external_followup_022,label_ip,1,1.0,"{""affect"": 1.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}",the class made me realize that i love inventing and creating
+external,external_followup_023,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",total revenue increased $504.7 million or 9.4% to $5.9 billion in 2025 compared to $5.4 billion in 2024
+external,external_followup_024,label_ip,0,0.33,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 1.0, ""personal"": 1.0}","we built the sense amplifier, modeled it, designed it, put it together, built the prototypes and built the systems."
+external,manual_001,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}",i was beginning the next phase of my app's development and planning for the upcoming quarters' growth.
+external,manual_002,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 1.0}","by having a routine, i found that when i sat down at my desk, i was energized, focused, and ready to dig in."
+external,manual_003,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",backpacks and bags made from recycled billboards
+external,manual_004,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",bags made from used gear worn by firefighters
+external,manual_005,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}",an alternative to peat moss manufactured from recycled newspaper
+external,manual_006,label_ip,0,0.0,"{""affect"": 0.0, ""identity"": 0.0, ""invention"": 0.0, ""personal"": 0.0}","upcrafted leather is made from coach production waste, specifically, the scraps of leather left over after coach bag patterns are cut from leather hides."
+test,startup_interviews_000026,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",okay.
+test,startup_interviews_000027,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}","you know, in terms of things that i think are most likely to affect the the future of humanity, i think ai is probably the single biggest item in the near term that's likely to affect humanity."
+test,startup_interviews_000028,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",mostly not.
+test,startup_interviews_000029,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}","well, i think first of all, i should say that i do not expect to be involved in all these things."
+test,startup_interviews_000030,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",yeah.
+test,startup_interviews_000031,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","well, first of all, i think if if somebody is doing something that is useful to the the rest of society, i think that's a good thing."
+test,startup_interviews_000032,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","i think having a high bandwidth interface to the brain, like, we're currently bandwidth limited."
+test,startup_interviews_000033,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",humans are so slow.
+test,startup_interviews_000034,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","well, first of all i'd say, i actually think i i think i feel fear quite strongly."
+test,startup_interviews_000035,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","so then, obviously, i think it's to do with with genetics."
+test,startup_interviews_000036,label_go,1,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",it's amazing to watch the robots go here and these cars just happen.
+test,startup_interviews_000037,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","today, we have elon musk."
+test,startup_interviews_000038,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",old company?
+test,startup_interviews_000039,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.4, ""history"": 0.0}","my time is mostly split was between spacex and and and tesla, and of course, i i try to spend it's a part of every week at openai."
+test,startup_interviews_000040,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",successful.
+test,startup_interviews_000041,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",do i do that?
+test,startup_interviews_000051,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}","in most cases, most people should be building a very lean mvp."
+test,startup_interviews_000052,label_go,0,0.4,"{""growth"": 0.4, ""intent"": 1.0, ""history"": 0.0}",so the goal of a pre launch startup is extremely simple.
+test,startup_interviews_000053,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","and then last, don't fall in love with your mvp."
+test,startup_interviews_000054,label_go,0,0.4,"{""growth"": 0.4, ""intent"": 1.0, ""history"": 0.0}",what happens if i want to launch in 3 weeks?
+test,startup_interviews_000055,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","if you're in an industry with significant regulation like insurance or banking, sometimes drones, although sometimes not it's hard to launch."
+test,startup_interviews_000056,label_go,0,0.4,"{""growth"": 0.4, ""intent"": 1.0, ""history"": 0.0}","the next 1 is talk to your users, any of them, after you've launched this mvp and get feedback."
+test,startup_interviews_000057,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}","i know you guys had a talk last week about how to come up with ideas, how to come up with problems you want to solve what i will tell you is that it is helpful to talk to some"
+test,startup_interviews_000058,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",it's michael.
+test,startup_interviews_000059,label_go,0,0.4,"{""growth"": 0.4, ""intent"": 1.0, ""history"": 0.0}",now i want to talk about launching for a second because a lot of founders have this misconception about launching.
+test,startup_interviews_000060,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","twitch launched as justin tv, which was a online reality tv show."
+test,startup_interviews_000077,label_go,1,1.0,"{""growth"": 1.0, ""intent"": 1.0, ""history"": 0.0}","and i want you to know that if paid acquisition is the only way that you are able to grow your company, then i'm gonna discount that channel of growth greatly."
+test,startup_interviews_000078,label_go,1,0.598,"{""growth"": 1.0, ""intent"": 0.4, ""history"": 0.0}","and your job is to figure out how to construct your hypothesis, basically, the pitch to the investor so they understand how it can go grow quickly."
+test,startup_interviews_000079,label_go,0,0.32,"{""growth"": 0.4, ""intent"": 0.7, ""history"": 0.0}","for me, i'm trying to figure out success will be determined by how well you can do sales, how well you can tell the story, how well you can actually convince customers and work through a sales process."
+test,startup_interviews_000080,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","better understand as like, oh, how to better prove out that 10 x multiple using sort of metric"
+test,startup_interviews_000081,label_go,1,0.231,"{""growth"": 0.7, ""intent"": 0.0, ""history"": 0.0}","the last 1 is, do you do you do you have a monopoly?"
+test,startup_interviews_000082,label_go,0,0.231,"{""growth"": 0.7, ""intent"": 0.0, ""history"": 0.0}","that nowadays, the only way to get in the yc is you have to have lots of revenue or tons of users already."
+test,startup_interviews_000083,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",your market.
+test,startup_interviews_000084,label_go,1,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}",we like problems that are growing.
+test,startup_interviews_000085,label_go,1,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}",why are you going to be the fastest 1 to sort of grow?
+test,startup_interviews_000086,label_go,0,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","like, by default, if you just build a solution in the space, you should just automatically grow because you're just following a trend."
+test,startup_interviews_000087,label_go,1,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}",your startup idea is a hypothesis about why you're going to grow quickly.
+test,startup_interviews_000088,label_go,0,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","and therefore, it's much more likely that you will grow as a result."
+test,startup_interviews_000089,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",of beliefs that i have about a company.
+test,startup_interviews_000111,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",so you need optimists.
+test,startup_interviews_000112,label_go,0,0.419,"{""growth"": 0.7, ""intent"": 0.4, ""history"": 0.0}","so i think 1 difference is if you are a product manager at a big company and you wanna do something that sounds sounds like a bad idea, but is a good idea."
+test,startup_interviews_000113,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",another thing that i love to hear from early team members is i've got it.
+test,startup_interviews_000114,label_go,1,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","but when we ask a startup, how they're gonna grow, how they're gonna get users, and they look at us like it's the first time they've ever heard that question, bad sign."
+test,startup_interviews_000115,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","paul buhite once spent a bunch of time looking 1 of the yc partners spent a bunch of time looking at the traits of our best founders and tried to distill down what they were, and he came up with"
+test,startup_interviews_000116,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","and then finally, startups usually win on big platform shifts."
+test,startup_interviews_000117,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.4, ""history"": 0.0}",another thing you wanna have a plan for is at least a sensible business model.
+test,startup_interviews_000118,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 1.0, ""history"": 0.0}",this spirit of we'll figure it out is my favorite thing to hear among early start up team members.
+test,startup_interviews_000119,label_go,1,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}",another thing that startups need to look for is a market that is either started to undergo or is soon going to undergo exponential growth.
+test,startup_interviews_000120,label_go,0,0.231,"{""growth"": 0.7, ""intent"": 0.0, ""history"": 0.0}",so so what is the long term monopoly effect here?
+test,startup_interviews_000121,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.4, ""history"": 0.0}","and finally, i wanna talk about why startups get to beat big companies."
+test,startup_interviews_000122,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",you want people to have a bias towards action.
+test,startup_interviews_000123,label_go,0,0.559,"{""growth"": 0.7, ""intent"": 0.7, ""history"": 0.0}",because a big company will make them on average worse and certainly much slower than you do.
+test,startup_interviews_000124,label_go,0,0.598,"{""growth"": 1.0, ""intent"": 0.4, ""history"": 0.0}",but you wanna let yourself grow more ambitious over time.
+test,startup_interviews_000125,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",1 important indicator for a product like that is a product that's simple to explain and easy to understand.
+test,startup_interviews_000126,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",a really important thing to figure figuring this out is learning how to differentiate between real trends and fake trends.
+test,startup_interviews_000127,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.4, ""history"": 0.0}",number 1 lesson we try to teach startups is that the degree to which you're successful approximates the degree to which you build a product that is so good people spontaneously tell their friends about it.
+test,startup_interviews_000128,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",okay.
+test,startup_interviews_000129,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","but building a great team, i think other than picking the right market and building a great product is the most important thing you do."
+test,startup_interviews_000130,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",that's the end of the topic on on on team.
+test,startup_interviews_000131,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",we talk also about the blessing of inexperience.
+test,startup_interviews_000132,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",you need at least some idea generators.
+test,startup_interviews_000133,label_go,1,0.0,"{""growth"": 0.0, ""intent"": 1.0, ""history"": 0.0}","and this comes back to having an ambitious vision, but the entire startup ecosystem is best set up to support companies that have a low chance of success, but are huge if they work."
+test,startup_interviews_000134,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}",another thing that we've noticed among our best founders again and again and again is that they are have a confident and definite view of the future.
+test,startup_interviews_000135,label_go,0,0.32,"{""growth"": 0.4, ""intent"": 0.7, ""history"": 0.0}","someone at the startup has gotta be the person that is going to recruit, sell the product, talk to the press, raise money."
+test,startup_interviews_000136,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","you know, in the current environment, it may be relatively easy to raise capital."
+test,startup_interviews_000165,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}","but if you're nontechnical, you should really think seriously about getting a technical co founder."
+test,startup_interviews_000201,label_go,0,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}",i'm gonna take this on a route actually to kind of expand even further.
+test,startup_interviews_000202,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",you're hedging your bets.
+test,startup_interviews_000203,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",but i would never choose an idea or not choose an idea based on the fact that there are competitors in the market.
+test,startup_interviews_000204,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.4, ""history"": 0.0}",the first thing i wanna talk about is what causes startups to fail.
+test,startup_interviews_000205,label_go,0,0.7,"{""growth"": 0.7, ""intent"": 1.0, ""history"": 0.0}",we say just about 5 of you will actually accomplish your goal build a large company that serves a large audience and provides them with a valuable service.
+test,startup_interviews_000206,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","the second thing, unlike college yc reads every single late application."
+test,startup_interviews_000207,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",so the competition isn't what kills you.
+test,startup_interviews_000208,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",raise your hand if you've ever heard of yc early decision.
+test,startup_interviews_000209,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",so let's kind of stop hero worshiping the investors.
+test,startup_interviews_000210,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",1 thing that often kills startups is the founders lose the faith.
+test,startup_interviews_000211,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}",i said i was gonna keep it short.
+test,startup_interviews_000212,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}","next 1 is that if you're not clear on whether you want to be a founder, the fastest way to figure out whether you want to endure all the bullshit is to go work at a startup."
+test,startup_interviews_000213,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",started bscf 4 years ago.
+test,startup_interviews_000214,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","with that being said, that's all i got."
+test,startup_interviews_000215,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}",thing you need to be careful about is where you get a device.
+test,startup_interviews_000216,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","there's too much emphasis put on ideas, period."
+test,startup_interviews_000217,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}",what i will say though about your peers is that the most viable thing they could do is be your support system.
+test,startup_interviews_000218,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","people think startups are like universities and like, you know, the startup community is here to support everyone."
+test,startup_interviews_000230,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","i'm jack, sam's brother, and we are here in our backyard, where we also live with our other brother, and sam wanted to give some advice about how to have an impact on the world."
+test,startup_interviews_000231,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","what at yc we call the trough of sorrow, where no 1 even bothers to say it sucks because no 1 cares at all."
+test,startup_interviews_000232,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",the rest of the time they work.
+test,startup_interviews_000275,label_go,0,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}",there are lots of economies of scale in airlines.
+test,startup_interviews_000276,label_go,0,0.598,"{""growth"": 1.0, ""intent"": 0.4, ""history"": 0.0}","as soon as you found it, go and scale aggressively as you can."
+test,startup_interviews_000277,label_go,0,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}","i don't like that because if your denominator is changing like let's say you're growing really really quickly, your denominator is changing faster than your numerator, the numerator is based on last year's denominator, and so basically it's it's it"
+test,startup_interviews_000278,label_go,0,1.0,"{""growth"": 1.0, ""intent"": 1.0, ""history"": 0.0}","but then we, you know, we kept iterating, we kept growing from june 2008 to december, we almost ran out of money again, but but had the option of cutting the founder's salaries and so we're we're going to be"
+test,startup_interviews_000279,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",flakes.
+test,startup_interviews_000280,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",questions.
+test,startup_interviews_000281,label_go,0,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","next week, suile doshi and gustaf alström are from mixpanel and y combinator respectively will continue on our dive into product, talking about measurement and growth to very important things."
+test,startup_interviews_000282,label_go,1,0.4,"{""growth"": 0.4, ""intent"": 1.0, ""history"": 0.0}","you get something out there, focus on a couple key metrics, but a couple points i want to make."
+test,startup_interviews_000283,label_go,0,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","think about that startup journey from idea to growth stage, focus only on the thing that gets you to that next stage."
+test,startup_interviews_000284,label_go,0,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","but i think by definition if you're going to create a new market, oftentimes it's discontinuing some improvement."
+test,startup_interviews_000285,label_go,0,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","i know we were really obsessed about writing code that was going to scale because the underlying assumption there is that as soon as we launch it, millions of people are gonna be to pat to our front door, doesn't"
+test,startup_interviews_000286,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 1.0, ""history"": 0.0}",so the next is on building a remarkable product.
+test,startup_interviews_000287,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",so you talk to customers and develop a market thesis.
+test,startup_interviews_000288,label_go,0,0.239,"{""growth"": 0.4, ""intent"": 0.4, ""history"": 0.0}",can we talk about your key kpis during that 18 months of period?
+test,startup_interviews_000289,label_go,0,0.32,"{""growth"": 0.4, ""intent"": 0.7, ""history"": 0.0}",when should we launch?
+test,startup_interviews_000290,label_go,0,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}","even at weebly scale today, we still sometimes have difficulty with getting fiscal significance for some of our tests."
+test,startup_interviews_000291,label_go,0,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}","it turns out that, you know, as you're scaling your business over time, you'll discover you're maybe a little less smart than you thought you were, but but but that comes later."
+test,startup_interviews_000292,label_go,0,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","a lot of companies forget that they they get so focused on scaling and so focused on, you know, continue to grow the business, and they completely forget that you're still refining and still building product market fit at this"
+test,startup_interviews_000293,label_go,0,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}","in fact, that number may even be shrinking even when your sign ups are growing, if people aren't returning."
+test,startup_interviews_000294,label_go,0,0.4,"{""growth"": 0.4, ""intent"": 1.0, ""history"": 0.0}",we're about to launch a homepage once and we want to get those sign up form fields down to as few as possible to reduce the friction of signing up to weebly.
+test,startup_interviews_000295,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",a market research is probably not going to show you the way.
+test,startup_interviews_000312,label_go,0,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}","but by launching an actual fully functional satellite into space and showing that they could do that, they were able to like generate the credibility that they needed to go and raise the money to launch like a full scale"
+test,startup_interviews_000313,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",and they used basically all of these things in order to raise the money that they needed to actually build the plane.
+test,startup_interviews_000314,label_go,0,0.32,"{""growth"": 0.4, ""intent"": 0.7, ""history"": 0.0}","so while you will have to raise a lot more money to do a company, like this, it's also possible to raise a lot more money to do a company like this."
+test,startup_interviews_000315,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","called solugen, which does something really awesome, they use synthetic biology to produce hydrogen peroxide."
+test,startup_interviews_000316,label_go,0,0.231,"{""growth"": 0.7, ""intent"": 0.0, ""history"": 0.0}",the services that they ran enable them to generate both revenue and data that they're now using to to develop their own drugs.
+test,startup_interviews_000317,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",then they realized that they could launch a basic version of the same core service that they hoped to launch by using an existing medical device that was already approved and writing some software around it.
+test,startup_interviews_000318,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",as proof of customer demand and they used that to raise the millions of dollars from investors that they needed to actually make the organisms that they had promised to customers.
+test,startup_interviews_000319,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",2 biggest problems specific to hard tech companies.
+test,startup_interviews_000320,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",okay.
+test,startup_interviews_000321,label_go,0,0.559,"{""growth"": 0.7, ""intent"": 0.7, ""history"": 0.0}","the cool thing is if you can get a customer to sign an loi like this, it literally gives you a road map for what you need to build in order to generate revenue from your product."
+test,startup_interviews_000322,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",letter of intent or l o i and a letter of intent is a non binding contract to buy your product when it's ready.
+test,startup_interviews_000323,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",so what is a hard tech company?
+test,startup_interviews_000324,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","unfortunately, doing pre sales is not always possible."
+test,startup_interviews_000325,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",another way of thinking about this is the difference between market risk and technical risk.
+test,startup_interviews_000326,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","big a part of yc hardec and biotech are, so i just wanted to give you a few quick stats."
+test,startup_interviews_000327,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","really common question that i get from heartech companies is like, i am starting a biotech company."
+test,startup_interviews_000328,label_go,0,0.4,"{""growth"": 0.4, ""intent"": 1.0, ""history"": 0.0}",milestones that they need to raise the next round of funding.
+test,startup_interviews_000329,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}",here's what i'm going to talk about and define what a heartech company is.
+test,startup_interviews_000330,label_go,0,0.32,"{""growth"": 0.4, ""intent"": 0.7, ""history"": 0.0}",they will typically have to raise money from investors.
+test,startup_interviews_000331,label_go,0,0.32,"{""growth"": 0.4, ""intent"": 0.7, ""history"": 0.0}",so this is actually like a really cool thing about the loi is that the loi basically forces you to do a dry run of the sales process that you will eventually do when you have the product before you
+test,startup_interviews_000332,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",i'm jared.
+test,startup_interviews_000333,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",companies have a heavy mvp.
+test,startup_interviews_000334,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",do some questions.
+test,startup_interviews_000335,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}",is how do you prove people will want your product if you haven't built it yet?
+test,startup_interviews_000336,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","but in terms of like where to find people, i mean, kinda like everywhere just like, you know, hiring employees."
+test,startup_interviews_000337,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",yc actually have about a 10 x higher acceptance rate than other kinds of applications.
+test,startup_interviews_000461,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",no.
+test,startup_interviews_000478,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}",with what problem are you solving because when i'm pitched by founders most often they just want to tell me what their idea is.
+test,startup_interviews_000479,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",was last time you suggested a feature to market facebook and then the feature came out.
+test,startup_interviews_000480,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","so you had this problem and then you started building and then you talk to other users and then before along, you're launching something and then you realize it doesn't actually do the thing that you promised or even the"
+test,startup_interviews_000481,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",or 8.
+test,startup_interviews_000482,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","the things that allowed us to survive were 1, our founding team was extremely technical."
+test,startup_interviews_000483,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","in fact, when you're doing enterprise sales, early as a startup, like you're looking for even more desperate customers just because literally it takes so long to sell them."
+test,startup_interviews_000484,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",how to set up metrics.
+test,startup_interviews_000485,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",wrapping up a little bit here.
+test,startup_interviews_000486,label_go,0,0.239,"{""growth"": 0.4, ""intent"": 0.4, ""history"": 0.0}","basically, you can structure discounts and incentives into your sales pitch."
+test,startup_interviews_000525,label_go,1,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","there's always a balance between what to focus on, but for the purpose of this lecture, i'm just going to refer to the primary kpi as the thing to focus on growing."
+test,startup_interviews_000526,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",how do i know i am prioritizing my time well?
+test,startup_interviews_000527,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",is maybe it is that your schedule needs to be rejiggered a little bit.
+test,startup_interviews_000528,label_go,1,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}","if not, what was the biggest block of the growth?"
+test,startup_interviews_000529,label_go,0,0.598,"{""growth"": 1.0, ""intent"": 0.4, ""history"": 0.0}",or have the confidence that you have product market fit and can start scaling and building a tremendous business.
+test,startup_interviews_000530,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",of complexity helps.
+test,startup_interviews_000531,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",hello.
+test,startup_interviews_000532,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}",always be working on things that directly impact your primary kpi.
+test,startup_interviews_000533,label_go,0,0.7,"{""growth"": 0.7, ""intent"": 1.0, ""history"": 0.0}","the next year are of meeting impact because they involve me filling up my pipeline, which is 1 step away from landing new customers, but necessary to do."
+test,startup_interviews_000534,label_go,0,0.7,"{""growth"": 0.7, ""intent"": 1.0, ""history"": 0.0}","there are hundreds of things you could be possibly working on to increase your primary kpi is what you're working on right now, the best thing you can do to meet your weekly goal."
+test,startup_interviews_000554,label_go,0,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}","the thing i would say is when you grow up, you tend to get told that the world is the way it is and your your life is just to live your life inside the world."
+test,external_go_009,label_go,1,1.0,"{""growth"": 1.0, ""intent"": 1.0, ""history"": 0.0}",the company plans to expand into new geographic markets and increase its product base.
+test,external_go_010,label_go,0,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}",high-growth enterprises employed 14.1 million employees.
+test,external_go_011,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",they are currently exporting but have no plans to increase export capability.
+test,external_pos_ip_002,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",my favorite part of the design process is prototyping.
+test,external_mid_ip_003,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","well, i think patents definitely showcase that i am an inventor as well as an innovator."
+test,external_mid_ip_006,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 1.0, ""history"": 0.0}","my favorite part was seeing the prototype come to life—testing the handle, making design modifications, and witnessing the improved mechanism function as intended"
+test,external_mid_ip_008,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",this is probably why prototyping is still my favorite part of prixel.
+test,external_mid_ip_009,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}",i love creating something that is sort of like a simulation of what the final thing is going to be
+test,external_mid_ip_010,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","i enjoy working with my hands, be it sketching or building prototypes."
+test,external_mid_ceo_013,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",hema is constantly exploring ways to make its products circular.
+test,external_mid_ceo_018,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",solitek focuses on the establishment of a regional reuse centre for pv modules in north-eastern europe.
+test,external_mid_ceo_019,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","dw reusables developed a pilot project, which introduces the first returnable beer packaging on shelves."
+test,founder_sojo_001,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","i wanted to create a solution that would make clothing alterations and repairs convenient and mainstream, helping tackle the fashion waste problem."
+external,holdout_pilot_014,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",you could do stuff with the things you build — from starting a business to changing the world.
+external,holdout_pilot_003,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",but the passion that stirs fogarty most is his love of inventing.
+external,holdout_pilot_011,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","if there is one way i characterize myself, it's as an inventor."
+external,holdout_pilot_002,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","after talking about the idea with mika'il and their mother, amanda, the three began researching different materials and building the initial prototypes."
+external,holdout_pilot_008,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",as of this month we created our first functioning prototype.
+external,holdout_pilot_017,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",devol's patent for the first digitally operated programmable robotic arm represents the foundation of the modern robotics industry.
+external,holdout_pilot_006,label_go,1,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}",the funding will enable us to expand outside yorkshire for the first time in line with our long-term growth plans
+external,holdout_pilot_012,label_go,1,0.0,"{""growth"": 0.0, ""intent"": 1.0, ""history"": 0.0}",our plan includes opening more locations to provide more local service support across the uk
+external,holdout_pilot_016,label_go,1,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}",will enable us to scale and reach more brands across more territories
+external,holdout_pilot_001,label_go,0,0.0,"{""growth"": 0.7, ""intent"": 0.0, ""history"": 1.0}",the company reported a 40% increase in revenue during the full-year 2024 and its headcount has grown by over 90%
+external,holdout_pilot_010,label_go,0,0.0,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 1.0}","compass has seen year-on-year growth since it was established in 2005, by brothers, mark and jamie nelson."
+external,holdout_pilot_005,label_go,0,0.0,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 1.0}","established in 2016, class 1 vehicle hire ltd has experienced rapid year on year growth."
+external,holdout_pilot_013,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","by the end of the pilot, 50% of customers brought their own reusable packaging for refill."
+external,holdout_pilot_018,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",rheaply keeps furniture and other resources out of landfills and into the hands of people who need them.
+external,holdout_pilot_007,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",tommy for life is a pioneering circular business model that takes pre-owned tommy hilfiger and tommy jeans pieces […] to repair for resale
+external,holdout_pilot_015,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","h&m group needs its vast supply chain, as well as the industry as a whole, to collaborate and innovate towards a circular economy."
+external,holdout_pilot_004,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","at the new originals company, sustainability is not a statement, it is a shared responsibility."
+external,holdout_pilot_009,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","at itp we have always paid attention to environmental issues, investing in the constant improvement of our services to achieve low-impact objectives."
+external,holdout_expansion_019,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","when i was little, i loved chemistry and being able to mix things together to make something new"
+external,holdout_expansion_020,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",his tenacity and love for inventing drove him to pursue his dreams.
+external,holdout_expansion_021,label_go,1,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}","the funding will enable fauna to expand its product range, strengthen marketing activity, purchase inventory, and hire new talent to support its ambitious growth plans."
+external,holdout_expansion_022,label_go,1,0.33,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 0.0}",it looks to expand its presence in central and eastern europe.
+external,holdout_expansion_023,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.4, ""history"": 0.0}",customers pay a monthly fee and can send headphones back to be repaired or upgraded as needed.
+external,holdout_expansion_024,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","subsequently, customers send the shipper back to repack for a central quality check and redistribution."
+external,external_followup_001,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.4, ""history"": 0.0}",you can trade in used patagonia clothing that functions perfectly and is in good condition.
+external,external_followup_002,label_go,1,0.799,"{""growth"": 1.0, ""intent"": 0.7, ""history"": 0.0}",alyssa's next step is to open a bricks and mortar location with the start up loan whilst also growing the online side of the business.
+external,external_followup_003,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","i liked designing machines, and i figured out i couldn't do that at a university."
+external,external_followup_004,label_go,0,0.0,"{""growth"": 1.0, ""intent"": 0.0, ""history"": 1.0}","in fiscal 2025, we opened 72 net new cava restaurants, entering new markets such as indianapolis, south florida, pittsburgh, and detroit."
+external,external_followup_005,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.7, ""history"": 0.0}","i did what i liked doing best, coming up with a new idea, going to the bench, and drawing schematics"
+external,external_followup_006,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",our buy back service offers you the possibility to trade in your sports equipment quickly and easily at any decathlon store
+external,external_followup_007,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",we got an altair which was a small unix-based machine for me to build the prototype on
+external,external_followup_008,label_go,0,0.0,"{""growth"": 0.7, ""intent"": 0.0, ""history"": 1.0}","system-wide comparable restaurant sales increased 4.1% in 2025, comprised of a 4.3% increase at company-owned restaurants"
+external,external_followup_009,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 1.0, ""history"": 0.0}",we partner with a variety of conservation-focused nonprofit organizations that help us meet our shared goal of conserving the outdoors.
+external,external_followup_010,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","one project was to learn a little bit of the fortran computer language, design a project, write a program of reasonable complexity"
+external,external_followup_011,label_go,1,1.0,"{""growth"": 1.0, ""intent"": 1.0, ""history"": 0.0}",we plan to grow our business by opening new franchised restaurants and increasing our same store sales
+external,external_followup_012,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 1.0, ""history"": 1.0}",lowe's is committed to mitigating climate change by pursuing our goal to reach net-zero greenhouse gas (ghg) emissions by 2050
+external,external_followup_013,label_go,0,0.132,"{""growth"": 0.4, ""intent"": 0.0, ""history"": 0.0}","the business generated sales of £600,000 in its first year of trading"
+external,external_followup_014,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",we built the prototype.
+external,external_followup_015,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 1.0}",siemens healthineers has committed to achieving net zero across our entire value chain by 2050.
+external,external_followup_016,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",we refurbish open box returns we receive from customers and retailers.
+external,external_followup_017,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",i loved building things.
+external,external_followup_018,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 1.0, ""history"": 1.0}",we set a goal to reduce carbon emissions by 75% by 2030 (over a 2009 baseline) and to become carbon neutral by 2040.
+external,external_followup_019,label_go,1,1.0,"{""growth"": 1.0, ""intent"": 1.0, ""history"": 0.0}","the business plans to expand its modular, scalable manufacturing cells"
+external,external_followup_020,label_go,1,1.0,"{""growth"": 1.0, ""intent"": 1.0, ""history"": 0.0}",the team also have ambitious plans to expand the business to other locations in the future.
+external,external_followup_021,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",trade in used gear in exchange for an rei gift card
+external,external_followup_022,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",the class made me realize that i love inventing and creating
+external,external_followup_023,label_go,0,0.0,"{""growth"": 0.7, ""intent"": 0.0, ""history"": 1.0}",total revenue increased $504.7 million or 9.4% to $5.9 billion in 2025 compared to $5.4 billion in 2024
+external,external_followup_024,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","we built the sense amplifier, modeled it, designed it, put it together, built the prototypes and built the systems."
+external,manual_001,label_go,1,1.0,"{""growth"": 1.0, ""intent"": 1.0, ""history"": 0.0}",i was beginning the next phase of my app's development and planning for the upcoming quarters' growth.
+external,manual_002,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","by having a routine, i found that when i sat down at my desk, i was energized, focused, and ready to dig in."
+external,manual_003,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",backpacks and bags made from recycled billboards
+external,manual_004,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",bags made from used gear worn by firefighters
+external,manual_005,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}",an alternative to peat moss manufactured from recycled newspaper
+external,manual_006,label_go,0,0.0,"{""growth"": 0.0, ""intent"": 0.0, ""history"": 0.0}","upcrafted leather is made from coach production waste, specifically, the scraps of leather left over after coach bag patterns are cut from leather hides."
+test,startup_interviews_000026,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",okay.
+test,startup_interviews_000027,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","you know, in terms of things that i think are most likely to affect the the future of humanity, i think ai is probably the single biggest item in the near term that's likely to affect humanity."
+test,startup_interviews_000028,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",mostly not.
+test,startup_interviews_000029,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.0}","sustainable energy, the the internet, broadly speaking, and and then genetics and ai, i think i didn't expect to be involved in in in all of those things."
+test,startup_interviews_000030,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",yeah.
+test,startup_interviews_000031,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","well, first of all, i think if if somebody is doing something that is useful to the the rest of society, i think that's a good thing."
+test,startup_interviews_000032,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","i think having a high bandwidth interface to the brain, like, we're currently bandwidth limited."
+test,startup_interviews_000033,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",humans are so slow.
+test,startup_interviews_000034,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","well, first of all i'd say, i actually think i i think i feel fear quite strongly."
+test,startup_interviews_000035,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","so then, obviously, i think it's to do with with genetics."
+test,startup_interviews_000036,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",it's amazing to watch the robots go here and these cars just happen.
+test,startup_interviews_000037,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","today, we have elon musk."
+test,startup_interviews_000038,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",old company?
+test,startup_interviews_000039,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","my time is mostly split was between spacex and and and tesla, and of course, i i try to spend it's a part of every week at openai."
+test,startup_interviews_000040,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",successful.
+test,startup_interviews_000041,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",do i do that?
+test,startup_interviews_000051,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","in most cases, most people should be building a very lean mvp."
+test,startup_interviews_000052,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",okay.
+test,startup_interviews_000053,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","and then last, don't fall in love with your mvp."
+test,startup_interviews_000054,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","finally, some hacks for building an mvp extremely quickly."
+test,startup_interviews_000055,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","in very few cases, you have to build a heavy mvp."
+test,startup_interviews_000056,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","the next 1 is talk to your users, any of them, after you've launched this mvp and get feedback."
+test,startup_interviews_000057,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","i know you guys had a talk last week about how to come up with ideas, how to come up with problems you want to solve what i will tell you is that it is helpful to talk to some"
+test,startup_interviews_000058,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",it's michael.
+test,startup_interviews_000059,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",now i want to talk about launching for a second because a lot of founders have this misconception about launching.
+test,startup_interviews_000060,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",special.
+test,startup_interviews_000077,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.0}",a sustainable sort of acquisition model.
+test,startup_interviews_000078,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","a startup idea is basically a hypothesis, and this is the way you should think about it."
+test,startup_interviews_000079,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",that question is not the most important.
+test,startup_interviews_000080,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","product, so this is super simple, is your product 10 x better than the competition?"
+test,startup_interviews_000081,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","the last 1 is, do you do you do you have a monopoly?"
+test,startup_interviews_000082,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",yc only funds companies who have tons and tons of traction.
+test,startup_interviews_000083,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","do you know if you have a founder, unfair advantage?"
+test,startup_interviews_000084,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","says, good problems, they're popular."
+test,startup_interviews_000085,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",the last one's a little tricky.
+test,startup_interviews_000086,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",is it growing 20 percent a year?
+test,startup_interviews_000087,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","was my startup, and it's an online form and survey builder."
+test,startup_interviews_000088,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",that's the best advice that you can ever follow.
+test,startup_interviews_000089,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",of beliefs that i have about a company.
+test,startup_interviews_000111,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",so you need optimists.
+test,startup_interviews_000112,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","so i think 1 difference is if you are a product manager at a big company and you wanna do something that sounds sounds like a bad idea, but is a good idea."
+test,startup_interviews_000113,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",another thing that i love to hear from early team members is i've got it.
+test,startup_interviews_000114,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","again, this 1 is so common that i hesitate to put it in here."
+test,startup_interviews_000115,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 1.0}","paul buhite once spent a bunch of time looking 1 of the yc partners spent a bunch of time looking at the traits of our best founders and tried to distill down what they were, and he came up with"
+test,startup_interviews_000116,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","and then finally, startups usually win on big platform shifts."
+test,startup_interviews_000117,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",another thing you wanna have a plan for is at least a sensible business model.
+test,startup_interviews_000118,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",this spirit of we'll figure it out is my favorite thing to hear among early start up team members.
+test,startup_interviews_000119,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",another thing that startups need to look for is a market that is either started to undergo or is soon going to undergo exponential growth.
+test,startup_interviews_000120,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",another thing that we think startups need is is a competitive advantage over time.
+test,startup_interviews_000121,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","and finally, i wanna talk about why startups get to beat big companies."
+test,startup_interviews_000122,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",you want people to have a bias towards action.
+test,startup_interviews_000123,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",another area where startups usually be big companies are in very fast change in markets.
+test,startup_interviews_000124,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",that.
+test,startup_interviews_000125,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",1 important indicator for a product like that is a product that's simple to explain and easy to understand.
+test,startup_interviews_000126,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",a really important thing to figure figuring this out is learning how to differentiate between real trends and fake trends.
+test,startup_interviews_000127,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",number 1 lesson we try to teach startups is that the degree to which you're successful approximates the degree to which you build a product that is so good people spontaneously tell their friends about it.
+test,startup_interviews_000128,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",okay.
+test,startup_interviews_000129,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",i'm not gonna talk too much about the team.
+test,startup_interviews_000130,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",that's the end of the topic on on on team.
+test,startup_interviews_000131,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",we talk also about the blessing of inexperience.
+test,startup_interviews_000132,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",you need at least some idea generators.
+test,startup_interviews_000133,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","and this comes back to having an ambitious vision, but the entire startup ecosystem is best set up to support companies that have a low chance of success, but are huge if they work."
+test,startup_interviews_000134,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",another thing that we've noticed among our best founders again and again and again is that they are have a confident and definite view of the future.
+test,startup_interviews_000135,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","another thing that startups need, at least 1 evangelical founder, usually the ceo."
+test,startup_interviews_000136,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.6}","you know, in the current environment, it may be relatively easy to raise capital."
+test,startup_interviews_000165,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","but if you're nontechnical, you should really think seriously about getting a technical co founder."
+test,startup_interviews_000201,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",turns out they were all wrong.
+test,startup_interviews_000202,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",you're hedging your bets.
+test,startup_interviews_000203,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","you should know about competition, right?"
+test,startup_interviews_000204,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",the first thing i wanna talk about is what causes startups to fail.
+test,startup_interviews_000205,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",being above average isn't good enough.
+test,startup_interviews_000206,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","the second thing, unlike college yc reads every single late application."
+test,startup_interviews_000207,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",so the competition isn't what kills you.
+test,startup_interviews_000208,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","to keep it really short, there are some things about y c that you should all know."
+test,startup_interviews_000209,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",so let's kind of stop hero worshiping the investors.
+test,startup_interviews_000210,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",1 thing that often kills startups is the founders lose the faith.
+test,startup_interviews_000211,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",i said i was gonna keep it short.
+test,startup_interviews_000212,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","next 1 is that if you're not clear on whether you want to be a founder, the fastest way to figure out whether you want to endure all the bullshit is to go work at a startup."
+test,startup_interviews_000213,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",started bscf 4 years ago.
+test,startup_interviews_000214,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","with that being said, that's all i got."
+test,startup_interviews_000215,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",thing you need to be careful about is where you get a device.
+test,startup_interviews_000216,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","there's too much emphasis put on ideas, period."
+test,startup_interviews_000217,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.6}",what i will say though about your peers is that the most viable thing they could do is be your support system.
+test,startup_interviews_000218,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","people think startups are like universities and like, you know, the startup community is here to support everyone."
+test,startup_interviews_000230,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","i'm jack, sam's brother, and we are here in our backyard, where we also live with our other brother, and sam wanted to give some advice about how to have an impact on the world."
+test,startup_interviews_000231,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","what at yc we call the trough of sorrow, where no 1 even bothers to say it sucks because no 1 cares at all."
+test,startup_interviews_000232,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",the rest of the time they work.
+test,startup_interviews_000275,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","and then lastly, i'll talk a little bit about building a brand because i don't think it's worth spending too much time thinking about, but i think it's worth spending some time thinking about."
+test,startup_interviews_000276,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",another sidebar is on scaling the team.
+test,startup_interviews_000277,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",okay.
+test,startup_interviews_000278,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","and like and and we're like, thanks."
+test,startup_interviews_000279,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",flakes.
+test,startup_interviews_000280,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",questions.
+test,startup_interviews_000281,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",okay.
+test,startup_interviews_000282,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",alright.
+test,startup_interviews_000283,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",i think there's 2 important points on prioritizing.
+test,startup_interviews_000284,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.6}",could you talk a little bit more on the the labels?
+test,startup_interviews_000285,label_ceo,0,0.8,"{""practice"": 0.8, ""general"": 0.0, ""hedge"": 0.0}",scrap.
+test,startup_interviews_000286,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",so the next is on building a remarkable product.
+test,startup_interviews_000287,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",so step 3 is literally this list of things.
+test,startup_interviews_000288,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",thank you.
+test,startup_interviews_000289,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",okay.
+test,startup_interviews_000290,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",okay.
+test,startup_interviews_000291,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",i i think this is the last point just how does it feel when you get product market fit?
+test,startup_interviews_000292,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",let's start with a definition on what is product market fit.
+test,startup_interviews_000293,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",matter.
+test,startup_interviews_000294,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",that.
+test,startup_interviews_000295,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",so let's dig in on a few of them.
+test,startup_interviews_000312,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",astronis is a yc company that builds telecommunication satellites and launches them into space.
+test,startup_interviews_000313,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",so the first 1 is boom.
+test,startup_interviews_000314,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",you a story about a company called boom.
+test,startup_interviews_000315,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","called solugen, which does something really awesome, they use synthetic biology to produce hydrogen peroxide."
+test,startup_interviews_000316,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",notable labs is a yc company that is developing new drugs for cancer.
+test,startup_interviews_000317,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",airex is a yc company that originally planned to make their own medical device.
+test,startup_interviews_000318,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",ginkgo bioworks is a yc company that does genetic engineering of organisms.
+test,startup_interviews_000319,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",2 biggest problems specific to hard tech companies.
+test,startup_interviews_000320,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",okay.
+test,startup_interviews_000321,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",quick advice about lois if you decide to go down this route.
+test,startup_interviews_000322,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",letter of intent or l o i and a letter of intent is a non binding contract to buy your product when it's ready.
+test,startup_interviews_000323,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",so what is a hard tech company?
+test,startup_interviews_000324,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",through presales.
+test,startup_interviews_000325,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",another way of thinking about this is the difference between market risk and technical risk.
+test,startup_interviews_000326,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","big a part of yc hardec and biotech are, so i just wanted to give you a few quick stats."
+test,startup_interviews_000327,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.0}",this is the startup school 20 19 curriculum and i highlighted all the lectures that are typically relevant for heartech companies in green and the ones that are typically not relevant at least at the early stages in red and
+test,startup_interviews_000328,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",is a fundraising plan that looks like this.
+test,startup_interviews_000329,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",here's what i'm going to talk about and define what a heartech company is.
+test,startup_interviews_000330,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",fundraising for hard tech and biotech companies.
+test,startup_interviews_000331,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.6}","is for a hard tech company where you're selling it to an to an enterprise and there's 1 person who's like the decision maker about buying it, but there's another person who would actually be user."
+test,startup_interviews_000332,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",i'm jared.
+test,startup_interviews_000333,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",companies have a heavy mvp.
+test,startup_interviews_000334,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",do some questions.
+test,startup_interviews_000335,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",is how do you prove people will want your product if you haven't built it yet?
+test,startup_interviews_000336,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","is like how do you find like, yeah, like founders and early employees for hard tech companies."
+test,startup_interviews_000337,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",yc actually have about a 10 x higher acceptance rate than other kinds of applications.
+test,startup_interviews_000461,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",no.
+test,startup_interviews_000478,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",with what problem are you solving because when i'm pitched by founders most often they just want to tell me what their idea is.
+test,startup_interviews_000479,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",okay.
+test,startup_interviews_000480,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.0}","if users don't find products useful, then the products are by definition not useful and they're a waste of your time to build."
+test,startup_interviews_000481,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",or 8.
+test,startup_interviews_000482,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","the things that allowed us to survive were 1, our founding team was extremely technical."
+test,startup_interviews_000483,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",which customers should you go after first?
+test,startup_interviews_000484,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",how to set up metrics.
+test,startup_interviews_000485,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",wrapping up a little bit here.
+test,startup_interviews_000486,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",ray.
+test,startup_interviews_000525,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",alright.
+test,startup_interviews_000526,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",how do i know i am prioritizing my time well?
+test,startup_interviews_000527,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",is maybe it is that your schedule needs to be rejiggered a little bit.
+test,startup_interviews_000528,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",do we know?
+test,startup_interviews_000529,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","so i'll end with 1 final piece of advice, which is moving fast."
+test,startup_interviews_000530,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",of complexity helps.
+test,startup_interviews_000531,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",hello.
+test,startup_interviews_000532,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",that's all i have today on how to prioritize time to summarize what you should be doing.
+test,startup_interviews_000533,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",on achieving the weekly goal for your primary kpi.
+test,startup_interviews_000534,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","now that we have 1 way to filter what tasks you should be working on, let's go a little bit deeper and figure out how to determine if you're prioritizing the right tasks."
+test,startup_interviews_000554,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.6}","the thing i would say is when you grow up, you tend to get told that the world is the way it is and your your life is just to live your life inside the world."
+test,external_go_009,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",the company plans to expand into new geographic markets and increase its product base.
+test,external_go_010,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",high-growth enterprises employed 14.1 million employees.
+test,external_go_011,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",they are currently exporting but have no plans to increase export capability.
+test,external_pos_ip_002,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",my favorite part of the design process is prototyping.
+test,external_mid_ip_003,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","well, i think patents definitely showcase that i am an inventor as well as an innovator."
+test,external_mid_ip_006,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","my favorite part was seeing the prototype come to life—testing the handle, making design modifications, and witnessing the improved mechanism function as intended"
+test,external_mid_ip_008,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",this is probably why prototyping is still my favorite part of prixel.
+test,external_mid_ip_009,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",i love creating something that is sort of like a simulation of what the final thing is going to be
+test,external_mid_ip_010,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","i enjoy working with my hands, be it sketching or building prototypes."
+test,external_mid_ceo_013,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 1.0}",hema is constantly exploring ways to make its products circular.
+test,external_mid_ceo_018,label_ceo,1,1.0,"{""practice"": 1.0, ""general"": 0.0, ""hedge"": 0.0}",solitek focuses on the establishment of a regional reuse centre for pv modules in north-eastern europe.
+test,external_mid_ceo_019,label_ceo,1,1.0,"{""practice"": 1.0, ""general"": 0.0, ""hedge"": 0.0}","dw reusables developed a pilot project, which introduces the first returnable beer packaging on shelves."
+test,founder_sojo_001,label_ceo,1,0.598,"{""practice"": 1.0, ""general"": 1.0, ""hedge"": 0.6}","i wanted to create a solution that would make clothing alterations and repairs convenient and mainstream, helping tackle the fashion waste problem."
+external,holdout_pilot_014,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.6}",you could do stuff with the things you build — from starting a business to changing the world.
+external,holdout_pilot_003,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",but the passion that stirs fogarty most is his love of inventing.
+external,holdout_pilot_011,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","if there is one way i characterize myself, it's as an inventor."
+external,holdout_pilot_002,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","after talking about the idea with mika'il and their mother, amanda, the three began researching different materials and building the initial prototypes."
+external,holdout_pilot_008,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",as of this month we created our first functioning prototype.
+external,holdout_pilot_017,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",devol's patent for the first digitally operated programmable robotic arm represents the foundation of the modern robotics industry.
+external,holdout_pilot_006,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",the funding will enable us to expand outside yorkshire for the first time in line with our long-term growth plans
+external,holdout_pilot_012,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",our plan includes opening more locations to provide more local service support across the uk
+external,holdout_pilot_016,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",will enable us to scale and reach more brands across more territories
+external,holdout_pilot_001,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",the company reported a 40% increase in revenue during the full-year 2024 and its headcount has grown by over 90%
+external,holdout_pilot_010,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","compass has seen year-on-year growth since it was established in 2005, by brothers, mark and jamie nelson."
+external,holdout_pilot_005,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","established in 2016, class 1 vehicle hire ltd has experienced rapid year on year growth."
+external,holdout_pilot_013,label_ceo,1,1.0,"{""practice"": 1.0, ""general"": 0.0, ""hedge"": 0.0}","by the end of the pilot, 50% of customers brought their own reusable packaging for refill."
+external,holdout_pilot_018,label_ceo,1,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",rheaply keeps furniture and other resources out of landfills and into the hands of people who need them.
+external,holdout_pilot_007,label_ceo,1,1.0,"{""practice"": 1.0, ""general"": 1.0, ""hedge"": 0.0}",tommy for life is a pioneering circular business model that takes pre-owned tommy hilfiger and tommy jeans pieces […] to repair for resale
+external,holdout_pilot_015,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.0}","h&m group needs its vast supply chain, as well as the industry as a whole, to collaborate and innovate towards a circular economy."
+external,holdout_pilot_004,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.0}","at the new originals company, sustainability is not a statement, it is a shared responsibility."
+external,holdout_pilot_009,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.0}","at itp we have always paid attention to environmental issues, investing in the constant improvement of our services to achieve low-impact objectives."
+external,holdout_expansion_019,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","when i was little, i loved chemistry and being able to mix things together to make something new"
+external,holdout_expansion_020,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",his tenacity and love for inventing drove him to pursue his dreams.
+external,holdout_expansion_021,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","the funding will enable fauna to expand its product range, strengthen marketing activity, purchase inventory, and hire new talent to support its ambitious growth plans."
+external,holdout_expansion_022,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",it looks to expand its presence in central and eastern europe.
+external,holdout_expansion_023,label_ceo,1,1.0,"{""practice"": 1.0, ""general"": 0.0, ""hedge"": 0.0}",customers pay a monthly fee and can send headphones back to be repaired or upgraded as needed.
+external,holdout_expansion_024,label_ceo,1,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","subsequently, customers send the shipper back to repack for a central quality check and redistribution."
+external,external_followup_001,label_ceo,1,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",you can trade in used patagonia clothing that functions perfectly and is in good condition.
+external,external_followup_002,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",alyssa's next step is to open a bricks and mortar location with the start up loan whilst also growing the online side of the business.
+external,external_followup_003,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","i liked designing machines, and i figured out i couldn't do that at a university."
+external,external_followup_004,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","in fiscal 2025, we opened 72 net new cava restaurants, entering new markets such as indianapolis, south florida, pittsburgh, and detroit."
+external,external_followup_005,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","i did what i liked doing best, coming up with a new idea, going to the bench, and drawing schematics"
+external,external_followup_006,label_ceo,1,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",our buy back service offers you the possibility to trade in your sports equipment quickly and easily at any decathlon store
+external,external_followup_007,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",we got an altair which was a small unix-based machine for me to build the prototype on
+external,external_followup_008,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","system-wide comparable restaurant sales increased 4.1% in 2025, comprised of a 4.3% increase at company-owned restaurants"
+external,external_followup_009,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",we partner with a variety of conservation-focused nonprofit organizations that help us meet our shared goal of conserving the outdoors.
+external,external_followup_010,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","one project was to learn a little bit of the fortran computer language, design a project, write a program of reasonable complexity"
+external,external_followup_011,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",we plan to grow our business by opening new franchised restaurants and increasing our same store sales
+external,external_followup_012,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.0}",lowe's is committed to mitigating climate change by pursuing our goal to reach net-zero greenhouse gas (ghg) emissions by 2050
+external,external_followup_013,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","the business generated sales of £600,000 in its first year of trading"
+external,external_followup_014,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",we built the prototype.
+external,external_followup_015,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",siemens healthineers has committed to achieving net zero across our entire value chain by 2050.
+external,external_followup_016,label_ceo,1,1.0,"{""practice"": 1.0, ""general"": 0.0, ""hedge"": 0.0}",we refurbish open box returns we receive from customers and retailers.
+external,external_followup_017,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",i loved building things.
+external,external_followup_018,label_ceo,0,0.33,"{""practice"": 0.0, ""general"": 1.0, ""hedge"": 0.0}",we set a goal to reduce carbon emissions by 75% by 2030 (over a 2009 baseline) and to become carbon neutral by 2040.
+external,external_followup_019,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","the business plans to expand its modular, scalable manufacturing cells"
+external,external_followup_020,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",the team also have ambitious plans to expand the business to other locations in the future.
+external,external_followup_021,label_ceo,1,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",trade in used gear in exchange for an rei gift card
+external,external_followup_022,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",the class made me realize that i love inventing and creating
+external,external_followup_023,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",total revenue increased $504.7 million or 9.4% to $5.9 billion in 2025 compared to $5.4 billion in 2024
+external,external_followup_024,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","we built the sense amplifier, modeled it, designed it, put it together, built the prototypes and built the systems."
+external,manual_001,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",i was beginning the next phase of my app's development and planning for the upcoming quarters' growth.
+external,manual_002,label_ceo,0,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}","by having a routine, i found that when i sat down at my desk, i was energized, focused, and ready to dig in."
+external,manual_003,label_ceo,1,0.8,"{""practice"": 0.8, ""general"": 0.0, ""hedge"": 0.0}",backpacks and bags made from recycled billboards
+external,manual_004,label_ceo,1,0.0,"{""practice"": 0.0, ""general"": 0.0, ""hedge"": 0.0}",bags made from used gear worn by firefighters
+external,manual_005,label_ceo,1,0.8,"{""practice"": 0.8, ""general"": 0.0, ""hedge"": 0.0}",an alternative to peat moss manufactured from recycled newspaper
+external,manual_006,label_ceo,1,1.0,"{""practice"": 1.0, ""general"": 1.0, ""hedge"": 0.0}","upcrafted leather is made from coach production waste, specifically, the scraps of leather left over after coach bag patterns are cut from leather hides."

@@ -83,6 +83,24 @@ Sonuçlar `outputs/ce_o_bert_context/` ve `outputs/ce_o_bert_finetune/` klasörl
 
 Eğitilmiş BERT ağırlıkları Git LFS ile saklanır. Yeni bir klonda ağırlıkları indirmek için [Git LFS](https://git-lfs.com/) kurup `git lfs install` ve `git lfs pull` komutlarını çalıştırın.
 
-## 4. Kısa kodlama hatırlatması
+## 4. Fuzzy kurallar ve fuzzy özelliklerle yeniden eğitim
+
+```bash
+python3 compare_fuzzy.py
+```
+
+`fuzzy_rules.py` her etiket için sıfırıncı derece Sugeno kuralları içerir. İpuçları 0-1 arası üyelik alır, VE çarpımla hesaplanır ve metnin derecesi en güçlü cümlesinden gelir. Dereceler pilotun 0 / 0,33 / 0,67 / 1 ölçeğini, karar eşiği ise 0,5'i kullanır.
+
+- **IP:** olumlu duygu veya mucit kimliği VE icat ifadesi yüksekse yüksek. Yalnızca icat ifadesi en fazla 0,33.
+- **GO:** büyüme ifadesi VE gelecek niyeti yüksekse yüksek. Yalnızca gerçekleşmiş büyüme 0.
+- **CEO:** somut döngüsel uygulama yüksekse yüksek. "Araştırıyoruz" gibi belirsiz planlar ve genel sürdürülebilirlik sözleri 0,33.
+
+Kelime listeleri kodlama ölçütlerinden yazıldı, v9 eğitim satırlarındaki hatalara bakılarak bir kez düzeltildi ve test puanlanmadan önce ayrı bir commit ile donduruldu. Kurallar tek başına ve SVM, Random Forest, BERT + LR modellerine ek özellik olarak denenir. Ayarlar ve model eşikleri v9'daki eğitim katlarında seçilir. Fuzzy'siz modellerin kayıtlı v9 tahminlerini aynen ürettiği her koşuda denetlenir.
+
+`outputs/fuzzy_v9/model_comparison.csv` v9 testi (168 satır) ve iki harici setin birleşimi (54 satır) için sonuçları, `fuzzy_evidence.csv` her karar için seçilen cümleyi ve üyelikleri verir. `fuzzy_models.joblib` yaklaşık 70 MB olduğu için depoya eklenmez, komut onu yeniden üretir.
+
+**Sınırlar:** Pozitif örnek azdır ve F1 farklarının çoğunun %95 aralığı sıfırı içerir. Harici etiketleri ve eğitim etiketlerinin bir bölümünü yapay zekâ verdi, kuralları da yapay zekâ yazdı. Bu nedenle uyumun bir kısmı ortak yorumdan kaynaklanabilir. Kurallar eğitim satırlarında düzeltildiği için fuzzy modellerin kat dışı skorları iyimserdir. Test hatalarına bakılarak kural değiştirilirse yeni, insan etiketli bir test seti gerekir.
+
+## 5. Kısa kodlama hatırlatması
 
 Etiketler metinde açıkça kanıtlanan iletişim davranışına dayanmalıdır; yalnızca şirketin veya sektörün niteliğinden çıkarım yapmayın. Örneğin bir geri dönüşüm şirketinden söz edilmesi tek başına `label_ceo=1` için yeterli değildir. Sınırda örnekleri not edin ve nihai yönergeyi literatür ile danışman değerlendirmesine göre netleştirin. Bu dosya operasyonel bir başlangıçtır; doğrulanmış psikometrik ölçek veya teorik kod kitabı değildir.
