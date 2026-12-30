@@ -130,14 +130,6 @@ The repository includes the following results under `outputs/fuzzy_v9/`.
 
 The comparison script regenerates `fuzzy_models.joblib`. This file is about 70 MB and is excluded from the repository.
 
-### AI-assisted labeling and human review
-
-ChatGPT supplied some of the v9 labels and all initial labels for the external pilots. The authors also used AI assistance to write the fuzzy rules. The data files use `ai_completed` for rows with missing labels filled in by AI and `ai_labeled` for rows labeled entirely by AI. The external data also use `single_ai_review` to record how the initial labels were assigned.
-
-Nazlı Demir and Eylül Önsal reviewed the AI-generated labels for 173 rows in v9 and 54 external passages. Nazlı Demir reviewed the first 114 texts on November 29, 2026. Eylül Önsal reviewed the remaining 113 on November 30, 2026. The authors reported that no labels needed correction. They divided the texts between them, so the review did not measure agreement between independent annotators.
-
-The [label review record](data/startup_interviews/label_review_v1.csv) was compiled on December 30, 2026, based on the authors’ account. The v9 labels match those in the v8 table added to the repository on November 28, 2026.
-
 ### Limitations
 
 Positive examples are scarce, and most 95% confidence intervals for differences in F1 include zero. Shared interpretations in the AI-assisted labeling and rule design may account for some of the agreement. Revising rules after inspecting training errors can also make out-of-fold scores for the fuzzy models optimistic. If the rules change in response to test errors, evaluate the revised system on a new, human-labeled test set.
