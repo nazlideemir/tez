@@ -1,0 +1,217 @@
+﻿sample_id,entity,focus_label,source_url,label,model,expected,predicted,score,threshold
+holdout_pilot_014,Travis Root,IP,https://www.invent.org/blog/behind-nihf-scenes/patent-example-pilot-app,label_ip,svm,0,0,-0.08361919213115099,-0.02317404328123568
+holdout_pilot_003,Thomas Fogarty,IP,https://lemelson.mit.edu/award-winners/thomas-fogarty,label_ip,svm,1,1,0.25114320894940423,-0.02317404328123568
+holdout_pilot_011,Eric Betzig,IP,https://www.invent.org/blog/inventors/eric-betzig,label_ip,svm,1,0,-0.08406767944479215,-0.02317404328123568
+holdout_pilot_002,Ornament Anchor,IP,https://www.invent.org/blog/behind-nihf-scenes/young-inventors-tree-ornaments,label_ip,svm,0,1,0.0012036840709611363,-0.02317404328123568
+holdout_pilot_008,Lower Brule High School InvenTeam,IP,https://lemelson.mit.edu/teams/blog/building-our-first-prototype,label_ip,svm,0,1,0.09836083668173776,-0.02317404328123568
+holdout_pilot_017,George Devol,IP,https://www.invent.org/inductees/george-devol,label_ip,svm,0,0,-0.2107892622802252,-0.02317404328123568
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_ip,svm,0,0,-0.22299779767410147,-0.02317404328123568
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_ip,svm,0,0,-0.21256932574867166,-0.02317404328123568
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_ip,svm,0,0,-0.18786323154186274,-0.02317404328123568
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_ip,svm,0,0,-0.23434665108054342,-0.02317404328123568
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_ip,svm,0,0,-0.20843399037838053,-0.02317404328123568
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_ip,svm,0,0,-0.2231555803252312,-0.02317404328123568
+holdout_pilot_013,MIWA,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/refill-on-the-go-to-reduce-packaging-waste-miwa,label_ip,svm,0,0,-0.2556935922505572,-0.02317404328123568
+holdout_pilot_018,Rheaply,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/rheaply,label_ip,svm,0,0,-0.2232637480238498,-0.02317404328123568
+holdout_pilot_007,Tommy Hilfiger,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/tommy-hilfiger,label_ip,svm,0,0,-0.21001143060593283,-0.02317404328123568
+holdout_pilot_015,H&M Group,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/hm-group,label_ip,svm,0,0,-0.19671058851624085,-0.02317404328123568
+holdout_pilot_004,The New Originals Company,CE_O,https://neworiginals.company/wp-content/uploads/2025/12/NOC_ESG_Report_18122025.pdf,label_ip,svm,0,0,-0.1976588612022358,-0.02317404328123568
+holdout_pilot_009,ITP,CE_O,https://www.itp.company/en/certifications/,label_ip,svm,0,0,-0.19535771593702667,-0.02317404328123568
+holdout_expansion_019,Barbara Leschinsky,IP,https://www.invent.org/blog/behind-nihf-scenes/meet-barbara-leschinsky,label_ip,svm,1,1,0.08720542006602267,-0.02317404328123568
+holdout_expansion_020,Jacob Rabinow,IP,https://lemelson.mit.edu/award-winners/jacob-rabinow,label_ip,svm,1,1,0.17440243085762128,-0.02317404328123568
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_ip,svm,0,0,-0.1706831454851249,-0.02317404328123568
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_ip,svm,0,0,-0.1954479861818257,-0.02317404328123568
+holdout_expansion_023,Gerrard Street,CE_O,https://www.ellenmacarthurfoundation.org/articles/circular-economy-products,label_ip,svm,0,0,-0.21287144705527142,-0.02317404328123568
+holdout_expansion_024,RePack,CE_O,https://content.ellenmacarthurfoundation.org/m/4363f6da65122068/original/Reuse-Rethinking-packaging.pdf,label_ip,svm,0,0,-0.14849530754278512,-0.02317404328123568
+holdout_pilot_014,Travis Root,IP,https://www.invent.org/blog/behind-nihf-scenes/patent-example-pilot-app,label_ip,random_forest,0,0,0.25,0.3466666666666667
+holdout_pilot_003,Thomas Fogarty,IP,https://lemelson.mit.edu/award-winners/thomas-fogarty,label_ip,random_forest,1,1,0.4166666666666667,0.3466666666666667
+holdout_pilot_011,Eric Betzig,IP,https://www.invent.org/blog/inventors/eric-betzig,label_ip,random_forest,1,0,0.19,0.3466666666666667
+holdout_pilot_002,Ornament Anchor,IP,https://www.invent.org/blog/behind-nihf-scenes/young-inventors-tree-ornaments,label_ip,random_forest,0,1,0.4033333333333333,0.3466666666666667
+holdout_pilot_008,Lower Brule High School InvenTeam,IP,https://lemelson.mit.edu/teams/blog/building-our-first-prototype,label_ip,random_forest,0,0,0.17666666666666667,0.3466666666666667
+holdout_pilot_017,George Devol,IP,https://www.invent.org/inductees/george-devol,label_ip,random_forest,0,0,0.14,0.3466666666666667
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_ip,random_forest,0,0,0.16,0.3466666666666667
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_ip,random_forest,0,0,0.17333333333333334,0.3466666666666667
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_ip,random_forest,0,0,0.24333333333333335,0.3466666666666667
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_ip,random_forest,0,0,0.14333333333333334,0.3466666666666667
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_ip,random_forest,0,0,0.14333333333333334,0.3466666666666667
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_ip,random_forest,0,0,0.19666666666666666,0.3466666666666667
+holdout_pilot_013,MIWA,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/refill-on-the-go-to-reduce-packaging-waste-miwa,label_ip,random_forest,0,0,0.08666666666666667,0.3466666666666667
+holdout_pilot_018,Rheaply,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/rheaply,label_ip,random_forest,0,0,0.13666666666666666,0.3466666666666667
+holdout_pilot_007,Tommy Hilfiger,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/tommy-hilfiger,label_ip,random_forest,0,0,0.22666666666666666,0.3466666666666667
+holdout_pilot_015,H&M Group,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/hm-group,label_ip,random_forest,0,0,0.19,0.3466666666666667
+holdout_pilot_004,The New Originals Company,CE_O,https://neworiginals.company/wp-content/uploads/2025/12/NOC_ESG_Report_18122025.pdf,label_ip,random_forest,0,0,0.19666666666666666,0.3466666666666667
+holdout_pilot_009,ITP,CE_O,https://www.itp.company/en/certifications/,label_ip,random_forest,0,0,0.07666666666666666,0.3466666666666667
+holdout_expansion_019,Barbara Leschinsky,IP,https://www.invent.org/blog/behind-nihf-scenes/meet-barbara-leschinsky,label_ip,random_forest,1,1,0.5,0.3466666666666667
+holdout_expansion_020,Jacob Rabinow,IP,https://lemelson.mit.edu/award-winners/jacob-rabinow,label_ip,random_forest,1,1,0.57,0.3466666666666667
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_ip,random_forest,0,0,0.16666666666666666,0.3466666666666667
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_ip,random_forest,0,0,0.19,0.3466666666666667
+holdout_expansion_023,Gerrard Street,CE_O,https://www.ellenmacarthurfoundation.org/articles/circular-economy-products,label_ip,random_forest,0,0,0.19333333333333333,0.3466666666666667
+holdout_expansion_024,RePack,CE_O,https://content.ellenmacarthurfoundation.org/m/4363f6da65122068/original/Reuse-Rethinking-packaging.pdf,label_ip,random_forest,0,0,0.21333333333333335,0.3466666666666667
+holdout_pilot_014,Travis Root,IP,https://www.invent.org/blog/behind-nihf-scenes/patent-example-pilot-app,label_ip,bert,0,0,-0.032842159271240234,1.8556005954742432
+holdout_pilot_003,Thomas Fogarty,IP,https://lemelson.mit.edu/award-winners/thomas-fogarty,label_ip,bert,1,0,-0.5588665008544922,1.8556005954742432
+holdout_pilot_011,Eric Betzig,IP,https://www.invent.org/blog/inventors/eric-betzig,label_ip,bert,1,0,1.0742394924163818,1.8556005954742432
+holdout_pilot_002,Ornament Anchor,IP,https://www.invent.org/blog/behind-nihf-scenes/young-inventors-tree-ornaments,label_ip,bert,0,0,0.5631415843963623,1.8556005954742432
+holdout_pilot_008,Lower Brule High School InvenTeam,IP,https://lemelson.mit.edu/teams/blog/building-our-first-prototype,label_ip,bert,0,0,-1.0570186376571655,1.8556005954742432
+holdout_pilot_017,George Devol,IP,https://www.invent.org/inductees/george-devol,label_ip,bert,0,0,-1.062652587890625,1.8556005954742432
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_ip,bert,0,0,-2.9838218688964844,1.8556005954742432
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_ip,bert,0,0,-4.229747772216797,1.8556005954742432
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_ip,bert,0,0,-2.116694927215576,1.8556005954742432
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_ip,bert,0,0,-2.326301336288452,1.8556005954742432
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_ip,bert,0,0,-0.9693626165390015,1.8556005954742432
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_ip,bert,0,0,-2.6353189945220947,1.8556005954742432
+holdout_pilot_013,MIWA,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/refill-on-the-go-to-reduce-packaging-waste-miwa,label_ip,bert,0,0,-3.84297513961792,1.8556005954742432
+holdout_pilot_018,Rheaply,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/rheaply,label_ip,bert,0,0,-1.9979174137115479,1.8556005954742432
+holdout_pilot_007,Tommy Hilfiger,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/tommy-hilfiger,label_ip,bert,0,0,-3.079522132873535,1.8556005954742432
+holdout_pilot_015,H&M Group,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/hm-group,label_ip,bert,0,0,-2.601494789123535,1.8556005954742432
+holdout_pilot_004,The New Originals Company,CE_O,https://neworiginals.company/wp-content/uploads/2025/12/NOC_ESG_Report_18122025.pdf,label_ip,bert,0,0,-1.7771414518356323,1.8556005954742432
+holdout_pilot_009,ITP,CE_O,https://www.itp.company/en/certifications/,label_ip,bert,0,0,-1.1951160430908203,1.8556005954742432
+holdout_expansion_019,Barbara Leschinsky,IP,https://www.invent.org/blog/behind-nihf-scenes/meet-barbara-leschinsky,label_ip,bert,1,1,3.4979400634765625,1.8556005954742432
+holdout_expansion_020,Jacob Rabinow,IP,https://lemelson.mit.edu/award-winners/jacob-rabinow,label_ip,bert,1,0,1.5386872291564941,1.8556005954742432
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_ip,bert,0,0,-1.995873212814331,1.8556005954742432
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_ip,bert,0,0,-4.207324028015137,1.8556005954742432
+holdout_expansion_023,Gerrard Street,CE_O,https://www.ellenmacarthurfoundation.org/articles/circular-economy-products,label_ip,bert,0,0,-3.457258701324463,1.8556005954742432
+holdout_expansion_024,RePack,CE_O,https://content.ellenmacarthurfoundation.org/m/4363f6da65122068/original/Reuse-Rethinking-packaging.pdf,label_ip,bert,0,0,-4.4752702713012695,1.8556005954742432
+holdout_pilot_014,Travis Root,IP,https://www.invent.org/blog/behind-nihf-scenes/patent-example-pilot-app,label_go,svm,0,0,-0.6419220160929018,-0.2507379810149032
+holdout_pilot_003,Thomas Fogarty,IP,https://lemelson.mit.edu/award-winners/thomas-fogarty,label_go,svm,0,0,-1.1003736869178211,-0.2507379810149032
+holdout_pilot_011,Eric Betzig,IP,https://www.invent.org/blog/inventors/eric-betzig,label_go,svm,0,0,-0.7072524898853818,-0.2507379810149032
+holdout_pilot_002,Ornament Anchor,IP,https://www.invent.org/blog/behind-nihf-scenes/young-inventors-tree-ornaments,label_go,svm,0,0,-0.8199641187555525,-0.2507379810149032
+holdout_pilot_008,Lower Brule High School InvenTeam,IP,https://lemelson.mit.edu/teams/blog/building-our-first-prototype,label_go,svm,0,0,-0.5419033920081372,-0.2507379810149032
+holdout_pilot_017,George Devol,IP,https://www.invent.org/inductees/george-devol,label_go,svm,0,0,-0.7688010829615909,-0.2507379810149032
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_go,svm,1,1,0.17000733127090317,-0.2507379810149032
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_go,svm,1,0,-0.7410280338275775,-0.2507379810149032
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_go,svm,1,0,-0.5166832415765338,-0.2507379810149032
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_go,svm,0,0,-0.5428058231622261,-0.2507379810149032
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_go,svm,0,0,-0.44252748286840804,-0.2507379810149032
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_go,svm,0,0,-0.4161758794498705,-0.2507379810149032
+holdout_pilot_013,MIWA,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/refill-on-the-go-to-reduce-packaging-waste-miwa,label_go,svm,0,0,-0.6338069181394042,-0.2507379810149032
+holdout_pilot_018,Rheaply,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/rheaply,label_go,svm,0,0,-0.7624267878102232,-0.2507379810149032
+holdout_pilot_007,Tommy Hilfiger,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/tommy-hilfiger,label_go,svm,0,0,-0.7727816824975325,-0.2507379810149032
+holdout_pilot_015,H&M Group,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/hm-group,label_go,svm,0,0,-0.7776000052497197,-0.2507379810149032
+holdout_pilot_004,The New Originals Company,CE_O,https://neworiginals.company/wp-content/uploads/2025/12/NOC_ESG_Report_18122025.pdf,label_go,svm,0,0,-0.7342014515504808,-0.2507379810149032
+holdout_pilot_009,ITP,CE_O,https://www.itp.company/en/certifications/,label_go,svm,0,0,-0.5435928915843941,-0.2507379810149032
+holdout_expansion_019,Barbara Leschinsky,IP,https://www.invent.org/blog/behind-nihf-scenes/meet-barbara-leschinsky,label_go,svm,0,0,-0.5651727518642754,-0.2507379810149032
+holdout_expansion_020,Jacob Rabinow,IP,https://lemelson.mit.edu/award-winners/jacob-rabinow,label_go,svm,0,0,-1.0049437144743394,-0.2507379810149032
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_go,svm,1,1,0.09600420388697062,-0.2507379810149032
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_go,svm,1,1,-0.018738742594448743,-0.2507379810149032
+holdout_expansion_023,Gerrard Street,CE_O,https://www.ellenmacarthurfoundation.org/articles/circular-economy-products,label_go,svm,0,0,-0.7321497210559281,-0.2507379810149032
+holdout_expansion_024,RePack,CE_O,https://content.ellenmacarthurfoundation.org/m/4363f6da65122068/original/Reuse-Rethinking-packaging.pdf,label_go,svm,0,0,-0.92307861931318,-0.2507379810149032
+holdout_pilot_014,Travis Root,IP,https://www.invent.org/blog/behind-nihf-scenes/patent-example-pilot-app,label_go,random_forest,0,0,0.08,0.34
+holdout_pilot_003,Thomas Fogarty,IP,https://lemelson.mit.edu/award-winners/thomas-fogarty,label_go,random_forest,0,0,0.043333333333333335,0.34
+holdout_pilot_011,Eric Betzig,IP,https://www.invent.org/blog/inventors/eric-betzig,label_go,random_forest,0,0,0.03666666666666667,0.34
+holdout_pilot_002,Ornament Anchor,IP,https://www.invent.org/blog/behind-nihf-scenes/young-inventors-tree-ornaments,label_go,random_forest,0,0,0.06,0.34
+holdout_pilot_008,Lower Brule High School InvenTeam,IP,https://lemelson.mit.edu/teams/blog/building-our-first-prototype,label_go,random_forest,0,0,0.10333333333333333,0.34
+holdout_pilot_017,George Devol,IP,https://www.invent.org/inductees/george-devol,label_go,random_forest,0,0,0.04,0.34
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_go,random_forest,1,0,0.25333333333333335,0.34
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_go,random_forest,1,0,0.12666666666666668,0.34
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_go,random_forest,1,0,0.06333333333333334,0.34
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_go,random_forest,0,0,0.13,0.34
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_go,random_forest,0,0,0.08666666666666667,0.34
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_go,random_forest,0,0,0.07,0.34
+holdout_pilot_013,MIWA,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/refill-on-the-go-to-reduce-packaging-waste-miwa,label_go,random_forest,0,0,0.06,0.34
+holdout_pilot_018,Rheaply,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/rheaply,label_go,random_forest,0,0,0.08333333333333333,0.34
+holdout_pilot_007,Tommy Hilfiger,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/tommy-hilfiger,label_go,random_forest,0,0,0.04666666666666667,0.34
+holdout_pilot_015,H&M Group,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/hm-group,label_go,random_forest,0,0,0.07666666666666666,0.34
+holdout_pilot_004,The New Originals Company,CE_O,https://neworiginals.company/wp-content/uploads/2025/12/NOC_ESG_Report_18122025.pdf,label_go,random_forest,0,0,0.06,0.34
+holdout_pilot_009,ITP,CE_O,https://www.itp.company/en/certifications/,label_go,random_forest,0,0,0.12666666666666668,0.34
+holdout_expansion_019,Barbara Leschinsky,IP,https://www.invent.org/blog/behind-nihf-scenes/meet-barbara-leschinsky,label_go,random_forest,0,0,0.03666666666666667,0.34
+holdout_expansion_020,Jacob Rabinow,IP,https://lemelson.mit.edu/award-winners/jacob-rabinow,label_go,random_forest,0,0,0.0033333333333333335,0.34
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_go,random_forest,1,0,0.25666666666666665,0.34
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_go,random_forest,1,0,0.19,0.34
+holdout_expansion_023,Gerrard Street,CE_O,https://www.ellenmacarthurfoundation.org/articles/circular-economy-products,label_go,random_forest,0,0,0.05,0.34
+holdout_expansion_024,RePack,CE_O,https://content.ellenmacarthurfoundation.org/m/4363f6da65122068/original/Reuse-Rethinking-packaging.pdf,label_go,random_forest,0,0,0.03666666666666667,0.34
+holdout_pilot_014,Travis Root,IP,https://www.invent.org/blog/behind-nihf-scenes/patent-example-pilot-app,label_go,bert,0,0,-0.13990969955921173,0.05208189785480499
+holdout_pilot_003,Thomas Fogarty,IP,https://lemelson.mit.edu/award-winners/thomas-fogarty,label_go,bert,0,0,-0.242186039686203,0.05208189785480499
+holdout_pilot_011,Eric Betzig,IP,https://www.invent.org/blog/inventors/eric-betzig,label_go,bert,0,0,-0.3117823004722595,0.05208189785480499
+holdout_pilot_002,Ornament Anchor,IP,https://www.invent.org/blog/behind-nihf-scenes/young-inventors-tree-ornaments,label_go,bert,0,0,-0.23876959085464478,0.05208189785480499
+holdout_pilot_008,Lower Brule High School InvenTeam,IP,https://lemelson.mit.edu/teams/blog/building-our-first-prototype,label_go,bert,0,0,-0.22757798433303833,0.05208189785480499
+holdout_pilot_017,George Devol,IP,https://www.invent.org/inductees/george-devol,label_go,bert,0,0,-0.1736798882484436,0.05208189785480499
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_go,bert,1,0,-0.014699339866638184,0.05208189785480499
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_go,bert,1,0,-0.1388222873210907,0.05208189785480499
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_go,bert,1,0,-0.06039594113826752,0.05208189785480499
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_go,bert,0,0,0.05165588855743408,0.05208189785480499
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_go,bert,0,0,-0.0747038871049881,0.05208189785480499
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_go,bert,0,0,-0.09227752685546875,0.05208189785480499
+holdout_pilot_013,MIWA,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/refill-on-the-go-to-reduce-packaging-waste-miwa,label_go,bert,0,0,-0.09848976135253906,0.05208189785480499
+holdout_pilot_018,Rheaply,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/rheaply,label_go,bert,0,0,-0.22032468020915985,0.05208189785480499
+holdout_pilot_007,Tommy Hilfiger,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/tommy-hilfiger,label_go,bert,0,0,-0.1763865053653717,0.05208189785480499
+holdout_pilot_015,H&M Group,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/hm-group,label_go,bert,0,0,-0.07833929359912872,0.05208189785480499
+holdout_pilot_004,The New Originals Company,CE_O,https://neworiginals.company/wp-content/uploads/2025/12/NOC_ESG_Report_18122025.pdf,label_go,bert,0,0,-0.177390918135643,0.05208189785480499
+holdout_pilot_009,ITP,CE_O,https://www.itp.company/en/certifications/,label_go,bert,0,0,-0.1510818749666214,0.05208189785480499
+holdout_expansion_019,Barbara Leschinsky,IP,https://www.invent.org/blog/behind-nihf-scenes/meet-barbara-leschinsky,label_go,bert,0,0,-0.26318666338920593,0.05208189785480499
+holdout_expansion_020,Jacob Rabinow,IP,https://lemelson.mit.edu/award-winners/jacob-rabinow,label_go,bert,0,0,-0.2512291967868805,0.05208189785480499
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_go,bert,1,0,0.011738598346710205,0.05208189785480499
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_go,bert,1,0,-0.09908254444599152,0.05208189785480499
+holdout_expansion_023,Gerrard Street,CE_O,https://www.ellenmacarthurfoundation.org/articles/circular-economy-products,label_go,bert,0,0,-0.26558899879455566,0.05208189785480499
+holdout_expansion_024,RePack,CE_O,https://content.ellenmacarthurfoundation.org/m/4363f6da65122068/original/Reuse-Rethinking-packaging.pdf,label_go,bert,0,0,-0.14440810680389404,0.05208189785480499
+holdout_pilot_014,Travis Root,IP,https://www.invent.org/blog/behind-nihf-scenes/patent-example-pilot-app,label_ceo,svm,0,0,-0.7084825982844394,-0.4818441059938815
+holdout_pilot_003,Thomas Fogarty,IP,https://lemelson.mit.edu/award-winners/thomas-fogarty,label_ceo,svm,0,0,-0.9825442513737846,-0.4818441059938815
+holdout_pilot_011,Eric Betzig,IP,https://www.invent.org/blog/inventors/eric-betzig,label_ceo,svm,0,0,-0.8058533173052033,-0.4818441059938815
+holdout_pilot_002,Ornament Anchor,IP,https://www.invent.org/blog/behind-nihf-scenes/young-inventors-tree-ornaments,label_ceo,svm,0,0,-0.553028482190663,-0.4818441059938815
+holdout_pilot_008,Lower Brule High School InvenTeam,IP,https://lemelson.mit.edu/teams/blog/building-our-first-prototype,label_ceo,svm,0,0,-0.7771586126388231,-0.4818441059938815
+holdout_pilot_017,George Devol,IP,https://www.invent.org/inductees/george-devol,label_ceo,svm,0,1,-0.3644345398924992,-0.4818441059938815
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_ceo,svm,0,0,-1.052780335862989,-0.4818441059938815
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_ceo,svm,0,1,-0.23510445251485157,-0.4818441059938815
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_ceo,svm,0,1,-0.4580142381771521,-0.4818441059938815
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_ceo,svm,0,1,-0.4140832717648522,-0.4818441059938815
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_ceo,svm,0,1,-0.42193772569102495,-0.4818441059938815
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_ceo,svm,0,1,-0.32469705939388893,-0.4818441059938815
+holdout_pilot_013,MIWA,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/refill-on-the-go-to-reduce-packaging-waste-miwa,label_ceo,svm,1,1,0.4963576884639148,-0.4818441059938815
+holdout_pilot_018,Rheaply,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/rheaply,label_ceo,svm,1,1,-0.308746511612885,-0.4818441059938815
+holdout_pilot_007,Tommy Hilfiger,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/tommy-hilfiger,label_ceo,svm,1,1,0.7187560373262527,-0.4818441059938815
+holdout_pilot_015,H&M Group,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/hm-group,label_ceo,svm,0,1,-0.04774636806527999,-0.4818441059938815
+holdout_pilot_004,The New Originals Company,CE_O,https://neworiginals.company/wp-content/uploads/2025/12/NOC_ESG_Report_18122025.pdf,label_ceo,svm,0,1,-0.3788455743108883,-0.4818441059938815
+holdout_pilot_009,ITP,CE_O,https://www.itp.company/en/certifications/,label_ceo,svm,0,0,-0.5800711155079764,-0.4818441059938815
+holdout_expansion_019,Barbara Leschinsky,IP,https://www.invent.org/blog/behind-nihf-scenes/meet-barbara-leschinsky,label_ceo,svm,0,0,-0.776385995726221,-0.4818441059938815
+holdout_expansion_020,Jacob Rabinow,IP,https://lemelson.mit.edu/award-winners/jacob-rabinow,label_ceo,svm,0,0,-0.7087241214091244,-0.4818441059938815
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_ceo,svm,0,0,-0.7631837631862135,-0.4818441059938815
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_ceo,svm,0,0,-0.8538265709103139,-0.4818441059938815
+holdout_expansion_023,Gerrard Street,CE_O,https://www.ellenmacarthurfoundation.org/articles/circular-economy-products,label_ceo,svm,1,1,-0.14928719593820985,-0.4818441059938815
+holdout_expansion_024,RePack,CE_O,https://content.ellenmacarthurfoundation.org/m/4363f6da65122068/original/Reuse-Rethinking-packaging.pdf,label_ceo,svm,1,1,-0.23813332801707127,-0.4818441059938815
+holdout_pilot_014,Travis Root,IP,https://www.invent.org/blog/behind-nihf-scenes/patent-example-pilot-app,label_ceo,random_forest,0,0,0.24900500573702913,0.3897681634631483
+holdout_pilot_003,Thomas Fogarty,IP,https://lemelson.mit.edu/award-winners/thomas-fogarty,label_ceo,random_forest,0,0,0.3683782244488445,0.3897681634631483
+holdout_pilot_011,Eric Betzig,IP,https://www.invent.org/blog/inventors/eric-betzig,label_ceo,random_forest,0,0,0.3448433150278833,0.3897681634631483
+holdout_pilot_002,Ornament Anchor,IP,https://www.invent.org/blog/behind-nihf-scenes/young-inventors-tree-ornaments,label_ceo,random_forest,0,1,0.5234451168872895,0.3897681634631483
+holdout_pilot_008,Lower Brule High School InvenTeam,IP,https://lemelson.mit.edu/teams/blog/building-our-first-prototype,label_ceo,random_forest,0,1,0.7767110780651956,0.3897681634631483
+holdout_pilot_017,George Devol,IP,https://www.invent.org/inductees/george-devol,label_ceo,random_forest,0,1,0.8017525945403847,0.3897681634631483
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_ceo,random_forest,0,1,0.6270762896509705,0.3897681634631483
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_ceo,random_forest,0,1,0.7276020373660328,0.3897681634631483
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_ceo,random_forest,0,1,0.6554734075235933,0.3897681634631483
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_ceo,random_forest,0,1,0.6456264147155628,0.3897681634631483
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_ceo,random_forest,0,0,0.36672139536345977,0.3897681634631483
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_ceo,random_forest,0,1,0.41180774511956825,0.3897681634631483
+holdout_pilot_013,MIWA,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/refill-on-the-go-to-reduce-packaging-waste-miwa,label_ceo,random_forest,1,1,0.6776349414161201,0.3897681634631483
+holdout_pilot_018,Rheaply,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/rheaply,label_ceo,random_forest,1,1,0.63074029451716,0.3897681634631483
+holdout_pilot_007,Tommy Hilfiger,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/tommy-hilfiger,label_ceo,random_forest,1,1,0.8512032331351297,0.3897681634631483
+holdout_pilot_015,H&M Group,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/hm-group,label_ceo,random_forest,0,1,0.7132674276268858,0.3897681634631483
+holdout_pilot_004,The New Originals Company,CE_O,https://neworiginals.company/wp-content/uploads/2025/12/NOC_ESG_Report_18122025.pdf,label_ceo,random_forest,0,1,0.41666676933698343,0.3897681634631483
+holdout_pilot_009,ITP,CE_O,https://www.itp.company/en/certifications/,label_ceo,random_forest,0,1,0.4811636995124483,0.3897681634631483
+holdout_expansion_019,Barbara Leschinsky,IP,https://www.invent.org/blog/behind-nihf-scenes/meet-barbara-leschinsky,label_ceo,random_forest,0,1,0.5131639476424676,0.3897681634631483
+holdout_expansion_020,Jacob Rabinow,IP,https://lemelson.mit.edu/award-winners/jacob-rabinow,label_ceo,random_forest,0,1,0.3955126941889156,0.3897681634631483
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_ceo,random_forest,0,1,0.5567171059730804,0.3897681634631483
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_ceo,random_forest,0,1,0.7196931151859149,0.3897681634631483
+holdout_expansion_023,Gerrard Street,CE_O,https://www.ellenmacarthurfoundation.org/articles/circular-economy-products,label_ceo,random_forest,1,0,0.2637229624161056,0.3897681634631483
+holdout_expansion_024,RePack,CE_O,https://content.ellenmacarthurfoundation.org/m/4363f6da65122068/original/Reuse-Rethinking-packaging.pdf,label_ceo,random_forest,1,1,0.5910543189259471,0.3897681634631483
+holdout_pilot_014,Travis Root,IP,https://www.invent.org/blog/behind-nihf-scenes/patent-example-pilot-app,label_ceo,bert,0,0,-2.485684633255005,-0.20928680896759033
+holdout_pilot_003,Thomas Fogarty,IP,https://lemelson.mit.edu/award-winners/thomas-fogarty,label_ceo,bert,0,0,-3.725630760192871,-0.20928680896759033
+holdout_pilot_011,Eric Betzig,IP,https://www.invent.org/blog/inventors/eric-betzig,label_ceo,bert,0,0,-7.3496413230896,-0.20928680896759033
+holdout_pilot_002,Ornament Anchor,IP,https://www.invent.org/blog/behind-nihf-scenes/young-inventors-tree-ornaments,label_ceo,bert,0,0,-2.2947819232940674,-0.20928680896759033
+holdout_pilot_008,Lower Brule High School InvenTeam,IP,https://lemelson.mit.edu/teams/blog/building-our-first-prototype,label_ceo,bert,0,0,-1.6822733879089355,-0.20928680896759033
+holdout_pilot_017,George Devol,IP,https://www.invent.org/inductees/george-devol,label_ceo,bert,0,0,-3.22749924659729,-0.20928680896759033
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_ceo,bert,0,0,-4.0952067375183105,-0.20928680896759033
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_ceo,bert,0,1,0.43445420265197754,-0.20928680896759033
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_ceo,bert,0,0,-2.3821496963500977,-0.20928680896759033
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_ceo,bert,0,0,-3.991011381149292,-0.20928680896759033
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_ceo,bert,0,0,-3.7375357151031494,-0.20928680896759033
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_ceo,bert,0,0,-0.8821531534194946,-0.20928680896759033
+holdout_pilot_013,MIWA,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/refill-on-the-go-to-reduce-packaging-waste-miwa,label_ceo,bert,1,1,2.122737169265747,-0.20928680896759033
+holdout_pilot_018,Rheaply,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/rheaply,label_ceo,bert,1,1,3.3443562984466553,-0.20928680896759033
+holdout_pilot_007,Tommy Hilfiger,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/tommy-hilfiger,label_ceo,bert,1,1,5.38705587387085,-0.20928680896759033
+holdout_pilot_015,H&M Group,CE_O,https://www.ellenmacarthurfoundation.org/circular-examples/hm-group,label_ceo,bert,0,0,-3.5573723316192627,-0.20928680896759033
+holdout_pilot_004,The New Originals Company,CE_O,https://neworiginals.company/wp-content/uploads/2025/12/NOC_ESG_Report_18122025.pdf,label_ceo,bert,0,0,-2.5878117084503174,-0.20928680896759033
+holdout_pilot_009,ITP,CE_O,https://www.itp.company/en/certifications/,label_ceo,bert,0,0,-0.3919662833213806,-0.20928680896759033
+holdout_expansion_019,Barbara Leschinsky,IP,https://www.invent.org/blog/behind-nihf-scenes/meet-barbara-leschinsky,label_ceo,bert,0,0,-4.553239822387695,-0.20928680896759033
+holdout_expansion_020,Jacob Rabinow,IP,https://lemelson.mit.edu/award-winners/jacob-rabinow,label_ceo,bert,0,0,-2.73537278175354,-0.20928680896759033
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_ceo,bert,0,0,-3.806551933288574,-0.20928680896759033
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_ceo,bert,0,0,-4.126477241516113,-0.20928680896759033
+holdout_expansion_023,Gerrard Street,CE_O,https://www.ellenmacarthurfoundation.org/articles/circular-economy-products,label_ceo,bert,1,1,7.020818710327148,-0.20928680896759033
+holdout_expansion_024,RePack,CE_O,https://content.ellenmacarthurfoundation.org/m/4363f6da65122068/original/Reuse-Rethinking-packaging.pdf,label_ceo,bert,1,1,5.814461708068848,-0.20928680896759033

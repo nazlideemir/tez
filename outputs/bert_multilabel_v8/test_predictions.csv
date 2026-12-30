@@ -1,0 +1,382 @@
+﻿sample_id,split_group,label,model,expected,predicted,score,threshold
+startup_interviews_000018,how to launch (again and again) - online communities,label_ip,bert_finetuned,0,0,-2.755406141281128,0.13757163286209106
+startup_interviews_000027,elon musk : how to build the future - ai,label_ip,bert_finetuned,0,0,-2.4183623790740967,0.13757163286209106
+startup_interviews_000033,elon musk : how to build the future - humans are so slow,label_ip,bert_finetuned,0,0,-2.6854565143585205,0.13757163286209106
+startup_interviews_000035,elon musk : how to build the future - genetics,label_ip,bert_finetuned,0,0,-2.0635697841644287,0.13757163286209106
+startup_interviews_000046,setting kpis and goals | startup school - setting the right kpi goals for prioritization,label_ip,bert_finetuned,0,0,-1.962348461151123,0.13757163286209106
+startup_interviews_000049,setting kpis and goals | startup school - kpis and prioritization for an early-stage startup,label_ip,bert_finetuned,0,0,-2.4688003063201904,0.13757163286209106
+startup_interviews_000054,how to plan an mvp - hacks for building an mvp quickly,label_ip,bert_finetuned,0,0,-2.611130714416504,0.13757163286209106
+startup_interviews_000063,if it takes more than a month to build it's not mvp | y combinator partner michael seibel - talk to your users,label_ip,bert_finetuned,0,0,-2.4719245433807373,0.13757163286209106
+startup_interviews_000074,how investors measure startups q&a - how to convince executives,label_ip,bert_finetuned,0,0,-2.6848604679107666,0.13757163286209106
+startup_interviews_000082,how to evaluate startup ideas - yc doesn't just fund companies with traction,label_ip,bert_finetuned,0,0,-2.6711504459381104,0.13757163286209106
+startup_interviews_000085,how to evaluate startup ideas - the insight,label_ip,bert_finetuned,0,0,-2.2270967960357666,0.13757163286209106
+startup_interviews_000087,how to evaluate startup ideas - example: wufoo,label_ip,bert_finetuned,0,0,-2.6518242359161377,0.13757163286209106
+startup_interviews_000089,how to evaluate startup ideas - threshold belief,label_ip,bert_finetuned,0,0,-2.3555796146392822,0.13757163286209106
+startup_interviews_000093,how to start a hard tech startup with sam altman @ mit - how to become wealthy,label_ip,bert_finetuned,0,0,-2.634188652038574,0.13757163286209106
+startup_interviews_000101,how to start a hard tech startup with sam altman @ mit - why y combinator,label_ip,bert_finetuned,0,0,-2.678956985473633,0.13757163286209106
+startup_interviews_000104,how to start a hard tech startup with sam altman @ mit - why software,label_ip,bert_finetuned,0,0,-2.5850374698638916,0.13757163286209106
+startup_interviews_000105,"the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - <untitled chapter 1>",label_ip,bert_finetuned,0,0,-2.5952084064483643,0.13757163286209106
+startup_interviews_000109,"the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - ordinary vs extraordinary copying those around you and expecting success",label_ip,bert_finetuned,0,0,-2.6218435764312744,0.13757163286209106
+startup_interviews_000133,how to succeed with a startup - huge if it works,label_ip,bert_finetuned,0,0,-1.7988194227218628,0.13757163286209106
+startup_interviews_000139,how to lead - personal integrity and commitment,label_ip,bert_finetuned,0,0,-2.5422866344451904,0.13757163286209106
+startup_interviews_000141,how to lead - introduction,label_ip,bert_finetuned,0,0,-2.5799596309661865,0.13757163286209106
+startup_interviews_000151,nine business models and the metrics investors want - ecommerce,label_ip,bert_finetuned,0,0,-2.601207971572876,0.13757163286209106
+startup_interviews_000158,michael seibel - have a process to get product out the door,label_ip,bert_finetuned,0,0,-2.281477451324463,0.13757163286209106
+startup_interviews_000168,all about pivoting - people wait too long to pivot,label_ip,bert_finetuned,0,0,-2.658252477645874,0.13757163286209106
+startup_interviews_000170,all about pivoting - finding a better idea,label_ip,bert_finetuned,0,0,-2.6414153575897217,0.13757163286209106
+startup_interviews_000172,all about pivoting - product⧸market fit,label_ip,bert_finetuned,0,0,-2.4970192909240723,0.13757163286209106
+startup_interviews_000173,all about pivoting - conclusion,label_ip,bert_finetuned,0,0,-2.602069616317749,0.13757163286209106
+startup_interviews_000174,all about pivoting - why pivot?,label_ip,bert_finetuned,0,0,-2.5399768352508545,0.13757163286209106
+startup_interviews_000176,how to build an mvp | startup school - stripe,label_ip,bert_finetuned,0,0,-2.582308053970337,0.13757163286209106
+startup_interviews_000177,how to build an mvp | startup school - twitch,label_ip,bert_finetuned,0,0,-2.6465117931365967,0.13757163286209106
+startup_interviews_000178,how to build an mvp | startup school - examples - software mvp,label_ip,bert_finetuned,0,0,-2.2399160861968994,0.13757163286209106
+startup_interviews_000179,how to build an mvp | startup school - outro,label_ip,bert_finetuned,0,0,-2.697376012802124,0.13757163286209106
+startup_interviews_000184,how to build an mvp | startup school - build an mvp quickly,label_ip,bert_finetuned,0,0,-2.225255012512207,0.13757163286209106
+startup_interviews_000194,how to get and evaluate startup ideas | startup school - how to come up with startup ideas,label_ip,bert_finetuned,0,0,-2.302863597869873,0.13757163286209106
+startup_interviews_000196,the best way to launch your startup | startup school - when should i launch my startup?,label_ip,bert_finetuned,0,0,-2.714827060699463,0.13757163286209106
+startup_interviews_000214,michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - conclusion,label_ip,bert_finetuned,0,0,-2.5809080600738525,0.13757163286209106
+startup_interviews_000221,sam altman | how to get funded by y combinator - silicon valley vs new york,label_ip,bert_finetuned,0,0,-2.6301279067993164,0.13757163286209106
+startup_interviews_000222,sam altman | how to get funded by y combinator - ambitious startups,label_ip,bert_finetuned,0,0,-2.7192838191986084,0.13757163286209106
+startup_interviews_000224,how to improve conversion rates - real-world examples,label_ip,bert_finetuned,0,0,-2.7155935764312744,0.13757163286209106
+startup_interviews_000226,how to improve conversion rates - introduction,label_ip,bert_finetuned,0,0,-2.286532163619995,0.13757163286209106
+startup_interviews_000229,opportunities and challenges in entrepreneurship | ceo of y combinator | michael seibel - the biggest reason right now why startups die,label_ip,bert_finetuned,0,0,-2.1986420154571533,0.13757163286209106
+startup_interviews_000232,sam altman : how to build the future - have you noticed a change in what motivates you over the last say 10 or 12 years,label_ip,bert_finetuned,0,0,-2.424180269241333,0.13757163286209106
+startup_interviews_000239,how to apply and succeed at y combinator | startup school - creating luck,label_ip,bert_finetuned,0,0,-2.5161430835723877,0.13757163286209106
+startup_interviews_000240,how to apply and succeed at y combinator | startup school - other reasons why people don't apply to yc,label_ip,bert_finetuned,0,0,-2.5484211444854736,0.13757163286209106
+startup_interviews_000252,building culture - conclusion,label_ip,bert_finetuned,0,0,-2.3701512813568115,0.13757163286209106
+startup_interviews_000255,how to talk to users - best founders maintain a direct connection to users,label_ip,bert_finetuned,0,0,-2.6457502841949463,0.13757163286209106
+startup_interviews_000267,how to talk to users - 1. what is the hardest part about [doing this thing]?,label_ip,bert_finetuned,0,0,-2.6259970664978027,0.13757163286209106
+startup_interviews_000268,how to talk to users - introduction,label_ip,bert_finetuned,0,0,-2.4779841899871826,0.13757163286209106
+startup_interviews_000271,"how to talk to users - 1. talk about their life, not your idea",label_ip,bert_finetuned,0,0,-2.5472514629364014,0.13757163286209106
+startup_interviews_000273,how to talk to users - 1.2. idea stage – tips,label_ip,bert_finetuned,0,0,-2.7019073963165283,0.13757163286209106
+startup_interviews_000280,how to find product market fit - motivation,label_ip,bert_finetuned,0,0,-2.6080312728881836,0.13757163286209106
+startup_interviews_000282,how to find product market fit - beyond product market fit,label_ip,bert_finetuned,0,0,-2.4373791217803955,0.13757163286209106
+startup_interviews_000283,how to find product market fit - prioritize,label_ip,bert_finetuned,0,0,-2.3981382846832275,0.13757163286209106
+startup_interviews_000296,"sept. 23, 1997",label_ip,bert_finetuned,1,0,-2.418462038040161,0.13757163286209106
+startup_interviews_000302,modern startup funding - intro,label_ip,bert_finetuned,0,0,-2.5449297428131104,0.13757163286209106
+startup_interviews_000306,modern startup funding - bridge financing,label_ip,bert_finetuned,0,0,-2.19751238822937,0.13757163286209106
+startup_interviews_000309,modern startup funding - convertiblepromissory notes,label_ip,bert_finetuned,0,0,-2.6160080432891846,0.13757163286209106
+startup_interviews_000318,advice for hard-tech and biotech founders - ginkgo bioworks - sell it before you make it,label_ip,bert_finetuned,0,0,-2.337078809738159,0.13757163286209106
+startup_interviews_000319,advice for hard-tech and biotech founders - two biggest problems specific to hard-tech,label_ip,bert_finetuned,0,0,-2.511261463165283,0.13757163286209106
+startup_interviews_000325,advice for hard-tech and biotech founders - market vs technical risk,label_ip,bert_finetuned,0,0,-2.5937798023223877,0.13757163286209106
+startup_interviews_000327,advice for hard-tech and biotech founders - how much of yc's advice applies to hard-tech founders?,label_ip,bert_finetuned,0,0,-2.5525434017181396,0.13757163286209106
+startup_interviews_000328,advice for hard-tech and biotech founders - a better fundraising plan,label_ip,bert_finetuned,0,0,-2.479719877243042,0.13757163286209106
+startup_interviews_000330,advice for hard-tech and biotech founders - fundraising for hard-tech and biotech companies,label_ip,bert_finetuned,0,0,-2.5793330669403076,0.13757163286209106
+startup_interviews_000337,advice for hard-tech and biotech founders - startup school,label_ip,bert_finetuned,0,0,-2.394436836242676,0.13757163286209106
+startup_interviews_000346,"how to start a startup (sam altman, dustin moskovitz) - wait",label_ip,bert_finetuned,1,0,-2.3739070892333984,0.13757163286209106
+startup_interviews_000356,how to set kpis and goals - why do kpis matter?,label_ip,bert_finetuned,0,0,-2.370448350906372,0.13757163286209106
+startup_interviews_000357,how to set kpis and goals - setting metric-based goals,label_ip,bert_finetuned,0,0,-2.2554314136505127,0.13757163286209106
+startup_interviews_000360,how to set kpis and goals - how fast should i grow?,label_ip,bert_finetuned,0,0,-2.306267499923706,0.13757163286209106
+startup_interviews_000363,how to set kpis and goals - what does success look like for you?,label_ip,bert_finetuned,0,0,-2.576418161392212,0.13757163286209106
+startup_interviews_000364,how to set kpis and goals - using the startup school weekly update,label_ip,bert_finetuned,0,0,-2.6406073570251465,0.13757163286209106
+startup_interviews_000365,how to set kpis and goals - secondary metrics,label_ip,bert_finetuned,0,0,-2.5073201656341553,0.13757163286209106
+startup_interviews_000366,how to set kpis and goals - kpis for bio and hardtech businesses,label_ip,bert_finetuned,0,0,-2.6536972522735596,0.13757163286209106
+startup_interviews_000370,how to set kpis and goals - when should you consider active users as a metric?,label_ip,bert_finetuned,0,0,-2.476672887802124,0.13757163286209106
+startup_interviews_000376,50 entrepreneurs share priceless advice - 37) palmer luckey - oculus rift,label_ip,bert_finetuned,0,0,-2.222153663635254,0.13757163286209106
+startup_interviews_000385,50 entrepreneurs share priceless advice - 15) sam altman - loopt,label_ip,bert_finetuned,0,0,-2.361720323562622,0.13757163286209106
+startup_interviews_000386,50 entrepreneurs share priceless advice - 11) robert greene - 'mastery,label_ip,bert_finetuned,0,0,-2.381004571914673,0.13757163286209106
+startup_interviews_000396,50 entrepreneurs share priceless advice - 19) seth godin - marketing guru,label_ip,bert_finetuned,0,0,-2.463289499282837,0.13757163286209106
+startup_interviews_000401,50 entrepreneurs share priceless advice - 31) dennis crowley - foursquare,label_ip,bert_finetuned,1,0,-2.4432060718536377,0.13757163286209106
+startup_interviews_000404,"50 entrepreneurs share priceless advice - 36) jason fried, basecamp",label_ip,bert_finetuned,0,0,-2.7401998043060303,0.13757163286209106
+startup_interviews_000416,50 entrepreneurs share priceless advice - 45) jessica livingston - y combinator,label_ip,bert_finetuned,0,0,-2.2702248096466064,0.13757163286209106
+startup_interviews_000424,tips for technical startup founders | startup school - outro,label_ip,bert_finetuned,0,0,-1.238220453262329,0.13757163286209106
+startup_interviews_000427,tips for technical startup founders | startup school - principles for building your mvp,label_ip,bert_finetuned,0,0,-2.4782660007476807,0.13757163286209106
+startup_interviews_000430,managing startup finances - undervaluing expenses,label_ip,bert_finetuned,0,0,-2.4297738075256348,0.13757163286209106
+startup_interviews_000431,managing startup finances - introduction,label_ip,bert_finetuned,0,0,-2.6923892498016357,0.13757163286209106
+startup_interviews_000438,how startup fundraising works | startup school - the need to raise money before starting a startup,label_ip,bert_finetuned,0,0,-2.6638495922088623,0.13757163286209106
+startup_interviews_000441,how startup fundraising works | startup school - wrap up - this isn't for you,label_ip,bert_finetuned,0,0,-2.672698974609375,0.13757163286209106
+startup_interviews_000442,how startup fundraising works | startup school - my startup need to be impressive to raise money,label_ip,bert_finetuned,0,0,-2.671339273452759,0.13757163286209106
+startup_interviews_000451,how not to start a startup | michael seibel | talk and q&a - <untitled chapter 1>,label_ip,bert_finetuned,0,0,-2.570704698562622,0.13757163286209106
+startup_interviews_000458,how not to start a startup | michael seibel | talk and q&a - two mental models for investors,label_ip,bert_finetuned,0,0,-2.7067010402679443,0.13757163286209106
+startup_interviews_000459,how not to start a startup | michael seibel | talk and q&a - reason why yc was created,label_ip,bert_finetuned,0,0,-2.5867795944213867,0.13757163286209106
+startup_interviews_000461,steve jobs on failure,label_ip,bert_finetuned,0,0,-2.363657236099243,0.13757163286209106
+startup_interviews_000463,"should you start a startup? | startup school - as a curious founder ask ""what do i have to lose""?",label_ip,bert_finetuned,0,0,-2.3893468379974365,0.13757163286209106
+startup_interviews_000464,should you start a startup? | startup school - when to take the leap and start a company?,label_ip,bert_finetuned,0,0,-2.600874662399292,0.13757163286209106
+startup_interviews_000465,should you start a startup? | startup school - startup resilience - initial motivation isn't important,label_ip,bert_finetuned,0,0,-2.5205612182617188,0.13757163286209106
+startup_interviews_000473,how to get your first customers | startup school - outline,label_ip,bert_finetuned,0,0,-2.2803194522857666,0.13757163286209106
+startup_interviews_000475,how to get your first customers | startup school - introduction,label_ip,bert_finetuned,0,0,-2.3400847911834717,0.13757163286209106
+startup_interviews_000482,building product - what allowed us to survive?,label_ip,bert_finetuned,0,0,-2.4014649391174316,0.13757163286209106
+startup_interviews_000485,building product - fake vs real steve jobs,label_ip,bert_finetuned,0,0,-2.701023817062378,0.13757163286209106
+startup_interviews_000489,how to work together - four things to avoid when fighting,label_ip,bert_finetuned,0,0,-2.50075364112854,0.13757163286209106
+startup_interviews_000502,analytics for startups - stack over time,label_ip,bert_finetuned,0,0,-2.7867658138275146,0.13757163286209106
+startup_interviews_000504,analytics for startups - 43-min founder email,label_ip,bert_finetuned,0,0,-2.7015573978424072,0.13757163286209106
+startup_interviews_000510,startup business models and pricing | startup school - wrap-up - key pricing insights,label_ip,bert_finetuned,0,0,-2.4445102214813232,0.13757163286209106
+startup_interviews_000514,brutally honest advice from steve jobs | best speech ever! (hq version) - no one wants to die,label_ip,bert_finetuned,0,0,-2.4353740215301514,0.13757163286209106
+startup_interviews_000518,growth for startups - paid growth,label_ip,bert_finetuned,0,0,-2.2736523151397705,0.13757163286209106
+startup_interviews_000537,michael seibel - make an offer,label_ip,bert_finetuned,0,0,-2.6789608001708984,0.13757163286209106
+startup_interviews_000539,michael seibel - start with your friends,label_ip,bert_finetuned,0,0,-2.726123094558716,0.13757163286209106
+startup_interviews_000543,virality and why it's ok to not know the answer in a startup | y combinator partner michael seibel - <untitled chapter 1>,label_ip,bert_finetuned,0,0,-2.6183388233184814,0.13757163286209106
+startup_interviews_000550,building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - four the economic argument doing a startup versus working at a big company,label_ip,bert_finetuned,0,0,-1.4302020072937012,0.13757163286209106
+startup_interviews_000553,building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - seed funds,label_ip,bert_finetuned,0,0,-2.585240602493286,0.13757163286209106
+startup_interviews_000554,steve jobs secrets of life,label_ip,bert_finetuned,0,0,-2.5347249507904053,0.13757163286209106
+pilot_interviews_000021,francie – anna woodruff,label_ip,bert_finetuned,0,0,0.09878583252429962,0.13757163286209106
+pilot_interviews_000022,francie – anna woodruff,label_ip,bert_finetuned,0,0,0.023706695064902306,0.13757163286209106
+pilot_interviews_000023,francie – anna woodruff,label_ip,bert_finetuned,0,0,0.05018682777881622,0.13757163286209106
+pilot_interviews_000025,nimbus – william diggins,label_ip,bert_finetuned,0,0,0.03172559291124344,0.13757163286209106
+external_ip_003,blake mycoskie — the human upgrade / dave asprey,label_ip,bert_finetuned,1,1,1.0191255807876587,0.13757163286209106
+external_go_007,d. ellinas — enterprise europe network,label_ip,bert_finetuned,0,0,-0.03660213202238083,0.13757163286209106
+external_go_009,the pentagon food group — companies house,label_ip,bert_finetuned,0,0,0.09071920812129974,0.13757163286209106
+external_ceo_016,viessmann — european commission emas,label_ip,bert_finetuned,0,0,-0.11312717944383621,0.13757163286209106
+external_ceo_017,european union — eurostat,label_ip,bert_finetuned,0,0,-0.16982387006282806,0.13757163286209106
+external_pos_ip_001,lanny smoot — acm siggraph,label_ip,bert_finetuned,1,1,1.2958762645721436,0.13757163286209106
+external_pos_ceo_009,green pulse health — european circular economy stakeholder platform,label_ip,bert_finetuned,0,1,0.18054914474487305,0.13757163286209106
+external_pos_ceo_011,rekrabička — european circular economy stakeholder platform,label_ip,bert_finetuned,0,0,0.085050068795681,0.13757163286209106
+external_pos_ceo_016,akra — european circular economy stakeholder platform,label_ip,bert_finetuned,0,1,0.28561052680015564,0.13757163286209106
+external_mid_ip_005,angela belcher — infinite mit,label_ip,bert_finetuned,0,1,0.5263465642929077,0.13757163286209106
+external_mid_ip_009,austin guevara — salesforce admins,label_ip,bert_finetuned,1,1,1.0020815134048462,0.13757163286209106
+external_mid_ceo_016,smurfit westrock — smurfit westrock,label_ip,bert_finetuned,0,0,0.08882547169923782,0.13757163286209106
+founder_concular_001,dominik campanella – concular,label_ip,bert_finetuned,0,0,-0.23637808859348297,0.13757163286209106
+startup_interviews_000018,how to launch (again and again) - online communities,label_go,bert_finetuned,1,0,-1.3332444429397583,-0.38860854506492615
+startup_interviews_000027,elon musk : how to build the future - ai,label_go,bert_finetuned,0,0,-1.3268839120864868,-0.38860854506492615
+startup_interviews_000033,elon musk : how to build the future - humans are so slow,label_go,bert_finetuned,0,0,-1.5325636863708496,-0.38860854506492615
+startup_interviews_000035,elon musk : how to build the future - genetics,label_go,bert_finetuned,0,0,-1.2075674533843994,-0.38860854506492615
+startup_interviews_000046,setting kpis and goals | startup school - setting the right kpi goals for prioritization,label_go,bert_finetuned,1,1,0.1427115499973297,-0.38860854506492615
+startup_interviews_000049,setting kpis and goals | startup school - kpis and prioritization for an early-stage startup,label_go,bert_finetuned,0,0,-0.7325348258018494,-0.38860854506492615
+startup_interviews_000054,how to plan an mvp - hacks for building an mvp quickly,label_go,bert_finetuned,0,0,-0.6915948987007141,-0.38860854506492615
+startup_interviews_000063,if it takes more than a month to build it's not mvp | y combinator partner michael seibel - talk to your users,label_go,bert_finetuned,0,0,-1.4952515363693237,-0.38860854506492615
+startup_interviews_000074,how investors measure startups q&a - how to convince executives,label_go,bert_finetuned,0,0,-1.6801339387893677,-0.38860854506492615
+startup_interviews_000082,how to evaluate startup ideas - yc doesn't just fund companies with traction,label_go,bert_finetuned,0,0,-1.391990065574646,-0.38860854506492615
+startup_interviews_000085,how to evaluate startup ideas - the insight,label_go,bert_finetuned,1,1,-0.2897063195705414,-0.38860854506492615
+startup_interviews_000087,how to evaluate startup ideas - example: wufoo,label_go,bert_finetuned,1,0,-0.925883412361145,-0.38860854506492615
+startup_interviews_000089,how to evaluate startup ideas - threshold belief,label_go,bert_finetuned,0,0,-1.260733723640442,-0.38860854506492615
+startup_interviews_000093,how to start a hard tech startup with sam altman @ mit - how to become wealthy,label_go,bert_finetuned,0,0,-1.0812877416610718,-0.38860854506492615
+startup_interviews_000101,how to start a hard tech startup with sam altman @ mit - why y combinator,label_go,bert_finetuned,1,0,-1.333012580871582,-0.38860854506492615
+startup_interviews_000104,how to start a hard tech startup with sam altman @ mit - why software,label_go,bert_finetuned,0,0,-0.7644299268722534,-0.38860854506492615
+startup_interviews_000105,"the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - <untitled chapter 1>",label_go,bert_finetuned,0,0,-1.0117186307907104,-0.38860854506492615
+startup_interviews_000109,"the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - ordinary vs extraordinary copying those around you and expecting success",label_go,bert_finetuned,1,0,-0.8474526405334473,-0.38860854506492615
+startup_interviews_000133,how to succeed with a startup - huge if it works,label_go,bert_finetuned,1,0,-0.7977719306945801,-0.38860854506492615
+startup_interviews_000139,how to lead - personal integrity and commitment,label_go,bert_finetuned,0,0,-1.102671504020691,-0.38860854506492615
+startup_interviews_000141,how to lead - introduction,label_go,bert_finetuned,0,0,-1.3102688789367676,-0.38860854506492615
+startup_interviews_000151,nine business models and the metrics investors want - ecommerce,label_go,bert_finetuned,0,0,-0.7175902128219604,-0.38860854506492615
+startup_interviews_000158,michael seibel - have a process to get product out the door,label_go,bert_finetuned,0,0,-0.7596995234489441,-0.38860854506492615
+startup_interviews_000168,all about pivoting - people wait too long to pivot,label_go,bert_finetuned,0,0,-0.922134280204773,-0.38860854506492615
+startup_interviews_000170,all about pivoting - finding a better idea,label_go,bert_finetuned,1,0,-1.2017890214920044,-0.38860854506492615
+startup_interviews_000172,all about pivoting - product⧸market fit,label_go,bert_finetuned,0,0,-0.5271432399749756,-0.38860854506492615
+startup_interviews_000173,all about pivoting - conclusion,label_go,bert_finetuned,0,0,-1.2228249311447144,-0.38860854506492615
+startup_interviews_000174,all about pivoting - why pivot?,label_go,bert_finetuned,0,0,-0.7081195116043091,-0.38860854506492615
+startup_interviews_000176,how to build an mvp | startup school - stripe,label_go,bert_finetuned,0,0,-0.6181423664093018,-0.38860854506492615
+startup_interviews_000177,how to build an mvp | startup school - twitch,label_go,bert_finetuned,0,0,-1.3305888175964355,-0.38860854506492615
+startup_interviews_000178,how to build an mvp | startup school - examples - software mvp,label_go,bert_finetuned,0,0,-0.7641412615776062,-0.38860854506492615
+startup_interviews_000179,how to build an mvp | startup school - outro,label_go,bert_finetuned,0,0,-1.1717106103897095,-0.38860854506492615
+startup_interviews_000184,how to build an mvp | startup school - build an mvp quickly,label_go,bert_finetuned,0,1,-0.161296084523201,-0.38860854506492615
+startup_interviews_000194,how to get and evaluate startup ideas | startup school - how to come up with startup ideas,label_go,bert_finetuned,0,1,-0.36500084400177,-0.38860854506492615
+startup_interviews_000196,the best way to launch your startup | startup school - when should i launch my startup?,label_go,bert_finetuned,0,0,-0.9111369848251343,-0.38860854506492615
+startup_interviews_000214,michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - conclusion,label_go,bert_finetuned,0,0,-1.6082838773727417,-0.38860854506492615
+startup_interviews_000221,sam altman | how to get funded by y combinator - silicon valley vs new york,label_go,bert_finetuned,0,0,-1.5511637926101685,-0.38860854506492615
+startup_interviews_000222,sam altman | how to get funded by y combinator - ambitious startups,label_go,bert_finetuned,0,0,-1.5237878561019897,-0.38860854506492615
+startup_interviews_000224,how to improve conversion rates - real-world examples,label_go,bert_finetuned,0,0,-1.1743919849395752,-0.38860854506492615
+startup_interviews_000226,how to improve conversion rates - introduction,label_go,bert_finetuned,0,1,-0.27293264865875244,-0.38860854506492615
+startup_interviews_000229,opportunities and challenges in entrepreneurship | ceo of y combinator | michael seibel - the biggest reason right now why startups die,label_go,bert_finetuned,0,0,-0.6667298078536987,-0.38860854506492615
+startup_interviews_000232,sam altman : how to build the future - have you noticed a change in what motivates you over the last say 10 or 12 years,label_go,bert_finetuned,0,0,-1.4961415529251099,-0.38860854506492615
+startup_interviews_000239,how to apply and succeed at y combinator | startup school - creating luck,label_go,bert_finetuned,0,0,-0.7403408288955688,-0.38860854506492615
+startup_interviews_000240,how to apply and succeed at y combinator | startup school - other reasons why people don't apply to yc,label_go,bert_finetuned,0,0,-0.8968439698219299,-0.38860854506492615
+startup_interviews_000252,building culture - conclusion,label_go,bert_finetuned,0,0,-1.4189248085021973,-0.38860854506492615
+startup_interviews_000255,how to talk to users - best founders maintain a direct connection to users,label_go,bert_finetuned,0,0,-0.996752142906189,-0.38860854506492615
+startup_interviews_000267,how to talk to users - 1. what is the hardest part about [doing this thing]?,label_go,bert_finetuned,0,0,-0.9016609787940979,-0.38860854506492615
+startup_interviews_000268,how to talk to users - introduction,label_go,bert_finetuned,0,0,-1.4531933069229126,-0.38860854506492615
+startup_interviews_000271,"how to talk to users - 1. talk about their life, not your idea",label_go,bert_finetuned,0,0,-1.1094707250595093,-0.38860854506492615
+startup_interviews_000273,how to talk to users - 1.2. idea stage – tips,label_go,bert_finetuned,0,0,-0.9281841516494751,-0.38860854506492615
+startup_interviews_000280,how to find product market fit - motivation,label_go,bert_finetuned,0,0,-1.1780437231063843,-0.38860854506492615
+startup_interviews_000282,how to find product market fit - beyond product market fit,label_go,bert_finetuned,1,1,-0.3682194948196411,-0.38860854506492615
+startup_interviews_000283,how to find product market fit - prioritize,label_go,bert_finetuned,0,0,-0.4540933668613434,-0.38860854506492615
+startup_interviews_000296,"sept. 23, 1997",label_go,bert_finetuned,0,0,-0.8587068319320679,-0.38860854506492615
+startup_interviews_000302,modern startup funding - intro,label_go,bert_finetuned,0,0,-1.2595452070236206,-0.38860854506492615
+startup_interviews_000306,modern startup funding - bridge financing,label_go,bert_finetuned,0,1,-0.3143170475959778,-0.38860854506492615
+startup_interviews_000309,modern startup funding - convertiblepromissory notes,label_go,bert_finetuned,0,0,-1.0005210638046265,-0.38860854506492615
+startup_interviews_000318,advice for hard-tech and biotech founders - ginkgo bioworks - sell it before you make it,label_go,bert_finetuned,0,0,-0.708260178565979,-0.38860854506492615
+startup_interviews_000319,advice for hard-tech and biotech founders - two biggest problems specific to hard-tech,label_go,bert_finetuned,0,0,-1.2416950464248657,-0.38860854506492615
+startup_interviews_000325,advice for hard-tech and biotech founders - market vs technical risk,label_go,bert_finetuned,0,0,-0.984183132648468,-0.38860854506492615
+startup_interviews_000327,advice for hard-tech and biotech founders - how much of yc's advice applies to hard-tech founders?,label_go,bert_finetuned,0,0,-1.2177470922470093,-0.38860854506492615
+startup_interviews_000328,advice for hard-tech and biotech founders - a better fundraising plan,label_go,bert_finetuned,0,1,-0.31736356019973755,-0.38860854506492615
+startup_interviews_000330,advice for hard-tech and biotech founders - fundraising for hard-tech and biotech companies,label_go,bert_finetuned,0,0,-0.9632024765014648,-0.38860854506492615
+startup_interviews_000337,advice for hard-tech and biotech founders - startup school,label_go,bert_finetuned,0,0,-1.5473490953445435,-0.38860854506492615
+startup_interviews_000346,"how to start a startup (sam altman, dustin moskovitz) - wait",label_go,bert_finetuned,0,0,-0.5354074239730835,-0.38860854506492615
+startup_interviews_000356,how to set kpis and goals - why do kpis matter?,label_go,bert_finetuned,0,0,-0.39144647121429443,-0.38860854506492615
+startup_interviews_000357,how to set kpis and goals - setting metric-based goals,label_go,bert_finetuned,1,1,-0.08921129256486893,-0.38860854506492615
+startup_interviews_000360,how to set kpis and goals - how fast should i grow?,label_go,bert_finetuned,1,1,-0.12510906159877777,-0.38860854506492615
+startup_interviews_000363,how to set kpis and goals - what does success look like for you?,label_go,bert_finetuned,0,0,-1.2143739461898804,-0.38860854506492615
+startup_interviews_000364,how to set kpis and goals - using the startup school weekly update,label_go,bert_finetuned,0,0,-1.2387851476669312,-0.38860854506492615
+startup_interviews_000365,how to set kpis and goals - secondary metrics,label_go,bert_finetuned,1,0,-0.6292833089828491,-0.38860854506492615
+startup_interviews_000366,how to set kpis and goals - kpis for bio and hardtech businesses,label_go,bert_finetuned,0,0,-0.7472226619720459,-0.38860854506492615
+startup_interviews_000370,how to set kpis and goals - when should you consider active users as a metric?,label_go,bert_finetuned,1,1,-0.36883339285850525,-0.38860854506492615
+startup_interviews_000376,50 entrepreneurs share priceless advice - 37) palmer luckey - oculus rift,label_go,bert_finetuned,0,0,-1.1319563388824463,-0.38860854506492615
+startup_interviews_000385,50 entrepreneurs share priceless advice - 15) sam altman - loopt,label_go,bert_finetuned,0,0,-1.07499361038208,-0.38860854506492615
+startup_interviews_000386,50 entrepreneurs share priceless advice - 11) robert greene - 'mastery,label_go,bert_finetuned,0,0,-1.1484748125076294,-0.38860854506492615
+startup_interviews_000396,50 entrepreneurs share priceless advice - 19) seth godin - marketing guru,label_go,bert_finetuned,0,0,-1.0502028465270996,-0.38860854506492615
+startup_interviews_000401,50 entrepreneurs share priceless advice - 31) dennis crowley - foursquare,label_go,bert_finetuned,0,0,-0.7455323934555054,-0.38860854506492615
+startup_interviews_000404,"50 entrepreneurs share priceless advice - 36) jason fried, basecamp",label_go,bert_finetuned,0,0,-1.3236850500106812,-0.38860854506492615
+startup_interviews_000416,50 entrepreneurs share priceless advice - 45) jessica livingston - y combinator,label_go,bert_finetuned,0,0,-1.1023199558258057,-0.38860854506492615
+startup_interviews_000424,tips for technical startup founders | startup school - outro,label_go,bert_finetuned,0,0,-0.839026689529419,-0.38860854506492615
+startup_interviews_000427,tips for technical startup founders | startup school - principles for building your mvp,label_go,bert_finetuned,0,0,-0.4318162202835083,-0.38860854506492615
+startup_interviews_000430,managing startup finances - undervaluing expenses,label_go,bert_finetuned,0,1,-0.2980400323867798,-0.38860854506492615
+startup_interviews_000431,managing startup finances - introduction,label_go,bert_finetuned,0,0,-0.9458730220794678,-0.38860854506492615
+startup_interviews_000438,how startup fundraising works | startup school - the need to raise money before starting a startup,label_go,bert_finetuned,0,0,-1.004384160041809,-0.38860854506492615
+startup_interviews_000441,how startup fundraising works | startup school - wrap up - this isn't for you,label_go,bert_finetuned,0,0,-1.0937284231185913,-0.38860854506492615
+startup_interviews_000442,how startup fundraising works | startup school - my startup need to be impressive to raise money,label_go,bert_finetuned,0,0,-0.8960762023925781,-0.38860854506492615
+startup_interviews_000451,how not to start a startup | michael seibel | talk and q&a - <untitled chapter 1>,label_go,bert_finetuned,0,0,-1.4364327192306519,-0.38860854506492615
+startup_interviews_000458,how not to start a startup | michael seibel | talk and q&a - two mental models for investors,label_go,bert_finetuned,0,0,-1.2459551095962524,-0.38860854506492615
+startup_interviews_000459,how not to start a startup | michael seibel | talk and q&a - reason why yc was created,label_go,bert_finetuned,0,0,-1.208134651184082,-0.38860854506492615
+startup_interviews_000461,steve jobs on failure,label_go,bert_finetuned,0,0,-1.1811784505844116,-0.38860854506492615
+startup_interviews_000463,"should you start a startup? | startup school - as a curious founder ask ""what do i have to lose""?",label_go,bert_finetuned,0,1,-0.385458767414093,-0.38860854506492615
+startup_interviews_000464,should you start a startup? | startup school - when to take the leap and start a company?,label_go,bert_finetuned,0,0,-0.985981822013855,-0.38860854506492615
+startup_interviews_000465,should you start a startup? | startup school - startup resilience - initial motivation isn't important,label_go,bert_finetuned,0,0,-0.9000113010406494,-0.38860854506492615
+startup_interviews_000473,how to get your first customers | startup school - outline,label_go,bert_finetuned,0,0,-0.5224673748016357,-0.38860854506492615
+startup_interviews_000475,how to get your first customers | startup school - introduction,label_go,bert_finetuned,0,0,-1.2171236276626587,-0.38860854506492615
+startup_interviews_000482,building product - what allowed us to survive?,label_go,bert_finetuned,0,0,-1.059859275817871,-0.38860854506492615
+startup_interviews_000485,building product - fake vs real steve jobs,label_go,bert_finetuned,0,0,-0.8267655372619629,-0.38860854506492615
+startup_interviews_000489,how to work together - four things to avoid when fighting,label_go,bert_finetuned,0,0,-0.7991983294487,-0.38860854506492615
+startup_interviews_000502,analytics for startups - stack over time,label_go,bert_finetuned,0,0,-0.8684088587760925,-0.38860854506492615
+startup_interviews_000504,analytics for startups - 43-min founder email,label_go,bert_finetuned,0,0,-0.8663443922996521,-0.38860854506492615
+startup_interviews_000510,startup business models and pricing | startup school - wrap-up - key pricing insights,label_go,bert_finetuned,0,0,-0.6045490503311157,-0.38860854506492615
+startup_interviews_000514,brutally honest advice from steve jobs | best speech ever! (hq version) - no one wants to die,label_go,bert_finetuned,0,0,-1.2818422317504883,-0.38860854506492615
+startup_interviews_000518,growth for startups - paid growth,label_go,bert_finetuned,1,1,-0.10814598947763443,-0.38860854506492615
+startup_interviews_000537,michael seibel - make an offer,label_go,bert_finetuned,0,0,-1.31721031665802,-0.38860854506492615
+startup_interviews_000539,michael seibel - start with your friends,label_go,bert_finetuned,0,0,-1.034150242805481,-0.38860854506492615
+startup_interviews_000543,virality and why it's ok to not know the answer in a startup | y combinator partner michael seibel - <untitled chapter 1>,label_go,bert_finetuned,0,0,-0.919980525970459,-0.38860854506492615
+startup_interviews_000550,building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - four the economic argument doing a startup versus working at a big company,label_go,bert_finetuned,0,0,-0.6341791152954102,-0.38860854506492615
+startup_interviews_000553,building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - seed funds,label_go,bert_finetuned,0,0,-0.802586019039154,-0.38860854506492615
+startup_interviews_000554,steve jobs secrets of life,label_go,bert_finetuned,0,0,-0.9691542387008667,-0.38860854506492615
+pilot_interviews_000021,francie – anna woodruff,label_go,bert_finetuned,0,0,-0.404771089553833,-0.38860854506492615
+pilot_interviews_000022,francie – anna woodruff,label_go,bert_finetuned,0,1,-0.28995054960250854,-0.38860854506492615
+pilot_interviews_000023,francie – anna woodruff,label_go,bert_finetuned,0,1,-0.20779262483119965,-0.38860854506492615
+pilot_interviews_000025,nimbus – william diggins,label_go,bert_finetuned,0,1,-0.19995467364788055,-0.38860854506492615
+external_ip_003,blake mycoskie — the human upgrade / dave asprey,label_go,bert_finetuned,0,1,0.15935319662094116,-0.38860854506492615
+external_go_007,d. ellinas — enterprise europe network,label_go,bert_finetuned,1,1,-0.30904093384742737,-0.38860854506492615
+external_go_009,the pentagon food group — companies house,label_go,bert_finetuned,1,1,-0.15335887670516968,-0.38860854506492615
+external_ceo_016,viessmann — european commission emas,label_go,bert_finetuned,0,1,-0.3747796416282654,-0.38860854506492615
+external_ceo_017,european union — eurostat,label_go,bert_finetuned,0,1,-0.281815767288208,-0.38860854506492615
+external_pos_ip_001,lanny smoot — acm siggraph,label_go,bert_finetuned,0,1,0.3360038995742798,-0.38860854506492615
+external_pos_ceo_009,green pulse health — european circular economy stakeholder platform,label_go,bert_finetuned,0,0,-0.3902868926525116,-0.38860854506492615
+external_pos_ceo_011,rekrabička — european circular economy stakeholder platform,label_go,bert_finetuned,0,1,-0.3237435221672058,-0.38860854506492615
+external_pos_ceo_016,akra — european circular economy stakeholder platform,label_go,bert_finetuned,0,1,-0.1708148717880249,-0.38860854506492615
+external_mid_ip_005,angela belcher — infinite mit,label_go,bert_finetuned,0,1,-0.0421028733253479,-0.38860854506492615
+external_mid_ip_009,austin guevara — salesforce admins,label_go,bert_finetuned,0,1,0.1016102209687233,-0.38860854506492615
+external_mid_ceo_016,smurfit westrock — smurfit westrock,label_go,bert_finetuned,0,1,-0.3575558364391327,-0.38860854506492615
+founder_concular_001,dominik campanella – concular,label_go,bert_finetuned,0,1,-0.3570265769958496,-0.38860854506492615
+startup_interviews_000018,how to launch (again and again) - online communities,label_ceo,bert_finetuned,0,0,-3.1749613285064697,-0.339150071144104
+startup_interviews_000027,elon musk : how to build the future - ai,label_ceo,bert_finetuned,0,0,-2.9852068424224854,-0.339150071144104
+startup_interviews_000033,elon musk : how to build the future - humans are so slow,label_ceo,bert_finetuned,0,0,-3.117579221725464,-0.339150071144104
+startup_interviews_000035,elon musk : how to build the future - genetics,label_ceo,bert_finetuned,0,0,-2.4206740856170654,-0.339150071144104
+startup_interviews_000046,setting kpis and goals | startup school - setting the right kpi goals for prioritization,label_ceo,bert_finetuned,0,0,-2.6461904048919678,-0.339150071144104
+startup_interviews_000049,setting kpis and goals | startup school - kpis and prioritization for an early-stage startup,label_ceo,bert_finetuned,0,0,-3.1786160469055176,-0.339150071144104
+startup_interviews_000054,how to plan an mvp - hacks for building an mvp quickly,label_ceo,bert_finetuned,0,0,-3.321133613586426,-0.339150071144104
+startup_interviews_000063,if it takes more than a month to build it's not mvp | y combinator partner michael seibel - talk to your users,label_ceo,bert_finetuned,0,0,-2.756532907485962,-0.339150071144104
+startup_interviews_000074,how investors measure startups q&a - how to convince executives,label_ceo,bert_finetuned,0,0,-2.8245303630828857,-0.339150071144104
+startup_interviews_000082,how to evaluate startup ideas - yc doesn't just fund companies with traction,label_ceo,bert_finetuned,0,0,-3.118311882019043,-0.339150071144104
+startup_interviews_000085,how to evaluate startup ideas - the insight,label_ceo,bert_finetuned,0,0,-3.1557979583740234,-0.339150071144104
+startup_interviews_000087,how to evaluate startup ideas - example: wufoo,label_ceo,bert_finetuned,0,0,-3.2677810192108154,-0.339150071144104
+startup_interviews_000089,how to evaluate startup ideas - threshold belief,label_ceo,bert_finetuned,0,0,-3.0187265872955322,-0.339150071144104
+startup_interviews_000093,how to start a hard tech startup with sam altman @ mit - how to become wealthy,label_ceo,bert_finetuned,0,0,-3.27823543548584,-0.339150071144104
+startup_interviews_000101,how to start a hard tech startup with sam altman @ mit - why y combinator,label_ceo,bert_finetuned,0,0,-3.090730667114258,-0.339150071144104
+startup_interviews_000104,how to start a hard tech startup with sam altman @ mit - why software,label_ceo,bert_finetuned,0,0,-3.1799042224884033,-0.339150071144104
+startup_interviews_000105,"the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - <untitled chapter 1>",label_ceo,bert_finetuned,0,0,-3.12226939201355,-0.339150071144104
+startup_interviews_000109,"the 5 things that kill startups after their seed rounds with michael seibel, ceo of y combinator - ordinary vs extraordinary copying those around you and expecting success",label_ceo,bert_finetuned,0,0,-3.2681095600128174,-0.339150071144104
+startup_interviews_000133,how to succeed with a startup - huge if it works,label_ceo,bert_finetuned,0,0,-2.3645846843719482,-0.339150071144104
+startup_interviews_000139,how to lead - personal integrity and commitment,label_ceo,bert_finetuned,0,0,-3.2038142681121826,-0.339150071144104
+startup_interviews_000141,how to lead - introduction,label_ceo,bert_finetuned,0,0,-3.0585978031158447,-0.339150071144104
+startup_interviews_000151,nine business models and the metrics investors want - ecommerce,label_ceo,bert_finetuned,0,0,-3.201106548309326,-0.339150071144104
+startup_interviews_000158,michael seibel - have a process to get product out the door,label_ceo,bert_finetuned,0,0,-3.1212005615234375,-0.339150071144104
+startup_interviews_000168,all about pivoting - people wait too long to pivot,label_ceo,bert_finetuned,0,0,-3.3118693828582764,-0.339150071144104
+startup_interviews_000170,all about pivoting - finding a better idea,label_ceo,bert_finetuned,0,0,-3.2531731128692627,-0.339150071144104
+startup_interviews_000172,all about pivoting - product⧸market fit,label_ceo,bert_finetuned,0,0,-3.2754523754119873,-0.339150071144104
+startup_interviews_000173,all about pivoting - conclusion,label_ceo,bert_finetuned,0,0,-3.2482340335845947,-0.339150071144104
+startup_interviews_000174,all about pivoting - why pivot?,label_ceo,bert_finetuned,0,0,-3.2814600467681885,-0.339150071144104
+startup_interviews_000176,how to build an mvp | startup school - stripe,label_ceo,bert_finetuned,0,0,-3.0816571712493896,-0.339150071144104
+startup_interviews_000177,how to build an mvp | startup school - twitch,label_ceo,bert_finetuned,0,0,-2.912454843521118,-0.339150071144104
+startup_interviews_000178,how to build an mvp | startup school - examples - software mvp,label_ceo,bert_finetuned,0,0,-2.8798716068267822,-0.339150071144104
+startup_interviews_000179,how to build an mvp | startup school - outro,label_ceo,bert_finetuned,0,0,-3.2326440811157227,-0.339150071144104
+startup_interviews_000184,how to build an mvp | startup school - build an mvp quickly,label_ceo,bert_finetuned,0,0,-3.0160558223724365,-0.339150071144104
+startup_interviews_000194,how to get and evaluate startup ideas | startup school - how to come up with startup ideas,label_ceo,bert_finetuned,0,0,-3.1379964351654053,-0.339150071144104
+startup_interviews_000196,the best way to launch your startup | startup school - when should i launch my startup?,label_ceo,bert_finetuned,0,0,-3.294445276260376,-0.339150071144104
+startup_interviews_000214,michael seibel's advice for young entrepreneurs (ceo@y combinator) | decode innovation conference - conclusion,label_ceo,bert_finetuned,0,0,-3.154710054397583,-0.339150071144104
+startup_interviews_000221,sam altman | how to get funded by y combinator - silicon valley vs new york,label_ceo,bert_finetuned,0,0,-3.133368730545044,-0.339150071144104
+startup_interviews_000222,sam altman | how to get funded by y combinator - ambitious startups,label_ceo,bert_finetuned,0,0,-3.166755437850952,-0.339150071144104
+startup_interviews_000224,how to improve conversion rates - real-world examples,label_ceo,bert_finetuned,0,0,-3.2571632862091064,-0.339150071144104
+startup_interviews_000226,how to improve conversion rates - introduction,label_ceo,bert_finetuned,0,0,-3.178232192993164,-0.339150071144104
+startup_interviews_000229,opportunities and challenges in entrepreneurship | ceo of y combinator | michael seibel - the biggest reason right now why startups die,label_ceo,bert_finetuned,0,0,-2.7518794536590576,-0.339150071144104
+startup_interviews_000232,sam altman : how to build the future - have you noticed a change in what motivates you over the last say 10 or 12 years,label_ceo,bert_finetuned,0,0,-3.0533344745635986,-0.339150071144104
+startup_interviews_000239,how to apply and succeed at y combinator | startup school - creating luck,label_ceo,bert_finetuned,0,0,-3.2289440631866455,-0.339150071144104
+startup_interviews_000240,how to apply and succeed at y combinator | startup school - other reasons why people don't apply to yc,label_ceo,bert_finetuned,0,0,-3.167142152786255,-0.339150071144104
+startup_interviews_000252,building culture - conclusion,label_ceo,bert_finetuned,0,0,-2.750835657119751,-0.339150071144104
+startup_interviews_000255,how to talk to users - best founders maintain a direct connection to users,label_ceo,bert_finetuned,0,0,-3.1939709186553955,-0.339150071144104
+startup_interviews_000267,how to talk to users - 1. what is the hardest part about [doing this thing]?,label_ceo,bert_finetuned,0,0,-3.1844799518585205,-0.339150071144104
+startup_interviews_000268,how to talk to users - introduction,label_ceo,bert_finetuned,0,0,-2.716188430786133,-0.339150071144104
+startup_interviews_000271,"how to talk to users - 1. talk about their life, not your idea",label_ceo,bert_finetuned,0,0,-3.1033196449279785,-0.339150071144104
+startup_interviews_000273,how to talk to users - 1.2. idea stage – tips,label_ceo,bert_finetuned,0,0,-3.31296706199646,-0.339150071144104
+startup_interviews_000280,how to find product market fit - motivation,label_ceo,bert_finetuned,0,0,-3.250005006790161,-0.339150071144104
+startup_interviews_000282,how to find product market fit - beyond product market fit,label_ceo,bert_finetuned,0,0,-3.246718645095825,-0.339150071144104
+startup_interviews_000283,how to find product market fit - prioritize,label_ceo,bert_finetuned,0,0,-3.2302610874176025,-0.339150071144104
+startup_interviews_000296,"sept. 23, 1997",label_ceo,bert_finetuned,0,0,-3.2543017864227295,-0.339150071144104
+startup_interviews_000302,modern startup funding - intro,label_ceo,bert_finetuned,0,0,-3.0510451793670654,-0.339150071144104
+startup_interviews_000306,modern startup funding - bridge financing,label_ceo,bert_finetuned,0,0,-2.848829507827759,-0.339150071144104
+startup_interviews_000309,modern startup funding - convertiblepromissory notes,label_ceo,bert_finetuned,0,0,-3.1343061923980713,-0.339150071144104
+startup_interviews_000318,advice for hard-tech and biotech founders - ginkgo bioworks - sell it before you make it,label_ceo,bert_finetuned,0,0,-2.795849561691284,-0.339150071144104
+startup_interviews_000319,advice for hard-tech and biotech founders - two biggest problems specific to hard-tech,label_ceo,bert_finetuned,0,0,-2.5960748195648193,-0.339150071144104
+startup_interviews_000325,advice for hard-tech and biotech founders - market vs technical risk,label_ceo,bert_finetuned,0,0,-3.162004232406616,-0.339150071144104
+startup_interviews_000327,advice for hard-tech and biotech founders - how much of yc's advice applies to hard-tech founders?,label_ceo,bert_finetuned,0,0,-2.9796793460845947,-0.339150071144104
+startup_interviews_000328,advice for hard-tech and biotech founders - a better fundraising plan,label_ceo,bert_finetuned,0,0,-3.119450092315674,-0.339150071144104
+startup_interviews_000330,advice for hard-tech and biotech founders - fundraising for hard-tech and biotech companies,label_ceo,bert_finetuned,0,0,-3.1987178325653076,-0.339150071144104
+startup_interviews_000337,advice for hard-tech and biotech founders - startup school,label_ceo,bert_finetuned,0,0,-2.6407816410064697,-0.339150071144104
+startup_interviews_000346,"how to start a startup (sam altman, dustin moskovitz) - wait",label_ceo,bert_finetuned,0,0,-3.2097787857055664,-0.339150071144104
+startup_interviews_000356,how to set kpis and goals - why do kpis matter?,label_ceo,bert_finetuned,0,0,-3.0338494777679443,-0.339150071144104
+startup_interviews_000357,how to set kpis and goals - setting metric-based goals,label_ceo,bert_finetuned,0,0,-3.064145803451538,-0.339150071144104
+startup_interviews_000360,how to set kpis and goals - how fast should i grow?,label_ceo,bert_finetuned,0,0,-2.9824423789978027,-0.339150071144104
+startup_interviews_000363,how to set kpis and goals - what does success look like for you?,label_ceo,bert_finetuned,0,0,-3.1433463096618652,-0.339150071144104
+startup_interviews_000364,how to set kpis and goals - using the startup school weekly update,label_ceo,bert_finetuned,0,0,-3.1864941120147705,-0.339150071144104
+startup_interviews_000365,how to set kpis and goals - secondary metrics,label_ceo,bert_finetuned,0,0,-3.2056620121002197,-0.339150071144104
+startup_interviews_000366,how to set kpis and goals - kpis for bio and hardtech businesses,label_ceo,bert_finetuned,0,0,-3.2244582176208496,-0.339150071144104
+startup_interviews_000370,how to set kpis and goals - when should you consider active users as a metric?,label_ceo,bert_finetuned,0,0,-3.1763112545013428,-0.339150071144104
+startup_interviews_000376,50 entrepreneurs share priceless advice - 37) palmer luckey - oculus rift,label_ceo,bert_finetuned,0,0,-2.6828036308288574,-0.339150071144104
+startup_interviews_000385,50 entrepreneurs share priceless advice - 15) sam altman - loopt,label_ceo,bert_finetuned,0,0,-3.044111490249634,-0.339150071144104
+startup_interviews_000386,50 entrepreneurs share priceless advice - 11) robert greene - 'mastery,label_ceo,bert_finetuned,0,0,-2.7905895709991455,-0.339150071144104
+startup_interviews_000396,50 entrepreneurs share priceless advice - 19) seth godin - marketing guru,label_ceo,bert_finetuned,0,0,-3.186586856842041,-0.339150071144104
+startup_interviews_000401,50 entrepreneurs share priceless advice - 31) dennis crowley - foursquare,label_ceo,bert_finetuned,0,0,-3.1097795963287354,-0.339150071144104
+startup_interviews_000404,"50 entrepreneurs share priceless advice - 36) jason fried, basecamp",label_ceo,bert_finetuned,0,0,-3.1415417194366455,-0.339150071144104
+startup_interviews_000416,50 entrepreneurs share priceless advice - 45) jessica livingston - y combinator,label_ceo,bert_finetuned,0,0,-3.0074431896209717,-0.339150071144104
+startup_interviews_000424,tips for technical startup founders | startup school - outro,label_ceo,bert_finetuned,0,0,-1.4543730020523071,-0.339150071144104
+startup_interviews_000427,tips for technical startup founders | startup school - principles for building your mvp,label_ceo,bert_finetuned,0,0,-3.088534116744995,-0.339150071144104
+startup_interviews_000430,managing startup finances - undervaluing expenses,label_ceo,bert_finetuned,0,0,-3.1923234462738037,-0.339150071144104
+startup_interviews_000431,managing startup finances - introduction,label_ceo,bert_finetuned,0,0,-3.2136919498443604,-0.339150071144104
+startup_interviews_000438,how startup fundraising works | startup school - the need to raise money before starting a startup,label_ceo,bert_finetuned,0,0,-3.1780893802642822,-0.339150071144104
+startup_interviews_000441,how startup fundraising works | startup school - wrap up - this isn't for you,label_ceo,bert_finetuned,0,0,-3.2519540786743164,-0.339150071144104
+startup_interviews_000442,how startup fundraising works | startup school - my startup need to be impressive to raise money,label_ceo,bert_finetuned,0,0,-3.2344725131988525,-0.339150071144104
+startup_interviews_000451,how not to start a startup | michael seibel | talk and q&a - <untitled chapter 1>,label_ceo,bert_finetuned,0,0,-2.720824718475342,-0.339150071144104
+startup_interviews_000458,how not to start a startup | michael seibel | talk and q&a - two mental models for investors,label_ceo,bert_finetuned,0,0,-3.181645631790161,-0.339150071144104
+startup_interviews_000459,how not to start a startup | michael seibel | talk and q&a - reason why yc was created,label_ceo,bert_finetuned,0,0,-3.115792751312256,-0.339150071144104
+startup_interviews_000461,steve jobs on failure,label_ceo,bert_finetuned,0,0,-2.9825692176818848,-0.339150071144104
+startup_interviews_000463,"should you start a startup? | startup school - as a curious founder ask ""what do i have to lose""?",label_ceo,bert_finetuned,0,0,-3.148332357406616,-0.339150071144104
+startup_interviews_000464,should you start a startup? | startup school - when to take the leap and start a company?,label_ceo,bert_finetuned,0,0,-3.2371628284454346,-0.339150071144104
+startup_interviews_000465,should you start a startup? | startup school - startup resilience - initial motivation isn't important,label_ceo,bert_finetuned,0,0,-3.222804307937622,-0.339150071144104
+startup_interviews_000473,how to get your first customers | startup school - outline,label_ceo,bert_finetuned,0,0,-3.1254377365112305,-0.339150071144104
+startup_interviews_000475,how to get your first customers | startup school - introduction,label_ceo,bert_finetuned,0,0,-2.8225858211517334,-0.339150071144104
+startup_interviews_000482,building product - what allowed us to survive?,label_ceo,bert_finetuned,0,0,-3.1033384799957275,-0.339150071144104
+startup_interviews_000485,building product - fake vs real steve jobs,label_ceo,bert_finetuned,0,0,-3.213815927505493,-0.339150071144104
+startup_interviews_000489,how to work together - four things to avoid when fighting,label_ceo,bert_finetuned,0,0,-3.2631332874298096,-0.339150071144104
+startup_interviews_000502,analytics for startups - stack over time,label_ceo,bert_finetuned,0,0,-3.252606153488159,-0.339150071144104
+startup_interviews_000504,analytics for startups - 43-min founder email,label_ceo,bert_finetuned,0,0,-3.1414954662323,-0.339150071144104
+startup_interviews_000510,startup business models and pricing | startup school - wrap-up - key pricing insights,label_ceo,bert_finetuned,0,0,-3.0336430072784424,-0.339150071144104
+startup_interviews_000514,brutally honest advice from steve jobs | best speech ever! (hq version) - no one wants to die,label_ceo,bert_finetuned,0,0,-3.0910723209381104,-0.339150071144104
+startup_interviews_000518,growth for startups - paid growth,label_ceo,bert_finetuned,0,0,-2.9505741596221924,-0.339150071144104
+startup_interviews_000537,michael seibel - make an offer,label_ceo,bert_finetuned,0,0,-3.2110397815704346,-0.339150071144104
+startup_interviews_000539,michael seibel - start with your friends,label_ceo,bert_finetuned,0,0,-3.278419017791748,-0.339150071144104
+startup_interviews_000543,virality and why it's ok to not know the answer in a startup | y combinator partner michael seibel - <untitled chapter 1>,label_ceo,bert_finetuned,0,0,-3.19368577003479,-0.339150071144104
+startup_interviews_000550,building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - four the economic argument doing a startup versus working at a big company,label_ceo,bert_finetuned,0,0,-1.9601877927780151,-0.339150071144104
+startup_interviews_000553,building minimal viable product with michael seibel | decode academy uc berkeley course fall 2020 - seed funds,label_ceo,bert_finetuned,0,0,-3.04050350189209,-0.339150071144104
+startup_interviews_000554,steve jobs secrets of life,label_ceo,bert_finetuned,0,0,-3.2361772060394287,-0.339150071144104
+pilot_interviews_000021,francie – anna woodruff,label_ceo,bert_finetuned,1,1,0.5927696824073792,-0.339150071144104
+pilot_interviews_000022,francie – anna woodruff,label_ceo,bert_finetuned,1,1,0.5161963105201721,-0.339150071144104
+pilot_interviews_000023,francie – anna woodruff,label_ceo,bert_finetuned,1,1,0.26913803815841675,-0.339150071144104
+pilot_interviews_000025,nimbus – william diggins,label_ceo,bert_finetuned,1,1,0.5007764101028442,-0.339150071144104
+external_ip_003,blake mycoskie — the human upgrade / dave asprey,label_ceo,bert_finetuned,0,1,-0.07634276151657104,-0.339150071144104
+external_go_007,d. ellinas — enterprise europe network,label_ceo,bert_finetuned,0,1,0.592139720916748,-0.339150071144104
+external_go_009,the pentagon food group — companies house,label_ceo,bert_finetuned,0,1,0.5383016467094421,-0.339150071144104
+external_ceo_016,viessmann — european commission emas,label_ceo,bert_finetuned,1,1,0.48834508657455444,-0.339150071144104
+external_ceo_017,european union — eurostat,label_ceo,bert_finetuned,0,1,0.4073207378387451,-0.339150071144104
+external_pos_ip_001,lanny smoot — acm siggraph,label_ceo,bert_finetuned,0,1,0.18311341106891632,-0.339150071144104
+external_pos_ceo_009,green pulse health — european circular economy stakeholder platform,label_ceo,bert_finetuned,1,1,0.8497267365455627,-0.339150071144104
+external_pos_ceo_011,rekrabička — european circular economy stakeholder platform,label_ceo,bert_finetuned,1,1,0.7246842384338379,-0.339150071144104
+external_pos_ceo_016,akra — european circular economy stakeholder platform,label_ceo,bert_finetuned,1,1,0.47612741589546204,-0.339150071144104
+external_mid_ip_005,angela belcher — infinite mit,label_ceo,bert_finetuned,0,0,-0.3681928217411041,-0.339150071144104
+external_mid_ip_009,austin guevara — salesforce admins,label_ceo,bert_finetuned,0,1,-0.06753095984458923,-0.339150071144104
+external_mid_ceo_016,smurfit westrock — smurfit westrock,label_ceo,bert_finetuned,0,1,0.6365996599197388,-0.339150071144104
+founder_concular_001,dominik campanella – concular,label_ceo,bert_finetuned,1,1,0.280077189207077,-0.339150071144104

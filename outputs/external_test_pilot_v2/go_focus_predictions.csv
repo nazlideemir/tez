@@ -1,0 +1,25 @@
+﻿sample_id,entity,focus_label,source_url,label,model,expected,predicted,score,threshold
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_go,svm,1,1,0.17000733127090317,-0.2507379810149032
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_go,svm,1,0,-0.7410280338275775,-0.2507379810149032
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_go,svm,1,0,-0.5166832415765338,-0.2507379810149032
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_go,svm,0,0,-0.5428058231622261,-0.2507379810149032
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_go,svm,0,0,-0.44252748286840804,-0.2507379810149032
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_go,svm,0,0,-0.4161758794498705,-0.2507379810149032
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_go,svm,1,1,0.09600420388697062,-0.2507379810149032
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_go,svm,1,1,-0.018738742594448743,-0.2507379810149032
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_go,random_forest,1,0,0.25333333333333335,0.34
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_go,random_forest,1,0,0.12666666666666668,0.34
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_go,random_forest,1,0,0.06333333333333334,0.34
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_go,random_forest,0,0,0.13,0.34
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_go,random_forest,0,0,0.08666666666666667,0.34
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_go,random_forest,0,0,0.07,0.34
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_go,random_forest,1,0,0.25666666666666665,0.34
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_go,random_forest,1,0,0.19,0.34
+holdout_pilot_006,Freeklime,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/freeklime,label_go,bert,1,0,-0.014699339866638184,0.05208189785480499
+holdout_pilot_012,Advantiv,GO,https://www.british-business-bank.co.uk/news-and-events/news/landmark-ps35m-investment-advantiv-investment-fund-wales-comes-fund-surpasses-two-year-milestone,label_go,bert,1,0,-0.1388222873210907,0.05208189785480499
+holdout_pilot_016,Made With Intent,GO,https://www.british-business-bank.co.uk/news-and-events/news/npif-ii-leads-ps24m-investment-lcr-based-tech-platform-taking-moneyball-approach-ecommerce,label_go,bert,1,0,-0.06039594113826752,0.05208189785480499
+holdout_pilot_001,Optima Partners,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/optima-partners,label_go,bert,0,0,0.05165588855743408,0.05208189785480499
+holdout_pilot_010,Compass Business Finance,GO,https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-increases-facility-compass-business-finance-ps45m,label_go,bert,0,0,-0.0747038871049881,0.05208189785480499
+holdout_pilot_005,Class 1 Vehicle Hire,GO,https://www.british-business-bank.co.uk/case-studies/class-1-vehicle-hire,label_go,bert,0,0,-0.09227752685546875,0.05208189785480499
+holdout_expansion_021,Fauna,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/fauna,label_go,bert,1,0,0.011738598346710205,0.05208189785480499
+holdout_expansion_022,Butternut Box,GO,https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box,label_go,bert,1,0,-0.09908254444599152,0.05208189785480499

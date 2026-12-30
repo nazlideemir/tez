@@ -1,0 +1,10 @@
+﻿label,model,prior_pilot_f1,prior_pilot_tp,prior_pilot_positives,prior_pilot_fp,current_30_f1,current_30_tp,current_30_positives,current_30_fp,current_24_before_merge_f1,current_24_before_merge_tp,current_24_before_merge_positives,current_24_before_merge_fp
+label_ip,svm,0.6666666666666666,3,4,2,0.4444444444444444,2,4,3,0.4444444444444444,2,4,3
+label_ip,random_forest,0.75,3,4,1,0.8571428571428571,3,4,0,0.8571428571428571,3,4,0
+label_ip,bert,0.4,1,4,0,1.0,4,4,0,1.0,4,4,0
+label_go,svm,0.75,3,5,0,0.6666666666666666,3,5,1,0.75,3,4,1
+label_go,random_forest,0.0,0,5,0,0.0,0,5,0,0.0,0,4,0
+label_go,bert,0.0,0,5,0,0.0,0,5,0,0.0,0,4,0
+label_ceo,svm,0.5555555555555556,5,5,8,0.6666666666666666,8,8,8,0.5,4,4,8
+label_ceo,random_forest,0.3333333333333333,4,5,15,0.47058823529411764,8,8,18,0.32,4,4,17
+label_ceo,bert,0.9090909090909091,5,5,1,0.8888888888888888,8,8,2,0.8,4,4,2

@@ -1,0 +1,46 @@
+{
+  "group_field": "source_group_id",
+  "seed": 42,
+  "group_types": {
+    "upstream": 61,
+    "url": 65,
+    "title": 3
+  },
+  "split": {
+    "train": {
+      "rows": 461,
+      "groups": 103,
+      "positives": {
+        "label_ip": 18,
+        "label_go": 53,
+        "label_ceo": 28
+      }
+    },
+    "test": {
+      "rows": 168,
+      "groups": 26,
+      "positives": {
+        "label_ip": 6,
+        "label_go": 14,
+        "label_ceo": 3
+      }
+    }
+  },
+  "shared_groups_between_train_and_test": 0,
+  "previous_split": {
+    "new_test_also_in_prior_test": 27,
+    "new_test_previously_in_training": 141
+  },
+  "verified_example": {
+    "upstream_group": "upstream:how to set kpis and goals",
+    "speaker": "Adora Cheung",
+    "publisher_url": "https://www.ycombinator.com/blog/startup-school-week-2-recap-michael-seibel-adora-cheung-and-ilya-volodarsky/",
+    "row_count": 16
+  },
+  "limitations": [
+    "Legacy titles are grouped by the normalized prefix before a spaced hyphen. Upstream video IDs and speaker IDs are unavailable.",
+    "URL-backed rows use canonical URLs. Earlier interview rows without URLs use their full normalized titles.",
+    "No model results informed the new split. It reuses the existing dataset, including passages used in prior training or testing.",
+    "The split protects inferred document groups. Cross-title recordings, repeated speakers and firm identity require separate verification."
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "reference_input_sha256": "7fe3394d89d7ec7b1a3277c0205287efa4c21ccee84d33fd841d81b275e121ac",
+  "reference_split_sha256": "61ae414c23999fb6e5f7ba742ee820b1632205ee486da2c186b87c624b82f8c2",
+  "reference_metrics_sha256": "f406b01b60ca701bee1227bf3a2f601cd7eb8fbb8ffbb007c8bc18bc581d443e",
+  "external_input": "data/startup_interviews/independent_test_followup_v1/test_external_followup_merged_v2.csv",
+  "external_input_sha256": "d3b8bf01d1ddc1bb4bab12bb771509563c25e4b09849665b4107412a63302647",
+  "seed": 42,
+  "train_rows": 461,
+  "reference_test_rows": 168,
+  "external_test_rows": 30,
+  "external_source_groups": 28,
+  "annotation_origins": [
+    "single_ai_review"
+  ],
+  "reproduced_reference_predictions": 1512,
+  "max_absolute_reference_score_difference": 1.1102230246251565e-16,
+  "selection": "Reused v9 model settings and per-label thresholds; fit only on its original training rows.",
+  "external_role": "Source-disjoint exploratory pilot with AI-coded reference labels.",
+  "go_focus_cases": {
+    "svm": {
+      "growth_intentions_found": 3,
+      "growth_intentions": 5,
+      "historical_growth_false_positives": 1,
+      "historical_growth_cases": 4
+    },
+    "random_forest": {
+      "growth_intentions_found": 0,
+      "growth_intentions": 5,
+      "historical_growth_false_positives": 0,
+      "historical_growth_cases": 4
+    },
+    "bert": {
+      "growth_intentions_found": 0,
+      "growth_intentions": 5,
+      "historical_growth_false_positives": 0,
+      "historical_growth_cases": 4
+    }
+  },
+  "test_results": [
+    {
+      "label": "label_ip",
+      "model": "svm",
+      "f1": 0.4444444444444444,
+      "precision": 0.4,
+      "recall": 0.5,
+      "true_positives": 2,
+      "test_positives": 4,
+      "false_positives": 3,
+      "false_negatives": 2,
+      "true_negatives": 23
+    },
+    {
+      "label": "label_ip",
+      "model": "random_forest",
+      "f1": 0.8571428571428571,
+      "precision": 1.0,
+      "recall": 0.75,
+      "true_positives": 3,
+      "test_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "true_negatives": 26
+    },
+    {
+      "label": "label_ip",
+      "model": "bert",
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "true_positives": 4,
+      "test_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 26
+    },
+    {
+      "label": "label_go",
+      "model": "svm",
+      "f1": 0.6666666666666666,
+      "precision": 0.75,
+      "recall": 0.6,
+      "true_positives": 3,
+      "test_positives": 5,
+      "false_positives": 1,
+      "false_negatives": 2,
+      "true_negatives": 24
+    },
+    {
+      "label": "label_go",
+      "model": "random_forest",
+      "f1": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "true_positives": 0,
+      "test_positives": 5,
+      "false_positives": 0,
+      "false_negatives": 5,
+      "true_negatives": 25
+    },
+    {
+      "label": "label_go",
+      "model": "bert",
+      "f1": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "true_positives": 0,
+      "test_positives": 5,
+      "false_positives": 0,
+      "false_negatives": 5,
+      "true_negatives": 25
+    },
+    {
+      "label": "label_ceo",
+      "model": "svm",
+      "f1": 0.6666666666666666,
+      "precision": 0.5,
+      "recall": 1.0,
+      "true_positives": 8,
+      "test_positives": 8,
+      "false_positives": 8,
+      "false_negatives": 0,
+      "true_negatives": 14
+    },
+    {
+      "label": "label_ceo",
+      "model": "random_forest",
+      "f1": 0.47058823529411764,
+      "precision": 0.3076923076923077,
+      "recall": 1.0,
+      "true_positives": 8,
+      "test_positives": 8,
+      "false_positives": 18,
+      "false_negatives": 0,
+      "true_negatives": 4
+    },
+    {
+      "label": "label_ceo",
+      "model": "bert",
+      "f1": 0.8888888888888888,
+      "precision": 0.8,
+      "recall": 1.0,
+      "true_positives": 8,
+      "test_positives": 8,
+      "false_positives": 2,
+      "false_negatives": 0,
+      "true_negatives": 20
+    }
+  ]
+}

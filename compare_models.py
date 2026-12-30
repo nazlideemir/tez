@@ -27,7 +27,7 @@ def load_split(input_path, manifest_path):
     fingerprint = hashlib.sha256(input_path.read_bytes()).hexdigest()
     if fingerprint != manifest["input_sha256"]:
         raise ValueError("The dataset does not match the saved split fingerprint.")
-    annotated, excluded = read_labeled_rows(input_path)
+    annotated, excluded = read_labeled_rows(input_path, group_field=manifest.get("group_field", "title"))
     rows, duplicates = deduplicate_and_group(annotated)
     if duplicates != manifest["duplicates_removed"] or excluded != len(manifest["excluded"]):
         raise ValueError("The saved exclusions or duplicate assignments disagree with the dataset.")
@@ -163,7 +163,7 @@ def run(input_path, split_path, output, checkpoint):
         "split_manifest_sha256": hashlib.sha256(split_path.read_bytes()).hexdigest(),
         "seed": seed, "train_rows": len(train), "test_rows": len(test),
         "train_source_groups": len(set(groups)), "test_source_groups": len({row["_split_group"] for row in test}),
-        "text_fields": ["output"], "source_group_field": "title",
+        "text_fields": ["output"], "source_group_field": manifest.get("group_field", "title"),
         "bert": {"checkpoint": str(checkpoint), "base_model": BERT_MODEL, "default_revision": BERT_REVISION,
                  "max_tokens": BERT_MAX_LENGTH,
                  "method": "Frozen pretrained encoder, attention-masked mean pooling with L2 normalization, logistic regression"},

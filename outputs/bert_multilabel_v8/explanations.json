@@ -1,0 +1,543 @@
+{
+  "methods": {
+    "svm": "Signed, additive TF-IDF feature contributions to the decision margin.",
+    "bert_finetuned": "Local sensitivity: change in logit after masking one word and its wordpieces; not causal evidence."
+  },
+  "source_overlap": {
+    "method": "Shared upstream title prefix before the first spaced hyphen. Candidate only; no video IDs available.",
+    "shared_prefixes": 44,
+    "test_rows_with_shared_prefix": 105
+  },
+  "test_rows_truncated_at_256": 62,
+  "error_totals": [
+    {
+      "label": "label_ceo",
+      "model": "bert",
+      "error": "FN",
+      "rows": 1
+    },
+    {
+      "label": "label_ceo",
+      "model": "bert",
+      "error": "FP",
+      "rows": 2
+    },
+    {
+      "label": "label_ceo",
+      "model": "bert_finetuned",
+      "error": "FP",
+      "rows": 7
+    },
+    {
+      "label": "label_ceo",
+      "model": "random_forest",
+      "error": "FN",
+      "rows": 1
+    },
+    {
+      "label": "label_ceo",
+      "model": "random_forest",
+      "error": "FP",
+      "rows": 5
+    },
+    {
+      "label": "label_ceo",
+      "model": "svm",
+      "error": "FN",
+      "rows": 1
+    },
+    {
+      "label": "label_ceo",
+      "model": "svm",
+      "error": "FP",
+      "rows": 2
+    },
+    {
+      "label": "label_go",
+      "model": "bert",
+      "error": "FN",
+      "rows": 10
+    },
+    {
+      "label": "label_go",
+      "model": "bert",
+      "error": "FP",
+      "rows": 6
+    },
+    {
+      "label": "label_go",
+      "model": "bert_finetuned",
+      "error": "FN",
+      "rows": 7
+    },
+    {
+      "label": "label_go",
+      "model": "bert_finetuned",
+      "error": "FP",
+      "rows": 20
+    },
+    {
+      "label": "label_go",
+      "model": "random_forest",
+      "error": "FN",
+      "rows": 6
+    },
+    {
+      "label": "label_go",
+      "model": "random_forest",
+      "error": "FP",
+      "rows": 9
+    },
+    {
+      "label": "label_go",
+      "model": "svm",
+      "error": "FN",
+      "rows": 6
+    },
+    {
+      "label": "label_go",
+      "model": "svm",
+      "error": "FP",
+      "rows": 5
+    },
+    {
+      "label": "label_ip",
+      "model": "bert",
+      "error": "FN",
+      "rows": 3
+    },
+    {
+      "label": "label_ip",
+      "model": "bert",
+      "error": "FP",
+      "rows": 2
+    },
+    {
+      "label": "label_ip",
+      "model": "bert_finetuned",
+      "error": "FN",
+      "rows": 3
+    },
+    {
+      "label": "label_ip",
+      "model": "bert_finetuned",
+      "error": "FP",
+      "rows": 3
+    },
+    {
+      "label": "label_ip",
+      "model": "random_forest",
+      "error": "FN",
+      "rows": 4
+    },
+    {
+      "label": "label_ip",
+      "model": "random_forest",
+      "error": "FP",
+      "rows": 1
+    },
+    {
+      "label": "label_ip",
+      "model": "svm",
+      "error": "FN",
+      "rows": 4
+    },
+    {
+      "label": "label_ip",
+      "model": "svm",
+      "error": "FP",
+      "rows": 1
+    }
+  ],
+  "examples": [
+    {
+      "label": "label_ip",
+      "sample_id": "external_mid_ip_005",
+      "tokens": 20,
+      "model": "svm",
+      "expected": 0,
+      "predicted": 1,
+      "score": 0.03579616660321183,
+      "increases_score": [
+        [
+          "word__inventing",
+          0.08619185032011646
+        ],
+        [
+          "char__venti",
+          0.012836587275573314
+        ],
+        [
+          "char__entin",
+          0.011530357188831284
+        ]
+      ],
+      "decreases_score": [
+        [
+          "word__really",
+          -0.0032981306327020525
+        ],
+        [
+          "char__ re",
+          -0.0021494262815372387
+        ],
+        [
+          "word__full",
+          -0.0021307182587984334
+        ]
+      ]
+    },
+    {
+      "label": "label_ip",
+      "sample_id": "external_mid_ip_005",
+      "tokens": 20,
+      "model": "bert_finetuned",
+      "expected": 0,
+      "predicted": 1,
+      "score": 0.526346743106842,
+      "increases_score": [
+        [
+          "inventing [offset 58]",
+          0.4489322826266289
+        ],
+        [
+          "things [offset 68]",
+          0.41931484639644623
+        ],
+        [
+          "circle [offset 31]",
+          0.3920718878507614
+        ]
+      ],
+      "decreases_score": []
+    },
+    {
+      "label": "label_ip",
+      "sample_id": "external_mid_ip_009",
+      "tokens": 22,
+      "model": "svm",
+      "expected": 1,
+      "predicted": 0,
+      "score": -0.08374306532070287,
+      "increases_score": [
+        [
+          "word__love",
+          0.03631557217224056
+        ],
+        [
+          "word__creating",
+          0.021817471652286244
+        ],
+        [
+          "char__love ",
+          0.009363200600486378
+        ]
+      ],
+      "decreases_score": [
+        [
+          "word__of",
+          -0.0054524504147590485
+        ],
+        [
+          "word__what",
+          -0.003916871177111821
+        ],
+        [
+          "word__like",
+          -0.003480172042056442
+        ]
+      ]
+    },
+    {
+      "label": "label_ip",
+      "sample_id": "external_mid_ip_009",
+      "tokens": 22,
+      "model": "bert_finetuned",
+      "expected": 1,
+      "predicted": 1,
+      "score": 1.0020815134048462,
+      "increases_score": [
+        [
+          "love [offset 2]",
+          0.754295215010643
+        ],
+        [
+          "creating [offset 7]",
+          0.7523648887872696
+        ],
+        [
+          "simulation [offset 49]",
+          0.6503232419490814
+        ]
+      ],
+      "decreases_score": []
+    },
+    {
+      "label": "label_go",
+      "sample_id": "external_go_007",
+      "tokens": 27,
+      "model": "svm",
+      "expected": 1,
+      "predicted": 0,
+      "score": -0.31593493017436913,
+      "increases_score": [
+        [
+          "word__expand",
+          0.12358231589233165
+        ],
+        [
+          "word__to expand",
+          0.12032010805991133
+        ],
+        [
+          "word__plans",
+          0.09852928441674938
+        ]
+      ],
+      "decreases_score": [
+        [
+          "word__its",
+          -0.013025788356541761
+        ],
+        [
+          "word__materials",
+          -0.012679943779211802
+        ],
+        [
+          "word__advanced",
+          -0.010750161820852887
+        ]
+      ]
+    },
+    {
+      "label": "label_go",
+      "sample_id": "external_go_007",
+      "tokens": 27,
+      "model": "bert_finetuned",
+      "expected": 1,
+      "predicted": 1,
+      "score": -0.30904093384742737,
+      "increases_score": [],
+      "decreases_score": [
+        [
+          "company [offset 4]",
+          -0.10792674124240875
+        ],
+        [
+          "proprietary [offset 118]",
+          -0.09647472202777863
+        ],
+        [
+          "The [offset 0]",
+          -0.08939263224601746
+        ]
+      ]
+    },
+    {
+      "label": "label_go",
+      "sample_id": "startup_interviews_000430",
+      "tokens": 852,
+      "model": "svm",
+      "expected": 0,
+      "predicted": 1,
+      "score": -0.1349835526138452,
+      "increases_score": [
+        [
+          "word__users",
+          0.019767631907711466
+        ],
+        [
+          "word__revenue",
+          0.019474232192575974
+        ],
+        [
+          "word__totally",
+          0.015522410879213664
+        ]
+      ],
+      "decreases_score": [
+        [
+          "word__of you",
+          -0.009712736406034825
+        ],
+        [
+          "word__of revenue",
+          -0.008207170571313645
+        ],
+        [
+          "word__you know",
+          -0.008055203066320819
+        ]
+      ]
+    },
+    {
+      "label": "label_go",
+      "sample_id": "startup_interviews_000430",
+      "tokens": 852,
+      "model": "bert_finetuned",
+      "expected": 0,
+      "predicted": 1,
+      "score": -0.2980394661426544,
+      "increases_score": [
+        [
+          "startups [offset 1081]",
+          0.07760462164878845
+        ],
+        [
+          "I'm [offset 836]",
+          0.04542657732963562
+        ],
+        [
+          "revenue [offset 168]",
+          0.0447029173374176
+        ]
+      ],
+      "decreases_score": [
+        [
+          "to [offset 942]",
+          -0.07317778468132019
+        ],
+        [
+          "Like [offset 517]",
+          -0.07055898010730743
+        ],
+        [
+          "at [offset 499]",
+          -0.057912081480026245
+        ]
+      ]
+    },
+    {
+      "label": "label_ceo",
+      "sample_id": "external_ceo_017",
+      "tokens": 33,
+      "model": "svm",
+      "expected": 0,
+      "predicted": 1,
+      "score": -0.3526797045306465,
+      "increases_score": [
+        [
+          "word__material",
+          0.05848726779973807
+        ],
+        [
+          "char__rial ",
+          0.01275911334124523
+        ],
+        [
+          "char__rcula",
+          0.008690217939826725
+        ]
+      ],
+      "decreases_score": [
+        [
+          "word__was",
+          -0.037167132679044305
+        ],
+        [
+          "word__in",
+          -0.02864552482034947
+        ],
+        [
+          "word__in the",
+          -0.028574247547460675
+        ]
+      ]
+    },
+    {
+      "label": "label_ceo",
+      "sample_id": "external_ceo_017",
+      "tokens": 33,
+      "model": "bert_finetuned",
+      "expected": 0,
+      "predicted": 1,
+      "score": 0.4073202610015869,
+      "increases_score": [
+        [
+          "2024 [offset 3]",
+          0.0011001825332641602
+        ]
+      ],
+      "decreases_score": [
+        [
+          "percentage [offset 72]",
+          -0.06081479787826538
+        ],
+        [
+          "was [offset 59]",
+          -0.058352649211883545
+        ],
+        [
+          "of [offset 18]",
+          -0.04874163866043091
+        ]
+      ]
+    },
+    {
+      "label": "label_ceo",
+      "sample_id": "pilot_interviews_000023",
+      "tokens": 10,
+      "model": "svm",
+      "expected": 1,
+      "predicted": 0,
+      "score": -0.5583621821379268,
+      "increases_score": [
+        [
+          "word__on",
+          0.023176473507074906
+        ],
+        [
+          "char__longe",
+          0.012904705056516775
+        ],
+        [
+          "char__onge",
+          0.011199830905540217
+        ]
+      ],
+      "decreases_score": [
+        [
+          "word__our",
+          -0.052494573537482686
+        ],
+        [
+          "word__in",
+          -0.018782669176595497
+        ],
+        [
+          "char__ange ",
+          -0.011065577220209729
+        ]
+      ]
+    },
+    {
+      "label": "label_ceo",
+      "sample_id": "pilot_interviews_000023",
+      "tokens": 10,
+      "model": "bert_finetuned",
+      "expected": 1,
+      "predicted": 1,
+      "score": 0.26913687586784363,
+      "increases_score": [
+        [
+          "longevity [offset 26]",
+          0.016948610544204712
+        ]
+      ],
+      "decreases_score": [
+        [
+          "working [offset 0]",
+          -0.042286574840545654
+        ],
+        [
+          "range [offset 15]",
+          -0.03487405180931091
+        ],
+        [
+          "our [offset 11]",
+          -0.03445425629615784
+        ]
+      ]
+    }
+  ]
+}

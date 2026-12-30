@@ -1,0 +1,3832 @@
+{
+  "input_sha256": "7fe3394d89d7ec7b1a3277c0205287efa4c21ccee84d33fd841d81b275e121ac",
+  "input_file": "data/startup_interviews/annotation_template_v9.csv",
+  "split_manifest_sha256": "61ae414c23999fb6e5f7ba742ee820b1632205ee486da2c186b87c624b82f8c2",
+  "seed": 42,
+  "train_rows": 461,
+  "test_rows": 168,
+  "train_source_groups": 103,
+  "test_source_groups": 26,
+  "text_fields": [
+    "output"
+  ],
+  "source_group_field": "source_group_id",
+  "bert": {
+    "checkpoint": "/tmp/tez-ceo-bert-checkpoint",
+    "base_model": "google-bert/bert-base-uncased",
+    "default_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "max_tokens": 256,
+    "method": "Frozen pretrained encoder, attention-masked mean pooling with L2 normalization, logistic regression"
+  },
+  "selection": "Per-label F1 on pooled grouped out-of-fold training scores; ties favor fewer false positives, then threshold closer to the model default.",
+  "test_role": "Previously inspected holdout; exploratory comparison on the main annotation table only.",
+  "software": {
+    "python": "3.13.0",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "transformers": "4.57.6"
+  },
+  "validation": {
+    "label_ip": {
+      "fold_seed": 42,
+      "folds": [
+        {
+          "training_rows": 368,
+          "validation_rows": 93,
+          "validation_positives": 4,
+          "validation_ids": [
+            "startup_interviews_000076",
+            "startup_interviews_000191",
+            "startup_interviews_000192",
+            "startup_interviews_000193",
+            "startup_interviews_000194",
+            "startup_interviews_000219",
+            "startup_interviews_000371",
+            "startup_interviews_000372",
+            "startup_interviews_000373",
+            "startup_interviews_000374",
+            "startup_interviews_000375",
+            "startup_interviews_000376",
+            "startup_interviews_000377",
+            "startup_interviews_000378",
+            "startup_interviews_000379",
+            "startup_interviews_000380",
+            "startup_interviews_000381",
+            "startup_interviews_000382",
+            "startup_interviews_000383",
+            "startup_interviews_000384",
+            "startup_interviews_000385",
+            "startup_interviews_000386",
+            "startup_interviews_000387",
+            "startup_interviews_000388",
+            "startup_interviews_000389",
+            "startup_interviews_000390",
+            "startup_interviews_000391",
+            "startup_interviews_000392",
+            "startup_interviews_000393",
+            "startup_interviews_000394",
+            "startup_interviews_000395",
+            "startup_interviews_000396",
+            "startup_interviews_000397",
+            "startup_interviews_000398",
+            "startup_interviews_000399",
+            "startup_interviews_000400",
+            "startup_interviews_000401",
+            "startup_interviews_000402",
+            "startup_interviews_000403",
+            "startup_interviews_000404",
+            "startup_interviews_000405",
+            "startup_interviews_000406",
+            "startup_interviews_000407",
+            "startup_interviews_000408",
+            "startup_interviews_000409",
+            "startup_interviews_000410",
+            "startup_interviews_000411",
+            "startup_interviews_000412",
+            "startup_interviews_000413",
+            "startup_interviews_000414",
+            "startup_interviews_000415",
+            "startup_interviews_000416",
+            "startup_interviews_000417",
+            "startup_interviews_000418",
+            "startup_interviews_000419",
+            "startup_interviews_000421",
+            "startup_interviews_000422",
+            "startup_interviews_000423",
+            "startup_interviews_000424",
+            "startup_interviews_000425",
+            "startup_interviews_000426",
+            "startup_interviews_000427",
+            "startup_interviews_000428",
+            "startup_interviews_000429",
+            "startup_interviews_000444",
+            "startup_interviews_000445",
+            "startup_interviews_000446",
+            "startup_interviews_000447",
+            "startup_interviews_000448",
+            "startup_interviews_000449",
+            "startup_interviews_000450",
+            "startup_interviews_000472",
+            "startup_interviews_000473",
+            "startup_interviews_000474",
+            "startup_interviews_000475",
+            "startup_interviews_000476",
+            "startup_interviews_000477",
+            "startup_interviews_000540",
+            "startup_interviews_000541",
+            "startup_interviews_000542",
+            "pilot_interviews_000021",
+            "pilot_interviews_000022",
+            "pilot_interviews_000023",
+            "external_ip_004",
+            "external_go_008",
+            "external_pos_ceo_012",
+            "external_pos_ceo_016",
+            "external_boundary_ceo_002",
+            "external_mid_ip_002",
+            "external_mid_ip_011",
+            "external_mid_ip_012",
+            "external_mid_ceo_016",
+            "external_mid_ceo_017"
+          ]
+        },
+        {
+          "training_rows": 369,
+          "validation_rows": 92,
+          "validation_positives": 3,
+          "validation_ids": [
+            "startup_interviews_000001",
+            "startup_interviews_000002",
+            "startup_interviews_000003",
+            "startup_interviews_000004",
+            "startup_interviews_000005",
+            "startup_interviews_000006",
+            "startup_interviews_000061",
+            "startup_interviews_000062",
+            "startup_interviews_000063",
+            "startup_interviews_000092",
+            "startup_interviews_000093",
+            "startup_interviews_000094",
+            "startup_interviews_000095",
+            "startup_interviews_000096",
+            "startup_interviews_000097",
+            "startup_interviews_000098",
+            "startup_interviews_000099",
+            "startup_interviews_000100",
+            "startup_interviews_000101",
+            "startup_interviews_000102",
+            "startup_interviews_000103",
+            "startup_interviews_000104",
+            "startup_interviews_000137",
+            "startup_interviews_000138",
+            "startup_interviews_000139",
+            "startup_interviews_000140",
+            "startup_interviews_000141",
+            "startup_interviews_000142",
+            "startup_interviews_000164",
+            "startup_interviews_000166",
+            "startup_interviews_000167",
+            "startup_interviews_000168",
+            "startup_interviews_000169",
+            "startup_interviews_000170",
+            "startup_interviews_000171",
+            "startup_interviews_000172",
+            "startup_interviews_000173",
+            "startup_interviews_000174",
+            "startup_interviews_000175",
+            "startup_interviews_000245",
+            "startup_interviews_000246",
+            "startup_interviews_000247",
+            "startup_interviews_000248",
+            "startup_interviews_000249",
+            "startup_interviews_000250",
+            "startup_interviews_000251",
+            "startup_interviews_000252",
+            "startup_interviews_000253",
+            "startup_interviews_000254",
+            "startup_interviews_000255",
+            "startup_interviews_000256",
+            "startup_interviews_000257",
+            "startup_interviews_000258",
+            "startup_interviews_000259",
+            "startup_interviews_000260",
+            "startup_interviews_000261",
+            "startup_interviews_000262",
+            "startup_interviews_000263",
+            "startup_interviews_000264",
+            "startup_interviews_000265",
+            "startup_interviews_000266",
+            "startup_interviews_000267",
+            "startup_interviews_000268",
+            "startup_interviews_000269",
+            "startup_interviews_000270",
+            "startup_interviews_000271",
+            "startup_interviews_000272",
+            "startup_interviews_000273",
+            "startup_interviews_000274",
+            "startup_interviews_000430",
+            "startup_interviews_000431",
+            "startup_interviews_000436",
+            "startup_interviews_000437",
+            "startup_interviews_000438",
+            "startup_interviews_000439",
+            "startup_interviews_000440",
+            "startup_interviews_000441",
+            "startup_interviews_000442",
+            "startup_interviews_000443",
+            "pilot_interviews_000009",
+            "pilot_interviews_000010",
+            "pilot_interviews_000011",
+            "external_ip_006",
+            "external_ceo_015",
+            "external_pos_ip_001",
+            "external_pos_ip_008",
+            "external_pos_ceo_009",
+            "external_pos_ceo_010",
+            "external_boundary_ceo_003",
+            "external_mid_ceo_014",
+            "external_mid_ceo_015",
+            "founder_repair_circle_001"
+          ]
+        },
+        {
+          "training_rows": 369,
+          "validation_rows": 92,
+          "validation_positives": 3,
+          "validation_ids": [
+            "startup_interviews_000007",
+            "startup_interviews_000008",
+            "startup_interviews_000009",
+            "startup_interviews_000010",
+            "startup_interviews_000011",
+            "startup_interviews_000012",
+            "startup_interviews_000013",
+            "startup_interviews_000014",
+            "startup_interviews_000015",
+            "startup_interviews_000016",
+            "startup_interviews_000017",
+            "startup_interviews_000018",
+            "startup_interviews_000019",
+            "startup_interviews_000020",
+            "startup_interviews_000021",
+            "startup_interviews_000022",
+            "startup_interviews_000023",
+            "startup_interviews_000024",
+            "startup_interviews_000025",
+            "startup_interviews_000042",
+            "startup_interviews_000043",
+            "startup_interviews_000044",
+            "startup_interviews_000045",
+            "startup_interviews_000046",
+            "startup_interviews_000047",
+            "startup_interviews_000048",
+            "startup_interviews_000049",
+            "startup_interviews_000050",
+            "startup_interviews_000064",
+            "startup_interviews_000065",
+            "startup_interviews_000066",
+            "startup_interviews_000067",
+            "startup_interviews_000068",
+            "startup_interviews_000069",
+            "startup_interviews_000070",
+            "startup_interviews_000071",
+            "startup_interviews_000072",
+            "startup_interviews_000073",
+            "startup_interviews_000074",
+            "startup_interviews_000075",
+            "startup_interviews_000090",
+            "startup_interviews_000091",
+            "startup_interviews_000110",
+            "startup_interviews_000153",
+            "startup_interviews_000154",
+            "startup_interviews_000155",
+            "startup_interviews_000156",
+            "startup_interviews_000157",
+            "startup_interviews_000158",
+            "startup_interviews_000159",
+            "startup_interviews_000160",
+            "startup_interviews_000161",
+            "startup_interviews_000162",
+            "startup_interviews_000163",
+            "startup_interviews_000186",
+            "startup_interviews_000187",
+            "startup_interviews_000188",
+            "startup_interviews_000189",
+            "startup_interviews_000190",
+            "startup_interviews_000227",
+            "startup_interviews_000228",
+            "startup_interviews_000229",
+            "startup_interviews_000451",
+            "startup_interviews_000452",
+            "startup_interviews_000453",
+            "startup_interviews_000454",
+            "startup_interviews_000455",
+            "startup_interviews_000456",
+            "startup_interviews_000457",
+            "startup_interviews_000458",
+            "startup_interviews_000459",
+            "startup_interviews_000460",
+            "startup_interviews_000535",
+            "startup_interviews_000536",
+            "startup_interviews_000537",
+            "startup_interviews_000538",
+            "startup_interviews_000539",
+            "startup_interviews_000543",
+            "startup_interviews_000544",
+            "startup_interviews_000545",
+            "external_ip_003",
+            "external_ip_005",
+            "external_ceo_016",
+            "external_pos_ip_003",
+            "external_pos_ceo_011",
+            "external_pos_ceo_013",
+            "external_boundary_ceo_001",
+            "external_boundary_ceo_004",
+            "external_mid_ip_004",
+            "external_mid_ip_005",
+            "founder_concular_001",
+            "founder_evrnu_001"
+          ]
+        },
+        {
+          "training_rows": 369,
+          "validation_rows": 92,
+          "validation_positives": 4,
+          "validation_ids": [
+            "startup_interviews_000105",
+            "startup_interviews_000106",
+            "startup_interviews_000107",
+            "startup_interviews_000108",
+            "startup_interviews_000109",
+            "startup_interviews_000176",
+            "startup_interviews_000177",
+            "startup_interviews_000178",
+            "startup_interviews_000179",
+            "startup_interviews_000180",
+            "startup_interviews_000181",
+            "startup_interviews_000182",
+            "startup_interviews_000183",
+            "startup_interviews_000184",
+            "startup_interviews_000185",
+            "startup_interviews_000195",
+            "startup_interviews_000196",
+            "startup_interviews_000197",
+            "startup_interviews_000198",
+            "startup_interviews_000199",
+            "startup_interviews_000200",
+            "startup_interviews_000233",
+            "startup_interviews_000234",
+            "startup_interviews_000235",
+            "startup_interviews_000236",
+            "startup_interviews_000237",
+            "startup_interviews_000238",
+            "startup_interviews_000239",
+            "startup_interviews_000240",
+            "startup_interviews_000241",
+            "startup_interviews_000242",
+            "startup_interviews_000243",
+            "startup_interviews_000244",
+            "startup_interviews_000297",
+            "startup_interviews_000298",
+            "startup_interviews_000299",
+            "startup_interviews_000300",
+            "startup_interviews_000301",
+            "startup_interviews_000302",
+            "startup_interviews_000303",
+            "startup_interviews_000304",
+            "startup_interviews_000305",
+            "startup_interviews_000306",
+            "startup_interviews_000307",
+            "startup_interviews_000308",
+            "startup_interviews_000309",
+            "startup_interviews_000310",
+            "startup_interviews_000311",
+            "startup_interviews_000432",
+            "startup_interviews_000433",
+            "startup_interviews_000434",
+            "startup_interviews_000435",
+            "startup_interviews_000492",
+            "startup_interviews_000493",
+            "startup_interviews_000494",
+            "startup_interviews_000495",
+            "startup_interviews_000496",
+            "startup_interviews_000497",
+            "startup_interviews_000498",
+            "startup_interviews_000499",
+            "startup_interviews_000500",
+            "startup_interviews_000501",
+            "startup_interviews_000502",
+            "startup_interviews_000503",
+            "startup_interviews_000504",
+            "startup_interviews_000505",
+            "startup_interviews_000506",
+            "startup_interviews_000507",
+            "startup_interviews_000514",
+            "startup_interviews_000515",
+            "startup_interviews_000516",
+            "startup_interviews_000546",
+            "startup_interviews_000547",
+            "startup_interviews_000548",
+            "startup_interviews_000549",
+            "startup_interviews_000550",
+            "startup_interviews_000551",
+            "startup_interviews_000552",
+            "startup_interviews_000553",
+            "external_ip_001",
+            "external_ip_002",
+            "external_ceo_013",
+            "external_ceo_018",
+            "external_pos_ip_004",
+            "external_pos_ip_005",
+            "external_pos_ip_007",
+            "external_pos_ceo_015",
+            "founder_recycleye_001",
+            "founder_recycleye_002",
+            "profile_bureo_001",
+            "founder_bureo_002",
+            "profile_algramo_001"
+          ]
+        },
+        {
+          "training_rows": 369,
+          "validation_rows": 92,
+          "validation_positives": 4,
+          "validation_ids": [
+            "startup_interviews_000143",
+            "startup_interviews_000144",
+            "startup_interviews_000145",
+            "startup_interviews_000146",
+            "startup_interviews_000147",
+            "startup_interviews_000148",
+            "startup_interviews_000149",
+            "startup_interviews_000150",
+            "startup_interviews_000151",
+            "startup_interviews_000152",
+            "startup_interviews_000220",
+            "startup_interviews_000221",
+            "startup_interviews_000222",
+            "startup_interviews_000223",
+            "startup_interviews_000224",
+            "startup_interviews_000225",
+            "startup_interviews_000226",
+            "startup_interviews_000296",
+            "startup_interviews_000338",
+            "startup_interviews_000339",
+            "startup_interviews_000340",
+            "startup_interviews_000341",
+            "startup_interviews_000342",
+            "startup_interviews_000343",
+            "startup_interviews_000344",
+            "startup_interviews_000345",
+            "startup_interviews_000346",
+            "startup_interviews_000347",
+            "startup_interviews_000348",
+            "startup_interviews_000349",
+            "startup_interviews_000350",
+            "startup_interviews_000351",
+            "startup_interviews_000352",
+            "startup_interviews_000353",
+            "startup_interviews_000354",
+            "startup_interviews_000355",
+            "startup_interviews_000356",
+            "startup_interviews_000357",
+            "startup_interviews_000358",
+            "startup_interviews_000359",
+            "startup_interviews_000360",
+            "startup_interviews_000361",
+            "startup_interviews_000362",
+            "startup_interviews_000363",
+            "startup_interviews_000364",
+            "startup_interviews_000365",
+            "startup_interviews_000366",
+            "startup_interviews_000367",
+            "startup_interviews_000368",
+            "startup_interviews_000369",
+            "startup_interviews_000370",
+            "startup_interviews_000420",
+            "startup_interviews_000462",
+            "startup_interviews_000463",
+            "startup_interviews_000464",
+            "startup_interviews_000465",
+            "startup_interviews_000466",
+            "startup_interviews_000467",
+            "startup_interviews_000468",
+            "startup_interviews_000469",
+            "startup_interviews_000470",
+            "startup_interviews_000471",
+            "startup_interviews_000487",
+            "startup_interviews_000488",
+            "startup_interviews_000489",
+            "startup_interviews_000490",
+            "startup_interviews_000491",
+            "startup_interviews_000508",
+            "startup_interviews_000509",
+            "startup_interviews_000510",
+            "startup_interviews_000511",
+            "startup_interviews_000512",
+            "startup_interviews_000513",
+            "startup_interviews_000517",
+            "startup_interviews_000518",
+            "startup_interviews_000519",
+            "startup_interviews_000520",
+            "startup_interviews_000521",
+            "startup_interviews_000522",
+            "startup_interviews_000523",
+            "startup_interviews_000524",
+            "pilot_interviews_000025",
+            "external_go_007",
+            "external_go_012",
+            "external_ceo_014",
+            "external_ceo_017",
+            "external_pos_ip_006",
+            "external_pos_ceo_014",
+            "external_mid_ip_001",
+            "external_mid_ip_007",
+            "founder_library_of_things_001",
+            "founder_olio_001"
+          ]
+        }
+      ],
+      "candidates": {
+        "svm": [
+          {
+            "settings": {
+              "features": "baseline",
+              "C": 1.0
+            },
+            "threshold": -0.07259875915850267,
+            "oof_metrics": {
+              "precision": 1.0,
+              "recall": 0.3888888888888889,
+              "f1": 0.56,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.6944444444444444,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 7,
+              "confusion_matrix": {
+                "tn": 443,
+                "fp": 0,
+                "fn": 11,
+                "tp": 7
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 0.01
+            },
+            "threshold": -0.07628157769013058,
+            "oof_metrics": {
+              "precision": 0.6666666666666666,
+              "recall": 0.5555555555555556,
+              "f1": 0.6060606060606061,
+              "accuracy": 0.9718004338394793,
+              "balanced_accuracy": 0.77213443691999,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 15,
+              "confusion_matrix": {
+                "tn": 438,
+                "fp": 5,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 0.1
+            },
+            "threshold": -0.35153414707769964,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 0.5
+            },
+            "threshold": -0.5403308954241786,
+            "oof_metrics": {
+              "precision": 0.6666666666666666,
+              "recall": 0.5555555555555556,
+              "f1": 0.6060606060606061,
+              "accuracy": 0.9718004338394793,
+              "balanced_accuracy": 0.77213443691999,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 15,
+              "confusion_matrix": {
+                "tn": 438,
+                "fp": 5,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 1.0
+            },
+            "threshold": -0.5463976890823854,
+            "oof_metrics": {
+              "precision": 0.75,
+              "recall": 0.5,
+              "f1": 0.6,
+              "accuracy": 0.9739696312364425,
+              "balanced_accuracy": 0.7466139954853273,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 12,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 9,
+                "tp": 9
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 5.0
+            },
+            "threshold": -0.5967118987450342,
+            "oof_metrics": {
+              "precision": 0.75,
+              "recall": 0.5,
+              "f1": 0.6,
+              "accuracy": 0.9739696312364425,
+              "balanced_accuracy": 0.7466139954853273,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 12,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 9,
+                "tp": 9
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 0.01
+            },
+            "threshold": -0.03215588350088408,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 0.1
+            },
+            "threshold": -0.24519183430175207,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 0.5
+            },
+            "threshold": -0.4005162694250683,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 1.0
+            },
+            "threshold": -0.44429217465216353,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 5.0
+            },
+            "threshold": -0.49686592051136497,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 0.01
+            },
+            "threshold": -0.02317404328123568,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 0.1
+            },
+            "threshold": -0.21730656191832853,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 0.5
+            },
+            "threshold": -0.3705852076419382,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 1.0
+            },
+            "threshold": -0.4162790963224028,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 5.0
+            },
+            "threshold": -0.47141060584381944,
+            "oof_metrics": {
+              "precision": 0.7692307692307693,
+              "recall": 0.5555555555555556,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.7743917732631052,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 13,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          }
+        ],
+        "random_forest": [
+          {
+            "settings": {
+              "features": "baseline"
+            },
+            "threshold": 0.3466666666666667,
+            "oof_metrics": {
+              "precision": 0.8,
+              "recall": 0.4444444444444444,
+              "f1": 0.5714285714285714,
+              "accuracy": 0.9739696312364425,
+              "balanced_accuracy": 0.719964885879107,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 10,
+              "confusion_matrix": {
+                "tn": 441,
+                "fp": 2,
+                "fn": 10,
+                "tp": 8
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": null,
+              "max_depth": 10,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.6678050674871799,
+            "oof_metrics": {
+              "precision": 0.625,
+              "recall": 0.2777777777777778,
+              "f1": 0.38461538461538464,
+              "accuracy": 0.96529284164859,
+              "balanced_accuracy": 0.6355028843742162,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 8,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 13,
+                "tp": 5
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": 150,
+              "max_depth": 10,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.6134725150687956,
+            "oof_metrics": {
+              "precision": 0.7777777777777778,
+              "recall": 0.3888888888888889,
+              "f1": 0.5185185185185185,
+              "accuracy": 0.9718004338394793,
+              "balanced_accuracy": 0.6921871081013293,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 9,
+              "confusion_matrix": {
+                "tn": 441,
+                "fp": 2,
+                "fn": 11,
+                "tp": 7
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": null,
+              "max_depth": 15,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.6746254402681587,
+            "oof_metrics": {
+              "precision": 0.625,
+              "recall": 0.2777777777777778,
+              "f1": 0.38461538461538464,
+              "accuracy": 0.96529284164859,
+              "balanced_accuracy": 0.6355028843742162,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 8,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 13,
+                "tp": 5
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": 150,
+              "max_depth": 15,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.6133940539854085,
+            "oof_metrics": {
+              "precision": 0.7777777777777778,
+              "recall": 0.3888888888888889,
+              "f1": 0.5185185185185185,
+              "accuracy": 0.9718004338394793,
+              "balanced_accuracy": 0.6921871081013293,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 9,
+              "confusion_matrix": {
+                "tn": 441,
+                "fp": 2,
+                "fn": 11,
+                "tp": 7
+              },
+              "positive_class_evaluable": true
+            }
+          }
+        ],
+        "bert": [
+          {
+            "settings": {
+              "C": 0.01,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.04191487282514572,
+            "oof_metrics": {
+              "precision": 0.5882352941176471,
+              "recall": 0.5555555555555556,
+              "f1": 0.5714285714285714,
+              "accuracy": 0.9674620390455532,
+              "balanced_accuracy": 0.7698771005768749,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 17,
+              "confusion_matrix": {
+                "tn": 436,
+                "fp": 7,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 0.1,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.2763027548789978,
+            "oof_metrics": {
+              "precision": 0.625,
+              "recall": 0.5555555555555556,
+              "f1": 0.5882352941176471,
+              "accuracy": 0.9696312364425163,
+              "balanced_accuracy": 0.7710057687484324,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 16,
+              "confusion_matrix": {
+                "tn": 437,
+                "fp": 6,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 1.0,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.6567819714546204,
+            "oof_metrics": {
+              "precision": 0.625,
+              "recall": 0.5555555555555556,
+              "f1": 0.5882352941176471,
+              "accuracy": 0.9696312364425163,
+              "balanced_accuracy": 0.7710057687484324,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 16,
+              "confusion_matrix": {
+                "tn": 437,
+                "fp": 6,
+                "fn": 8,
+                "tp": 10
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 10.0,
+              "class_weight": "balanced"
+            },
+            "threshold": 1.8556005954742432,
+            "oof_metrics": {
+              "precision": 0.75,
+              "recall": 0.5,
+              "f1": 0.6,
+              "accuracy": 0.9739696312364425,
+              "balanced_accuracy": 0.7466139954853273,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 12,
+              "confusion_matrix": {
+                "tn": 440,
+                "fp": 3,
+                "fn": 9,
+                "tp": 9
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 100.0,
+              "class_weight": "balanced"
+            },
+            "threshold": 1.0103464126586914,
+            "oof_metrics": {
+              "precision": 0.5625,
+              "recall": 0.5,
+              "f1": 0.5294117647058824,
+              "accuracy": 0.96529284164859,
+              "balanced_accuracy": 0.7420993227990971,
+              "support_positive": 18,
+              "support_negative": 443,
+              "predicted_positive": 16,
+              "confusion_matrix": {
+                "tn": 436,
+                "fp": 7,
+                "fn": 9,
+                "tp": 9
+              },
+              "positive_class_evaluable": true
+            }
+          }
+        ]
+      },
+      "selected": {
+        "svm": {
+          "settings": {
+            "features": "word+char",
+            "min_df": 3,
+            "C": 0.01
+          },
+          "threshold": -0.02317404328123568,
+          "oof_metrics": {
+            "precision": 0.7692307692307693,
+            "recall": 0.5555555555555556,
+            "f1": 0.6451612903225806,
+            "accuracy": 0.9761388286334056,
+            "balanced_accuracy": 0.7743917732631052,
+            "support_positive": 18,
+            "support_negative": 443,
+            "predicted_positive": 13,
+            "confusion_matrix": {
+              "tn": 440,
+              "fp": 3,
+              "fn": 8,
+              "tp": 10
+            },
+            "positive_class_evaluable": true
+          }
+        },
+        "random_forest": {
+          "settings": {
+            "features": "baseline"
+          },
+          "threshold": 0.3466666666666667,
+          "oof_metrics": {
+            "precision": 0.8,
+            "recall": 0.4444444444444444,
+            "f1": 0.5714285714285714,
+            "accuracy": 0.9739696312364425,
+            "balanced_accuracy": 0.719964885879107,
+            "support_positive": 18,
+            "support_negative": 443,
+            "predicted_positive": 10,
+            "confusion_matrix": {
+              "tn": 441,
+              "fp": 2,
+              "fn": 10,
+              "tp": 8
+            },
+            "positive_class_evaluable": true
+          }
+        },
+        "bert": {
+          "settings": {
+            "C": 10.0,
+            "class_weight": "balanced"
+          },
+          "threshold": 1.8556005954742432,
+          "oof_metrics": {
+            "precision": 0.75,
+            "recall": 0.5,
+            "f1": 0.6,
+            "accuracy": 0.9739696312364425,
+            "balanced_accuracy": 0.7466139954853273,
+            "support_positive": 18,
+            "support_negative": 443,
+            "predicted_positive": 12,
+            "confusion_matrix": {
+              "tn": 440,
+              "fp": 3,
+              "fn": 9,
+              "tp": 9
+            },
+            "positive_class_evaluable": true
+          }
+        }
+      }
+    },
+    "label_go": {
+      "fold_seed": 42,
+      "folds": [
+        {
+          "training_rows": 373,
+          "validation_rows": 88,
+          "validation_positives": 8,
+          "validation_ids": [
+            "startup_interviews_000076",
+            "startup_interviews_000105",
+            "startup_interviews_000106",
+            "startup_interviews_000107",
+            "startup_interviews_000108",
+            "startup_interviews_000109",
+            "startup_interviews_000110",
+            "startup_interviews_000137",
+            "startup_interviews_000138",
+            "startup_interviews_000139",
+            "startup_interviews_000140",
+            "startup_interviews_000141",
+            "startup_interviews_000142",
+            "startup_interviews_000191",
+            "startup_interviews_000192",
+            "startup_interviews_000193",
+            "startup_interviews_000194",
+            "startup_interviews_000195",
+            "startup_interviews_000196",
+            "startup_interviews_000197",
+            "startup_interviews_000198",
+            "startup_interviews_000199",
+            "startup_interviews_000200",
+            "startup_interviews_000371",
+            "startup_interviews_000372",
+            "startup_interviews_000373",
+            "startup_interviews_000374",
+            "startup_interviews_000375",
+            "startup_interviews_000376",
+            "startup_interviews_000377",
+            "startup_interviews_000378",
+            "startup_interviews_000379",
+            "startup_interviews_000380",
+            "startup_interviews_000381",
+            "startup_interviews_000382",
+            "startup_interviews_000383",
+            "startup_interviews_000384",
+            "startup_interviews_000385",
+            "startup_interviews_000386",
+            "startup_interviews_000387",
+            "startup_interviews_000388",
+            "startup_interviews_000389",
+            "startup_interviews_000390",
+            "startup_interviews_000391",
+            "startup_interviews_000392",
+            "startup_interviews_000393",
+            "startup_interviews_000394",
+            "startup_interviews_000395",
+            "startup_interviews_000396",
+            "startup_interviews_000397",
+            "startup_interviews_000398",
+            "startup_interviews_000399",
+            "startup_interviews_000400",
+            "startup_interviews_000401",
+            "startup_interviews_000402",
+            "startup_interviews_000403",
+            "startup_interviews_000404",
+            "startup_interviews_000405",
+            "startup_interviews_000406",
+            "startup_interviews_000407",
+            "startup_interviews_000408",
+            "startup_interviews_000409",
+            "startup_interviews_000410",
+            "startup_interviews_000411",
+            "startup_interviews_000412",
+            "startup_interviews_000413",
+            "startup_interviews_000414",
+            "startup_interviews_000415",
+            "startup_interviews_000416",
+            "startup_interviews_000417",
+            "startup_interviews_000418",
+            "startup_interviews_000419",
+            "pilot_interviews_000009",
+            "pilot_interviews_000010",
+            "pilot_interviews_000011",
+            "external_go_007",
+            "external_ceo_015",
+            "external_pos_ip_008",
+            "external_pos_ceo_014",
+            "external_pos_ceo_015",
+            "external_mid_ip_001",
+            "external_mid_ip_005",
+            "external_mid_ip_011",
+            "external_mid_ip_012",
+            "external_mid_ceo_014",
+            "founder_recycleye_001",
+            "founder_recycleye_002",
+            "profile_algramo_001"
+          ]
+        },
+        {
+          "training_rows": 372,
+          "validation_rows": 89,
+          "validation_positives": 8,
+          "validation_ids": [
+            "startup_interviews_000061",
+            "startup_interviews_000062",
+            "startup_interviews_000063",
+            "startup_interviews_000092",
+            "startup_interviews_000093",
+            "startup_interviews_000094",
+            "startup_interviews_000095",
+            "startup_interviews_000096",
+            "startup_interviews_000097",
+            "startup_interviews_000098",
+            "startup_interviews_000099",
+            "startup_interviews_000100",
+            "startup_interviews_000101",
+            "startup_interviews_000102",
+            "startup_interviews_000103",
+            "startup_interviews_000104",
+            "startup_interviews_000143",
+            "startup_interviews_000144",
+            "startup_interviews_000145",
+            "startup_interviews_000146",
+            "startup_interviews_000147",
+            "startup_interviews_000148",
+            "startup_interviews_000149",
+            "startup_interviews_000150",
+            "startup_interviews_000151",
+            "startup_interviews_000152",
+            "startup_interviews_000164",
+            "startup_interviews_000186",
+            "startup_interviews_000187",
+            "startup_interviews_000188",
+            "startup_interviews_000189",
+            "startup_interviews_000190",
+            "startup_interviews_000227",
+            "startup_interviews_000228",
+            "startup_interviews_000229",
+            "startup_interviews_000255",
+            "startup_interviews_000256",
+            "startup_interviews_000257",
+            "startup_interviews_000258",
+            "startup_interviews_000259",
+            "startup_interviews_000260",
+            "startup_interviews_000261",
+            "startup_interviews_000262",
+            "startup_interviews_000263",
+            "startup_interviews_000264",
+            "startup_interviews_000265",
+            "startup_interviews_000266",
+            "startup_interviews_000267",
+            "startup_interviews_000268",
+            "startup_interviews_000269",
+            "startup_interviews_000270",
+            "startup_interviews_000271",
+            "startup_interviews_000272",
+            "startup_interviews_000273",
+            "startup_interviews_000274",
+            "startup_interviews_000421",
+            "startup_interviews_000422",
+            "startup_interviews_000423",
+            "startup_interviews_000424",
+            "startup_interviews_000425",
+            "startup_interviews_000426",
+            "startup_interviews_000427",
+            "startup_interviews_000428",
+            "startup_interviews_000429",
+            "startup_interviews_000462",
+            "startup_interviews_000463",
+            "startup_interviews_000464",
+            "startup_interviews_000465",
+            "startup_interviews_000466",
+            "startup_interviews_000467",
+            "startup_interviews_000468",
+            "startup_interviews_000469",
+            "startup_interviews_000470",
+            "startup_interviews_000471",
+            "startup_interviews_000543",
+            "startup_interviews_000544",
+            "startup_interviews_000545",
+            "pilot_interviews_000021",
+            "pilot_interviews_000022",
+            "pilot_interviews_000023",
+            "pilot_interviews_000025",
+            "external_go_012",
+            "external_pos_ip_004",
+            "external_pos_ip_007",
+            "external_pos_ceo_009",
+            "external_pos_ceo_012",
+            "external_pos_ceo_016",
+            "external_mid_ip_004",
+            "external_mid_ceo_016"
+          ]
+        },
+        {
+          "training_rows": 368,
+          "validation_rows": 93,
+          "validation_positives": 11,
+          "validation_ids": [
+            "startup_interviews_000001",
+            "startup_interviews_000002",
+            "startup_interviews_000003",
+            "startup_interviews_000004",
+            "startup_interviews_000005",
+            "startup_interviews_000006",
+            "startup_interviews_000019",
+            "startup_interviews_000020",
+            "startup_interviews_000021",
+            "startup_interviews_000022",
+            "startup_interviews_000023",
+            "startup_interviews_000024",
+            "startup_interviews_000025",
+            "startup_interviews_000064",
+            "startup_interviews_000065",
+            "startup_interviews_000066",
+            "startup_interviews_000067",
+            "startup_interviews_000068",
+            "startup_interviews_000069",
+            "startup_interviews_000090",
+            "startup_interviews_000091",
+            "startup_interviews_000153",
+            "startup_interviews_000154",
+            "startup_interviews_000155",
+            "startup_interviews_000156",
+            "startup_interviews_000157",
+            "startup_interviews_000158",
+            "startup_interviews_000159",
+            "startup_interviews_000160",
+            "startup_interviews_000161",
+            "startup_interviews_000162",
+            "startup_interviews_000163",
+            "startup_interviews_000220",
+            "startup_interviews_000221",
+            "startup_interviews_000222",
+            "startup_interviews_000223",
+            "startup_interviews_000436",
+            "startup_interviews_000437",
+            "startup_interviews_000438",
+            "startup_interviews_000439",
+            "startup_interviews_000440",
+            "startup_interviews_000441",
+            "startup_interviews_000442",
+            "startup_interviews_000443",
+            "startup_interviews_000451",
+            "startup_interviews_000452",
+            "startup_interviews_000453",
+            "startup_interviews_000454",
+            "startup_interviews_000455",
+            "startup_interviews_000456",
+            "startup_interviews_000457",
+            "startup_interviews_000458",
+            "startup_interviews_000459",
+            "startup_interviews_000460",
+            "startup_interviews_000487",
+            "startup_interviews_000488",
+            "startup_interviews_000489",
+            "startup_interviews_000490",
+            "startup_interviews_000491",
+            "startup_interviews_000508",
+            "startup_interviews_000509",
+            "startup_interviews_000510",
+            "startup_interviews_000511",
+            "startup_interviews_000512",
+            "startup_interviews_000513",
+            "startup_interviews_000514",
+            "startup_interviews_000515",
+            "startup_interviews_000516",
+            "startup_interviews_000517",
+            "startup_interviews_000518",
+            "startup_interviews_000519",
+            "startup_interviews_000520",
+            "startup_interviews_000521",
+            "startup_interviews_000522",
+            "startup_interviews_000523",
+            "startup_interviews_000524",
+            "startup_interviews_000535",
+            "startup_interviews_000536",
+            "startup_interviews_000537",
+            "startup_interviews_000538",
+            "startup_interviews_000539",
+            "startup_interviews_000540",
+            "startup_interviews_000541",
+            "startup_interviews_000542",
+            "external_go_008",
+            "external_ceo_018",
+            "external_pos_ip_003",
+            "external_pos_ip_005",
+            "external_pos_ceo_011",
+            "external_boundary_ceo_002",
+            "external_mid_ip_002",
+            "external_mid_ip_007",
+            "founder_repair_circle_001"
+          ]
+        },
+        {
+          "training_rows": 373,
+          "validation_rows": 88,
+          "validation_positives": 10,
+          "validation_ids": [
+            "startup_interviews_000007",
+            "startup_interviews_000008",
+            "startup_interviews_000009",
+            "startup_interviews_000010",
+            "startup_interviews_000011",
+            "startup_interviews_000012",
+            "startup_interviews_000013",
+            "startup_interviews_000014",
+            "startup_interviews_000015",
+            "startup_interviews_000016",
+            "startup_interviews_000017",
+            "startup_interviews_000018",
+            "startup_interviews_000042",
+            "startup_interviews_000043",
+            "startup_interviews_000044",
+            "startup_interviews_000045",
+            "startup_interviews_000046",
+            "startup_interviews_000047",
+            "startup_interviews_000048",
+            "startup_interviews_000049",
+            "startup_interviews_000050",
+            "startup_interviews_000070",
+            "startup_interviews_000071",
+            "startup_interviews_000072",
+            "startup_interviews_000073",
+            "startup_interviews_000074",
+            "startup_interviews_000075",
+            "startup_interviews_000166",
+            "startup_interviews_000167",
+            "startup_interviews_000168",
+            "startup_interviews_000169",
+            "startup_interviews_000170",
+            "startup_interviews_000171",
+            "startup_interviews_000172",
+            "startup_interviews_000173",
+            "startup_interviews_000174",
+            "startup_interviews_000175",
+            "startup_interviews_000245",
+            "startup_interviews_000246",
+            "startup_interviews_000247",
+            "startup_interviews_000248",
+            "startup_interviews_000249",
+            "startup_interviews_000250",
+            "startup_interviews_000251",
+            "startup_interviews_000252",
+            "startup_interviews_000253",
+            "startup_interviews_000254",
+            "startup_interviews_000296",
+            "startup_interviews_000297",
+            "startup_interviews_000298",
+            "startup_interviews_000299",
+            "startup_interviews_000300",
+            "startup_interviews_000301",
+            "startup_interviews_000302",
+            "startup_interviews_000303",
+            "startup_interviews_000304",
+            "startup_interviews_000305",
+            "startup_interviews_000306",
+            "startup_interviews_000307",
+            "startup_interviews_000308",
+            "startup_interviews_000309",
+            "startup_interviews_000310",
+            "startup_interviews_000311",
+            "startup_interviews_000420",
+            "startup_interviews_000444",
+            "startup_interviews_000445",
+            "startup_interviews_000446",
+            "startup_interviews_000447",
+            "startup_interviews_000448",
+            "startup_interviews_000449",
+            "startup_interviews_000450",
+            "startup_interviews_000472",
+            "startup_interviews_000473",
+            "startup_interviews_000474",
+            "startup_interviews_000475",
+            "startup_interviews_000476",
+            "startup_interviews_000477",
+            "external_ip_001",
+            "external_ip_003",
+            "external_ip_004",
+            "external_ip_005",
+            "external_ip_006",
+            "external_ceo_013",
+            "external_ceo_014",
+            "external_ceo_016",
+            "external_ceo_017",
+            "external_pos_ceo_010",
+            "founder_concular_001"
+          ]
+        },
+        {
+          "training_rows": 358,
+          "validation_rows": 103,
+          "validation_positives": 16,
+          "validation_ids": [
+            "startup_interviews_000176",
+            "startup_interviews_000177",
+            "startup_interviews_000178",
+            "startup_interviews_000179",
+            "startup_interviews_000180",
+            "startup_interviews_000181",
+            "startup_interviews_000182",
+            "startup_interviews_000183",
+            "startup_interviews_000184",
+            "startup_interviews_000185",
+            "startup_interviews_000219",
+            "startup_interviews_000224",
+            "startup_interviews_000225",
+            "startup_interviews_000226",
+            "startup_interviews_000233",
+            "startup_interviews_000234",
+            "startup_interviews_000235",
+            "startup_interviews_000236",
+            "startup_interviews_000237",
+            "startup_interviews_000238",
+            "startup_interviews_000239",
+            "startup_interviews_000240",
+            "startup_interviews_000241",
+            "startup_interviews_000242",
+            "startup_interviews_000243",
+            "startup_interviews_000244",
+            "startup_interviews_000338",
+            "startup_interviews_000339",
+            "startup_interviews_000340",
+            "startup_interviews_000341",
+            "startup_interviews_000342",
+            "startup_interviews_000343",
+            "startup_interviews_000344",
+            "startup_interviews_000345",
+            "startup_interviews_000346",
+            "startup_interviews_000347",
+            "startup_interviews_000348",
+            "startup_interviews_000349",
+            "startup_interviews_000350",
+            "startup_interviews_000351",
+            "startup_interviews_000352",
+            "startup_interviews_000353",
+            "startup_interviews_000354",
+            "startup_interviews_000355",
+            "startup_interviews_000356",
+            "startup_interviews_000357",
+            "startup_interviews_000358",
+            "startup_interviews_000359",
+            "startup_interviews_000360",
+            "startup_interviews_000361",
+            "startup_interviews_000362",
+            "startup_interviews_000363",
+            "startup_interviews_000364",
+            "startup_interviews_000365",
+            "startup_interviews_000366",
+            "startup_interviews_000367",
+            "startup_interviews_000368",
+            "startup_interviews_000369",
+            "startup_interviews_000370",
+            "startup_interviews_000430",
+            "startup_interviews_000431",
+            "startup_interviews_000432",
+            "startup_interviews_000433",
+            "startup_interviews_000434",
+            "startup_interviews_000435",
+            "startup_interviews_000492",
+            "startup_interviews_000493",
+            "startup_interviews_000494",
+            "startup_interviews_000495",
+            "startup_interviews_000496",
+            "startup_interviews_000497",
+            "startup_interviews_000498",
+            "startup_interviews_000499",
+            "startup_interviews_000500",
+            "startup_interviews_000501",
+            "startup_interviews_000502",
+            "startup_interviews_000503",
+            "startup_interviews_000504",
+            "startup_interviews_000505",
+            "startup_interviews_000506",
+            "startup_interviews_000507",
+            "startup_interviews_000546",
+            "startup_interviews_000547",
+            "startup_interviews_000548",
+            "startup_interviews_000549",
+            "startup_interviews_000550",
+            "startup_interviews_000551",
+            "startup_interviews_000552",
+            "startup_interviews_000553",
+            "external_ip_002",
+            "external_pos_ip_001",
+            "external_pos_ip_006",
+            "external_pos_ceo_013",
+            "external_boundary_ceo_001",
+            "external_boundary_ceo_003",
+            "external_boundary_ceo_004",
+            "external_mid_ceo_015",
+            "external_mid_ceo_017",
+            "founder_evrnu_001",
+            "founder_library_of_things_001",
+            "founder_olio_001",
+            "profile_bureo_001",
+            "founder_bureo_002"
+          ]
+        }
+      ],
+      "candidates": {
+        "svm": [
+          {
+            "settings": {
+              "features": "baseline",
+              "C": 1.0
+            },
+            "threshold": -0.30543460210504125,
+            "oof_metrics": {
+              "precision": 0.5192307692307693,
+              "recall": 0.5094339622641509,
+              "f1": 0.5142857142857142,
+              "accuracy": 0.8893709327548807,
+              "balanced_accuracy": 0.7240797262301146,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 52,
+              "confusion_matrix": {
+                "tn": 383,
+                "fp": 25,
+                "fn": 26,
+                "tp": 27
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 0.01
+            },
+            "threshold": -0.004701105778806822,
+            "oof_metrics": {
+              "precision": 0.4852941176470588,
+              "recall": 0.6226415094339622,
+              "f1": 0.5454545454545454,
+              "accuracy": 0.8806941431670282,
+              "balanced_accuracy": 0.768428597854236,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 68,
+              "confusion_matrix": {
+                "tn": 373,
+                "fp": 35,
+                "fn": 20,
+                "tp": 33
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 0.1
+            },
+            "threshold": -0.06993731664084346,
+            "oof_metrics": {
+              "precision": 0.6756756756756757,
+              "recall": 0.4716981132075472,
+              "f1": 0.5555555555555556,
+              "accuracy": 0.913232104121475,
+              "balanced_accuracy": 0.7211431742508324,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 37,
+              "confusion_matrix": {
+                "tn": 396,
+                "fp": 12,
+                "fn": 28,
+                "tp": 25
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 0.5
+            },
+            "threshold": -0.2507379810149032,
+            "oof_metrics": {
+              "precision": 0.6511627906976745,
+              "recall": 0.5283018867924528,
+              "f1": 0.5833333333333334,
+              "accuracy": 0.913232104121475,
+              "balanced_accuracy": 0.74576859045505,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 43,
+              "confusion_matrix": {
+                "tn": 393,
+                "fp": 15,
+                "fn": 25,
+                "tp": 28
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 1.0
+            },
+            "threshold": -0.32775407741763984,
+            "oof_metrics": {
+              "precision": 0.6170212765957447,
+              "recall": 0.5471698113207547,
+              "f1": 0.58,
+              "accuracy": 0.9088937093275488,
+              "balanced_accuracy": 0.7515260821309656,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 47,
+              "confusion_matrix": {
+                "tn": 390,
+                "fp": 18,
+                "fn": 24,
+                "tp": 29
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 5.0
+            },
+            "threshold": -0.4248573664468377,
+            "oof_metrics": {
+              "precision": 0.5714285714285714,
+              "recall": 0.5283018867924528,
+              "f1": 0.5490196078431373,
+              "accuracy": 0.9002169197396963,
+              "balanced_accuracy": 0.7384156492785794,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 49,
+              "confusion_matrix": {
+                "tn": 387,
+                "fp": 21,
+                "fn": 25,
+                "tp": 28
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 0.01
+            },
+            "threshold": -0.0013505561955523548,
+            "oof_metrics": {
+              "precision": 0.4852941176470588,
+              "recall": 0.6226415094339622,
+              "f1": 0.5454545454545454,
+              "accuracy": 0.8806941431670282,
+              "balanced_accuracy": 0.768428597854236,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 68,
+              "confusion_matrix": {
+                "tn": 373,
+                "fp": 35,
+                "fn": 20,
+                "tp": 33
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 0.1
+            },
+            "threshold": -0.16874250111544709,
+            "oof_metrics": {
+              "precision": 0.48484848484848486,
+              "recall": 0.6037735849056604,
+              "f1": 0.5378151260504201,
+              "accuracy": 0.8806941431670282,
+              "balanced_accuracy": 0.7602201257861635,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 66,
+              "confusion_matrix": {
+                "tn": 374,
+                "fp": 34,
+                "fn": 21,
+                "tp": 32
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 0.5
+            },
+            "threshold": -0.34292340652213293,
+            "oof_metrics": {
+              "precision": 0.5454545454545454,
+              "recall": 0.5660377358490566,
+              "f1": 0.5555555555555556,
+              "accuracy": 0.89587852494577,
+              "balanced_accuracy": 0.7523816130225676,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 55,
+              "confusion_matrix": {
+                "tn": 383,
+                "fp": 25,
+                "fn": 23,
+                "tp": 30
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 1.0
+            },
+            "threshold": -0.38949583954815425,
+            "oof_metrics": {
+              "precision": 0.5471698113207547,
+              "recall": 0.5471698113207547,
+              "f1": 0.5471698113207547,
+              "accuracy": 0.89587852494577,
+              "balanced_accuracy": 0.7441731409544949,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 53,
+              "confusion_matrix": {
+                "tn": 384,
+                "fp": 24,
+                "fn": 24,
+                "tp": 29
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 5.0
+            },
+            "threshold": -0.37527409948635093,
+            "oof_metrics": {
+              "precision": 0.6046511627906976,
+              "recall": 0.49056603773584906,
+              "f1": 0.5416666666666666,
+              "accuracy": 0.9045553145336226,
+              "balanced_accuracy": 0.7244496855345912,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 43,
+              "confusion_matrix": {
+                "tn": 391,
+                "fp": 17,
+                "fn": 27,
+                "tp": 26
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 0.01
+            },
+            "threshold": 0.00031066046438993355,
+            "oof_metrics": {
+              "precision": 0.4473684210526316,
+              "recall": 0.6415094339622641,
+              "f1": 0.5271317829457365,
+              "accuracy": 0.8676789587852495,
+              "balanced_accuracy": 0.769284128745838,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 76,
+              "confusion_matrix": {
+                "tn": 366,
+                "fp": 42,
+                "fn": 19,
+                "tp": 34
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 0.1
+            },
+            "threshold": -0.14403665496088458,
+            "oof_metrics": {
+              "precision": 0.5081967213114754,
+              "recall": 0.5849056603773585,
+              "f1": 0.543859649122807,
+              "accuracy": 0.8872017353579176,
+              "balanced_accuracy": 0.7556881243063263,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 61,
+              "confusion_matrix": {
+                "tn": 378,
+                "fp": 30,
+                "fn": 22,
+                "tp": 31
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 0.5
+            },
+            "threshold": -0.3168140327160006,
+            "oof_metrics": {
+              "precision": 0.5357142857142857,
+              "recall": 0.5660377358490566,
+              "f1": 0.5504587155963303,
+              "accuracy": 0.8937093275488069,
+              "balanced_accuracy": 0.7511561228264891,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 56,
+              "confusion_matrix": {
+                "tn": 382,
+                "fp": 26,
+                "fn": 23,
+                "tp": 30
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 1.0
+            },
+            "threshold": -0.3719545860152861,
+            "oof_metrics": {
+              "precision": 0.5263157894736842,
+              "recall": 0.5660377358490566,
+              "f1": 0.5454545454545454,
+              "accuracy": 0.8915401301518439,
+              "balanced_accuracy": 0.7499306326304107,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 57,
+              "confusion_matrix": {
+                "tn": 381,
+                "fp": 27,
+                "fn": 23,
+                "tp": 30
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 5.0
+            },
+            "threshold": -0.42467061041820486,
+            "oof_metrics": {
+              "precision": 0.5454545454545454,
+              "recall": 0.5660377358490566,
+              "f1": 0.5555555555555556,
+              "accuracy": 0.89587852494577,
+              "balanced_accuracy": 0.7523816130225676,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 55,
+              "confusion_matrix": {
+                "tn": 383,
+                "fp": 25,
+                "fn": 23,
+                "tp": 30
+              },
+              "positive_class_evaluable": true
+            }
+          }
+        ],
+        "random_forest": [
+          {
+            "settings": {
+              "features": "baseline"
+            },
+            "threshold": 0.34,
+            "oof_metrics": {
+              "precision": 0.46153846153846156,
+              "recall": 0.4528301886792453,
+              "f1": 0.45714285714285713,
+              "accuracy": 0.8763557483731019,
+              "balanced_accuracy": 0.6921013688494266,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 52,
+              "confusion_matrix": {
+                "tn": 380,
+                "fp": 28,
+                "fn": 29,
+                "tp": 24
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": null,
+              "max_depth": 10,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.4433126242470045,
+            "oof_metrics": {
+              "precision": 0.5,
+              "recall": 0.39622641509433965,
+              "f1": 0.4421052631578947,
+              "accuracy": 0.8850325379609545,
+              "balanced_accuracy": 0.6723779134295227,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 42,
+              "confusion_matrix": {
+                "tn": 387,
+                "fp": 21,
+                "fn": 32,
+                "tp": 21
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": 150,
+              "max_depth": 10,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.39716139778959114,
+            "oof_metrics": {
+              "precision": 0.3835616438356164,
+              "recall": 0.5283018867924528,
+              "f1": 0.4444444444444444,
+              "accuracy": 0.8481561822125814,
+              "balanced_accuracy": 0.7090038845726969,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 73,
+              "confusion_matrix": {
+                "tn": 363,
+                "fp": 45,
+                "fn": 25,
+                "tp": 28
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": null,
+              "max_depth": 15,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.41406848004446434,
+            "oof_metrics": {
+              "precision": 0.4067796610169492,
+              "recall": 0.4528301886792453,
+              "f1": 0.42857142857142855,
+              "accuracy": 0.8611713665943601,
+              "balanced_accuracy": 0.6835229374768775,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 59,
+              "confusion_matrix": {
+                "tn": 373,
+                "fp": 35,
+                "fn": 29,
+                "tp": 24
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": 150,
+              "max_depth": 15,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.3990701058201058,
+            "oof_metrics": {
+              "precision": 0.3888888888888889,
+              "recall": 0.5283018867924528,
+              "f1": 0.448,
+              "accuracy": 0.8503253796095445,
+              "balanced_accuracy": 0.7102293747687755,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 72,
+              "confusion_matrix": {
+                "tn": 364,
+                "fp": 44,
+                "fn": 25,
+                "tp": 28
+              },
+              "positive_class_evaluable": true
+            }
+          }
+        ],
+        "bert": [
+          {
+            "settings": {
+              "C": 0.01,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.005790300667285919,
+            "oof_metrics": {
+              "precision": 0.37254901960784315,
+              "recall": 0.3584905660377358,
+              "f1": 0.36538461538461536,
+              "accuracy": 0.8568329718004338,
+              "balanced_accuracy": 0.6400295967443581,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 51,
+              "confusion_matrix": {
+                "tn": 376,
+                "fp": 32,
+                "fn": 34,
+                "tp": 19
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 0.1,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.05208189785480499,
+            "oof_metrics": {
+              "precision": 0.40425531914893614,
+              "recall": 0.3584905660377358,
+              "f1": 0.38,
+              "accuracy": 0.8655097613882863,
+              "balanced_accuracy": 0.6449315575286718,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 47,
+              "confusion_matrix": {
+                "tn": 380,
+                "fp": 28,
+                "fn": 34,
+                "tp": 19
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 1.0,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.07832849025726318,
+            "oof_metrics": {
+              "precision": 0.2692307692307692,
+              "recall": 0.5283018867924528,
+              "f1": 0.35668789808917195,
+              "accuracy": 0.7809110629067245,
+              "balanced_accuracy": 0.6710136884942657,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 104,
+              "confusion_matrix": {
+                "tn": 332,
+                "fp": 76,
+                "fn": 25,
+                "tp": 28
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 10.0,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.25707340240478516,
+            "oof_metrics": {
+              "precision": 0.3116883116883117,
+              "recall": 0.4528301886792453,
+              "f1": 0.36923076923076925,
+              "accuracy": 0.8221258134490239,
+              "balanced_accuracy": 0.6614641139474657,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 77,
+              "confusion_matrix": {
+                "tn": 355,
+                "fp": 53,
+                "fn": 29,
+                "tp": 24
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 100.0,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.0,
+            "oof_metrics": {
+              "precision": 0.3088235294117647,
+              "recall": 0.39622641509433965,
+              "f1": 0.34710743801652894,
+              "accuracy": 0.8286334056399133,
+              "balanced_accuracy": 0.6405151683314836,
+              "support_positive": 53,
+              "support_negative": 408,
+              "predicted_positive": 68,
+              "confusion_matrix": {
+                "tn": 361,
+                "fp": 47,
+                "fn": 32,
+                "tp": 21
+              },
+              "positive_class_evaluable": true
+            }
+          }
+        ]
+      },
+      "selected": {
+        "svm": {
+          "settings": {
+            "features": "word",
+            "min_df": 2,
+            "C": 0.5
+          },
+          "threshold": -0.2507379810149032,
+          "oof_metrics": {
+            "precision": 0.6511627906976745,
+            "recall": 0.5283018867924528,
+            "f1": 0.5833333333333334,
+            "accuracy": 0.913232104121475,
+            "balanced_accuracy": 0.74576859045505,
+            "support_positive": 53,
+            "support_negative": 408,
+            "predicted_positive": 43,
+            "confusion_matrix": {
+              "tn": 393,
+              "fp": 15,
+              "fn": 25,
+              "tp": 28
+            },
+            "positive_class_evaluable": true
+          }
+        },
+        "random_forest": {
+          "settings": {
+            "features": "baseline"
+          },
+          "threshold": 0.34,
+          "oof_metrics": {
+            "precision": 0.46153846153846156,
+            "recall": 0.4528301886792453,
+            "f1": 0.45714285714285713,
+            "accuracy": 0.8763557483731019,
+            "balanced_accuracy": 0.6921013688494266,
+            "support_positive": 53,
+            "support_negative": 408,
+            "predicted_positive": 52,
+            "confusion_matrix": {
+              "tn": 380,
+              "fp": 28,
+              "fn": 29,
+              "tp": 24
+            },
+            "positive_class_evaluable": true
+          }
+        },
+        "bert": {
+          "settings": {
+            "C": 0.1,
+            "class_weight": "balanced"
+          },
+          "threshold": 0.05208189785480499,
+          "oof_metrics": {
+            "precision": 0.40425531914893614,
+            "recall": 0.3584905660377358,
+            "f1": 0.38,
+            "accuracy": 0.8655097613882863,
+            "balanced_accuracy": 0.6449315575286718,
+            "support_positive": 53,
+            "support_negative": 408,
+            "predicted_positive": 47,
+            "confusion_matrix": {
+              "tn": 380,
+              "fp": 28,
+              "fn": 34,
+              "tp": 19
+            },
+            "positive_class_evaluable": true
+          }
+        }
+      }
+    },
+    "label_ceo": {
+      "fold_seed": 42,
+      "folds": [
+        {
+          "training_rows": 368,
+          "validation_rows": 93,
+          "validation_positives": 6,
+          "validation_ids": [
+            "startup_interviews_000061",
+            "startup_interviews_000062",
+            "startup_interviews_000063",
+            "startup_interviews_000110",
+            "startup_interviews_000191",
+            "startup_interviews_000192",
+            "startup_interviews_000193",
+            "startup_interviews_000194",
+            "startup_interviews_000371",
+            "startup_interviews_000372",
+            "startup_interviews_000373",
+            "startup_interviews_000374",
+            "startup_interviews_000375",
+            "startup_interviews_000376",
+            "startup_interviews_000377",
+            "startup_interviews_000378",
+            "startup_interviews_000379",
+            "startup_interviews_000380",
+            "startup_interviews_000381",
+            "startup_interviews_000382",
+            "startup_interviews_000383",
+            "startup_interviews_000384",
+            "startup_interviews_000385",
+            "startup_interviews_000386",
+            "startup_interviews_000387",
+            "startup_interviews_000388",
+            "startup_interviews_000389",
+            "startup_interviews_000390",
+            "startup_interviews_000391",
+            "startup_interviews_000392",
+            "startup_interviews_000393",
+            "startup_interviews_000394",
+            "startup_interviews_000395",
+            "startup_interviews_000396",
+            "startup_interviews_000397",
+            "startup_interviews_000398",
+            "startup_interviews_000399",
+            "startup_interviews_000400",
+            "startup_interviews_000401",
+            "startup_interviews_000402",
+            "startup_interviews_000403",
+            "startup_interviews_000404",
+            "startup_interviews_000405",
+            "startup_interviews_000406",
+            "startup_interviews_000407",
+            "startup_interviews_000408",
+            "startup_interviews_000409",
+            "startup_interviews_000410",
+            "startup_interviews_000411",
+            "startup_interviews_000412",
+            "startup_interviews_000413",
+            "startup_interviews_000414",
+            "startup_interviews_000415",
+            "startup_interviews_000416",
+            "startup_interviews_000417",
+            "startup_interviews_000418",
+            "startup_interviews_000419",
+            "startup_interviews_000421",
+            "startup_interviews_000422",
+            "startup_interviews_000423",
+            "startup_interviews_000424",
+            "startup_interviews_000425",
+            "startup_interviews_000426",
+            "startup_interviews_000427",
+            "startup_interviews_000428",
+            "startup_interviews_000429",
+            "startup_interviews_000444",
+            "startup_interviews_000445",
+            "startup_interviews_000446",
+            "startup_interviews_000447",
+            "startup_interviews_000448",
+            "startup_interviews_000449",
+            "startup_interviews_000450",
+            "startup_interviews_000472",
+            "startup_interviews_000473",
+            "startup_interviews_000474",
+            "startup_interviews_000475",
+            "startup_interviews_000476",
+            "startup_interviews_000477",
+            "pilot_interviews_000021",
+            "pilot_interviews_000022",
+            "pilot_interviews_000023",
+            "external_ip_002",
+            "external_ip_005",
+            "external_ceo_013",
+            "external_ceo_017",
+            "external_pos_ip_005",
+            "external_boundary_ceo_002",
+            "external_mid_ip_001",
+            "external_mid_ip_007",
+            "founder_repair_circle_001",
+            "founder_recycleye_001",
+            "founder_recycleye_002"
+          ]
+        },
+        {
+          "training_rows": 368,
+          "validation_rows": 93,
+          "validation_positives": 6,
+          "validation_ids": [
+            "startup_interviews_000007",
+            "startup_interviews_000008",
+            "startup_interviews_000009",
+            "startup_interviews_000010",
+            "startup_interviews_000011",
+            "startup_interviews_000012",
+            "startup_interviews_000013",
+            "startup_interviews_000014",
+            "startup_interviews_000015",
+            "startup_interviews_000016",
+            "startup_interviews_000017",
+            "startup_interviews_000018",
+            "startup_interviews_000019",
+            "startup_interviews_000020",
+            "startup_interviews_000021",
+            "startup_interviews_000022",
+            "startup_interviews_000023",
+            "startup_interviews_000024",
+            "startup_interviews_000025",
+            "startup_interviews_000042",
+            "startup_interviews_000043",
+            "startup_interviews_000044",
+            "startup_interviews_000045",
+            "startup_interviews_000046",
+            "startup_interviews_000047",
+            "startup_interviews_000048",
+            "startup_interviews_000049",
+            "startup_interviews_000050",
+            "startup_interviews_000064",
+            "startup_interviews_000065",
+            "startup_interviews_000066",
+            "startup_interviews_000067",
+            "startup_interviews_000068",
+            "startup_interviews_000069",
+            "startup_interviews_000090",
+            "startup_interviews_000091",
+            "startup_interviews_000105",
+            "startup_interviews_000106",
+            "startup_interviews_000107",
+            "startup_interviews_000108",
+            "startup_interviews_000109",
+            "startup_interviews_000153",
+            "startup_interviews_000154",
+            "startup_interviews_000155",
+            "startup_interviews_000156",
+            "startup_interviews_000157",
+            "startup_interviews_000158",
+            "startup_interviews_000159",
+            "startup_interviews_000160",
+            "startup_interviews_000161",
+            "startup_interviews_000162",
+            "startup_interviews_000163",
+            "startup_interviews_000195",
+            "startup_interviews_000196",
+            "startup_interviews_000197",
+            "startup_interviews_000198",
+            "startup_interviews_000199",
+            "startup_interviews_000200",
+            "startup_interviews_000420",
+            "startup_interviews_000430",
+            "startup_interviews_000431",
+            "startup_interviews_000451",
+            "startup_interviews_000452",
+            "startup_interviews_000453",
+            "startup_interviews_000454",
+            "startup_interviews_000455",
+            "startup_interviews_000456",
+            "startup_interviews_000457",
+            "startup_interviews_000458",
+            "startup_interviews_000459",
+            "startup_interviews_000460",
+            "startup_interviews_000535",
+            "startup_interviews_000536",
+            "startup_interviews_000537",
+            "startup_interviews_000538",
+            "startup_interviews_000539",
+            "startup_interviews_000540",
+            "startup_interviews_000541",
+            "startup_interviews_000542",
+            "pilot_interviews_000009",
+            "pilot_interviews_000010",
+            "pilot_interviews_000011",
+            "external_go_007",
+            "external_go_012",
+            "external_ceo_015",
+            "external_ceo_018",
+            "external_pos_ip_001",
+            "external_pos_ip_006",
+            "external_boundary_ceo_001",
+            "external_boundary_ceo_004",
+            "external_mid_ceo_015",
+            "external_mid_ceo_017",
+            "founder_evrnu_001"
+          ]
+        },
+        {
+          "training_rows": 368,
+          "validation_rows": 93,
+          "validation_positives": 6,
+          "validation_ids": [
+            "startup_interviews_000092",
+            "startup_interviews_000093",
+            "startup_interviews_000094",
+            "startup_interviews_000095",
+            "startup_interviews_000096",
+            "startup_interviews_000097",
+            "startup_interviews_000098",
+            "startup_interviews_000099",
+            "startup_interviews_000100",
+            "startup_interviews_000101",
+            "startup_interviews_000102",
+            "startup_interviews_000103",
+            "startup_interviews_000104",
+            "startup_interviews_000143",
+            "startup_interviews_000144",
+            "startup_interviews_000145",
+            "startup_interviews_000146",
+            "startup_interviews_000147",
+            "startup_interviews_000148",
+            "startup_interviews_000149",
+            "startup_interviews_000150",
+            "startup_interviews_000151",
+            "startup_interviews_000152",
+            "startup_interviews_000220",
+            "startup_interviews_000221",
+            "startup_interviews_000222",
+            "startup_interviews_000223",
+            "startup_interviews_000255",
+            "startup_interviews_000256",
+            "startup_interviews_000257",
+            "startup_interviews_000258",
+            "startup_interviews_000259",
+            "startup_interviews_000260",
+            "startup_interviews_000261",
+            "startup_interviews_000262",
+            "startup_interviews_000263",
+            "startup_interviews_000264",
+            "startup_interviews_000265",
+            "startup_interviews_000266",
+            "startup_interviews_000267",
+            "startup_interviews_000268",
+            "startup_interviews_000269",
+            "startup_interviews_000270",
+            "startup_interviews_000271",
+            "startup_interviews_000272",
+            "startup_interviews_000273",
+            "startup_interviews_000274",
+            "startup_interviews_000296",
+            "startup_interviews_000462",
+            "startup_interviews_000463",
+            "startup_interviews_000464",
+            "startup_interviews_000465",
+            "startup_interviews_000466",
+            "startup_interviews_000467",
+            "startup_interviews_000468",
+            "startup_interviews_000469",
+            "startup_interviews_000470",
+            "startup_interviews_000471",
+            "startup_interviews_000487",
+            "startup_interviews_000488",
+            "startup_interviews_000489",
+            "startup_interviews_000490",
+            "startup_interviews_000491",
+            "startup_interviews_000508",
+            "startup_interviews_000509",
+            "startup_interviews_000510",
+            "startup_interviews_000511",
+            "startup_interviews_000512",
+            "startup_interviews_000513",
+            "startup_interviews_000517",
+            "startup_interviews_000518",
+            "startup_interviews_000519",
+            "startup_interviews_000520",
+            "startup_interviews_000521",
+            "startup_interviews_000522",
+            "startup_interviews_000523",
+            "startup_interviews_000524",
+            "startup_interviews_000543",
+            "startup_interviews_000544",
+            "startup_interviews_000545",
+            "external_ip_001",
+            "external_ip_004",
+            "external_ip_006",
+            "external_pos_ip_008",
+            "external_pos_ceo_009",
+            "external_pos_ceo_012",
+            "external_pos_ceo_014",
+            "external_boundary_ceo_003",
+            "external_mid_ceo_014",
+            "founder_library_of_things_001",
+            "founder_olio_001",
+            "profile_bureo_001",
+            "founder_bureo_002"
+          ]
+        },
+        {
+          "training_rows": 370,
+          "validation_rows": 91,
+          "validation_positives": 5,
+          "validation_ids": [
+            "startup_interviews_000070",
+            "startup_interviews_000071",
+            "startup_interviews_000072",
+            "startup_interviews_000073",
+            "startup_interviews_000074",
+            "startup_interviews_000075",
+            "startup_interviews_000164",
+            "startup_interviews_000176",
+            "startup_interviews_000177",
+            "startup_interviews_000178",
+            "startup_interviews_000179",
+            "startup_interviews_000180",
+            "startup_interviews_000181",
+            "startup_interviews_000182",
+            "startup_interviews_000183",
+            "startup_interviews_000184",
+            "startup_interviews_000185",
+            "startup_interviews_000186",
+            "startup_interviews_000187",
+            "startup_interviews_000188",
+            "startup_interviews_000189",
+            "startup_interviews_000190",
+            "startup_interviews_000219",
+            "startup_interviews_000224",
+            "startup_interviews_000225",
+            "startup_interviews_000226",
+            "startup_interviews_000227",
+            "startup_interviews_000228",
+            "startup_interviews_000229",
+            "startup_interviews_000233",
+            "startup_interviews_000234",
+            "startup_interviews_000235",
+            "startup_interviews_000236",
+            "startup_interviews_000237",
+            "startup_interviews_000238",
+            "startup_interviews_000239",
+            "startup_interviews_000240",
+            "startup_interviews_000241",
+            "startup_interviews_000242",
+            "startup_interviews_000243",
+            "startup_interviews_000244",
+            "startup_interviews_000297",
+            "startup_interviews_000298",
+            "startup_interviews_000299",
+            "startup_interviews_000300",
+            "startup_interviews_000301",
+            "startup_interviews_000302",
+            "startup_interviews_000303",
+            "startup_interviews_000304",
+            "startup_interviews_000305",
+            "startup_interviews_000306",
+            "startup_interviews_000307",
+            "startup_interviews_000308",
+            "startup_interviews_000309",
+            "startup_interviews_000310",
+            "startup_interviews_000311",
+            "startup_interviews_000338",
+            "startup_interviews_000339",
+            "startup_interviews_000340",
+            "startup_interviews_000341",
+            "startup_interviews_000342",
+            "startup_interviews_000343",
+            "startup_interviews_000344",
+            "startup_interviews_000345",
+            "startup_interviews_000346",
+            "startup_interviews_000347",
+            "startup_interviews_000348",
+            "startup_interviews_000349",
+            "startup_interviews_000350",
+            "startup_interviews_000351",
+            "startup_interviews_000352",
+            "startup_interviews_000353",
+            "startup_interviews_000354",
+            "startup_interviews_000546",
+            "startup_interviews_000547",
+            "startup_interviews_000548",
+            "startup_interviews_000549",
+            "startup_interviews_000550",
+            "startup_interviews_000551",
+            "startup_interviews_000552",
+            "startup_interviews_000553",
+            "pilot_interviews_000025",
+            "external_ceo_014",
+            "external_ceo_016",
+            "external_pos_ceo_010",
+            "external_pos_ceo_013",
+            "external_mid_ip_004",
+            "external_mid_ip_005",
+            "external_mid_ip_011",
+            "external_mid_ip_012",
+            "external_mid_ceo_016"
+          ]
+        },
+        {
+          "training_rows": 370,
+          "validation_rows": 91,
+          "validation_positives": 5,
+          "validation_ids": [
+            "startup_interviews_000001",
+            "startup_interviews_000002",
+            "startup_interviews_000003",
+            "startup_interviews_000004",
+            "startup_interviews_000005",
+            "startup_interviews_000006",
+            "startup_interviews_000076",
+            "startup_interviews_000137",
+            "startup_interviews_000138",
+            "startup_interviews_000139",
+            "startup_interviews_000140",
+            "startup_interviews_000141",
+            "startup_interviews_000142",
+            "startup_interviews_000166",
+            "startup_interviews_000167",
+            "startup_interviews_000168",
+            "startup_interviews_000169",
+            "startup_interviews_000170",
+            "startup_interviews_000171",
+            "startup_interviews_000172",
+            "startup_interviews_000173",
+            "startup_interviews_000174",
+            "startup_interviews_000175",
+            "startup_interviews_000245",
+            "startup_interviews_000246",
+            "startup_interviews_000247",
+            "startup_interviews_000248",
+            "startup_interviews_000249",
+            "startup_interviews_000250",
+            "startup_interviews_000251",
+            "startup_interviews_000252",
+            "startup_interviews_000253",
+            "startup_interviews_000254",
+            "startup_interviews_000355",
+            "startup_interviews_000356",
+            "startup_interviews_000357",
+            "startup_interviews_000358",
+            "startup_interviews_000359",
+            "startup_interviews_000360",
+            "startup_interviews_000361",
+            "startup_interviews_000362",
+            "startup_interviews_000363",
+            "startup_interviews_000364",
+            "startup_interviews_000365",
+            "startup_interviews_000366",
+            "startup_interviews_000367",
+            "startup_interviews_000368",
+            "startup_interviews_000369",
+            "startup_interviews_000370",
+            "startup_interviews_000432",
+            "startup_interviews_000433",
+            "startup_interviews_000434",
+            "startup_interviews_000435",
+            "startup_interviews_000436",
+            "startup_interviews_000437",
+            "startup_interviews_000438",
+            "startup_interviews_000439",
+            "startup_interviews_000440",
+            "startup_interviews_000441",
+            "startup_interviews_000442",
+            "startup_interviews_000443",
+            "startup_interviews_000492",
+            "startup_interviews_000493",
+            "startup_interviews_000494",
+            "startup_interviews_000495",
+            "startup_interviews_000496",
+            "startup_interviews_000497",
+            "startup_interviews_000498",
+            "startup_interviews_000499",
+            "startup_interviews_000500",
+            "startup_interviews_000501",
+            "startup_interviews_000502",
+            "startup_interviews_000503",
+            "startup_interviews_000504",
+            "startup_interviews_000505",
+            "startup_interviews_000506",
+            "startup_interviews_000507",
+            "startup_interviews_000514",
+            "startup_interviews_000515",
+            "startup_interviews_000516",
+            "external_ip_003",
+            "external_go_008",
+            "external_pos_ip_003",
+            "external_pos_ip_004",
+            "external_pos_ip_007",
+            "external_pos_ceo_011",
+            "external_pos_ceo_015",
+            "external_pos_ceo_016",
+            "external_mid_ip_002",
+            "founder_concular_001",
+            "profile_algramo_001"
+          ]
+        }
+      ],
+      "candidates": {
+        "svm": [
+          {
+            "settings": {
+              "features": "baseline",
+              "C": 1.0
+            },
+            "threshold": -0.3679280944519699,
+            "oof_metrics": {
+              "precision": 0.7777777777777778,
+              "recall": 0.75,
+              "f1": 0.7636363636363637,
+              "accuracy": 0.9718004338394793,
+              "balanced_accuracy": 0.8680715935334873,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 27,
+              "confusion_matrix": {
+                "tn": 427,
+                "fp": 6,
+                "fn": 7,
+                "tp": 21
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 0.01
+            },
+            "threshold": -0.019099239449005732,
+            "oof_metrics": {
+              "precision": 0.6129032258064516,
+              "recall": 0.6785714285714286,
+              "f1": 0.6440677966101694,
+              "accuracy": 0.9544468546637744,
+              "balanced_accuracy": 0.8254289013526889,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 31,
+              "confusion_matrix": {
+                "tn": 421,
+                "fp": 12,
+                "fn": 9,
+                "tp": 19
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 0.1
+            },
+            "threshold": -0.12468786023832369,
+            "oof_metrics": {
+              "precision": 0.625,
+              "recall": 0.7142857142857143,
+              "f1": 0.6666666666666666,
+              "accuracy": 0.9566160520607375,
+              "balanced_accuracy": 0.8432860442098318,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 32,
+              "confusion_matrix": {
+                "tn": 421,
+                "fp": 12,
+                "fn": 8,
+                "tp": 20
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 0.5
+            },
+            "threshold": -0.2245422450836402,
+            "oof_metrics": {
+              "precision": 0.7407407407407407,
+              "recall": 0.7142857142857143,
+              "f1": 0.7272727272727273,
+              "accuracy": 0.9674620390455532,
+              "balanced_accuracy": 0.849059716265259,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 27,
+              "confusion_matrix": {
+                "tn": 426,
+                "fp": 7,
+                "fn": 8,
+                "tp": 20
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 1.0
+            },
+            "threshold": -0.3232083094088215,
+            "oof_metrics": {
+              "precision": 0.75,
+              "recall": 0.75,
+              "f1": 0.75,
+              "accuracy": 0.9696312364425163,
+              "balanced_accuracy": 0.8669168591224019,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 28,
+              "confusion_matrix": {
+                "tn": 426,
+                "fp": 7,
+                "fn": 7,
+                "tp": 21
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "min_df": 2,
+              "C": 5.0
+            },
+            "threshold": -0.3901907251299157,
+            "oof_metrics": {
+              "precision": 0.6774193548387096,
+              "recall": 0.75,
+              "f1": 0.711864406779661,
+              "accuracy": 0.9631236442516269,
+              "balanced_accuracy": 0.8634526558891455,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 31,
+              "confusion_matrix": {
+                "tn": 423,
+                "fp": 10,
+                "fn": 7,
+                "tp": 21
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 0.01
+            },
+            "threshold": 0.008393224104591396,
+            "oof_metrics": {
+              "precision": 0.6470588235294118,
+              "recall": 0.7857142857142857,
+              "f1": 0.7096774193548387,
+              "accuracy": 0.9609544468546638,
+              "balanced_accuracy": 0.8790003299241174,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 34,
+              "confusion_matrix": {
+                "tn": 421,
+                "fp": 12,
+                "fn": 6,
+                "tp": 22
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 0.1
+            },
+            "threshold": -0.13756684350627296,
+            "oof_metrics": {
+              "precision": 0.65,
+              "recall": 0.9285714285714286,
+              "f1": 0.7647058823529411,
+              "accuracy": 0.96529284164859,
+              "balanced_accuracy": 0.948119432530518,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 40,
+              "confusion_matrix": {
+                "tn": 419,
+                "fp": 14,
+                "fn": 2,
+                "tp": 26
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 0.5
+            },
+            "threshold": -0.32186471792417415,
+            "oof_metrics": {
+              "precision": 0.7272727272727273,
+              "recall": 0.8571428571428571,
+              "f1": 0.7868852459016393,
+              "accuracy": 0.9718004338394793,
+              "balanced_accuracy": 0.9181788188716595,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 33,
+              "confusion_matrix": {
+                "tn": 424,
+                "fp": 9,
+                "fn": 4,
+                "tp": 24
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 1.0
+            },
+            "threshold": -0.4485890967136069,
+            "oof_metrics": {
+              "precision": 0.675,
+              "recall": 0.9642857142857143,
+              "f1": 0.7941176470588235,
+              "accuracy": 0.9696312364425163,
+              "balanced_accuracy": 0.9671313097987463,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 40,
+              "confusion_matrix": {
+                "tn": 420,
+                "fp": 13,
+                "fn": 1,
+                "tp": 27
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 2,
+              "C": 5.0
+            },
+            "threshold": -0.5142312314923618,
+            "oof_metrics": {
+              "precision": 0.675,
+              "recall": 0.9642857142857143,
+              "f1": 0.7941176470588235,
+              "accuracy": 0.9696312364425163,
+              "balanced_accuracy": 0.9671313097987463,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 40,
+              "confusion_matrix": {
+                "tn": 420,
+                "fp": 13,
+                "fn": 1,
+                "tp": 27
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 0.01
+            },
+            "threshold": -0.0282185447837439,
+            "oof_metrics": {
+              "precision": 0.5531914893617021,
+              "recall": 0.9285714285714286,
+              "f1": 0.6933333333333334,
+              "accuracy": 0.9501084598698482,
+              "balanced_accuracy": 0.9400362916529199,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 47,
+              "confusion_matrix": {
+                "tn": 412,
+                "fp": 21,
+                "fn": 2,
+                "tp": 26
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 0.1
+            },
+            "threshold": -0.15080441910002806,
+            "oof_metrics": {
+              "precision": 0.5813953488372093,
+              "recall": 0.8928571428571429,
+              "f1": 0.704225352112676,
+              "accuracy": 0.9544468546637744,
+              "balanced_accuracy": 0.9256433520290334,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 43,
+              "confusion_matrix": {
+                "tn": 415,
+                "fp": 18,
+                "fn": 3,
+                "tp": 25
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 0.5
+            },
+            "threshold": -0.1408089217195227,
+            "oof_metrics": {
+              "precision": 0.9047619047619048,
+              "recall": 0.6785714285714286,
+              "f1": 0.7755102040816326,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.8369762454635434,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 21,
+              "confusion_matrix": {
+                "tn": 431,
+                "fp": 2,
+                "fn": 9,
+                "tp": 19
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 1.0
+            },
+            "threshold": -0.16864401149878513,
+            "oof_metrics": {
+              "precision": 0.9047619047619048,
+              "recall": 0.6785714285714286,
+              "f1": 0.7755102040816326,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.8369762454635434,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 21,
+              "confusion_matrix": {
+                "tn": 431,
+                "fp": 2,
+                "fn": 9,
+                "tp": 19
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word+char",
+              "min_df": 3,
+              "C": 5.0
+            },
+            "threshold": -0.4818441059938815,
+            "oof_metrics": {
+              "precision": 0.7222222222222222,
+              "recall": 0.9285714285714286,
+              "f1": 0.8125,
+              "accuracy": 0.9739696312364425,
+              "balanced_accuracy": 0.9527383701748597,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 36,
+              "confusion_matrix": {
+                "tn": 423,
+                "fp": 10,
+                "fn": 2,
+                "tp": 26
+              },
+              "positive_class_evaluable": true
+            }
+          }
+        ],
+        "random_forest": [
+          {
+            "settings": {
+              "features": "baseline"
+            },
+            "threshold": 0.5866666666666667,
+            "oof_metrics": {
+              "precision": 0.8333333333333334,
+              "recall": 0.5357142857142857,
+              "f1": 0.6521739130434783,
+              "accuracy": 0.96529284164859,
+              "balanced_accuracy": 0.7643929396238864,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 18,
+              "confusion_matrix": {
+                "tn": 430,
+                "fp": 3,
+                "fn": 13,
+                "tp": 15
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": null,
+              "max_depth": 10,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.6810446175192982,
+            "oof_metrics": {
+              "precision": 0.40625,
+              "recall": 0.9285714285714286,
+              "f1": 0.5652173913043478,
+              "accuracy": 0.913232104121475,
+              "balanced_accuracy": 0.9204058066644671,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 64,
+              "confusion_matrix": {
+                "tn": 395,
+                "fp": 38,
+                "fn": 2,
+                "tp": 26
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": 150,
+              "max_depth": 10,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.3897681634631483,
+            "oof_metrics": {
+              "precision": 0.5208333333333334,
+              "recall": 0.8928571428571429,
+              "f1": 0.6578947368421053,
+              "accuracy": 0.9436008676789588,
+              "balanced_accuracy": 0.9198696799736061,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 48,
+              "confusion_matrix": {
+                "tn": 410,
+                "fp": 23,
+                "fn": 3,
+                "tp": 25
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": null,
+              "max_depth": 15,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.7347992454731764,
+            "oof_metrics": {
+              "precision": 0.45652173913043476,
+              "recall": 0.75,
+              "f1": 0.5675675675675675,
+              "accuracy": 0.93058568329718,
+              "balanced_accuracy": 0.8461316397228638,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 46,
+              "confusion_matrix": {
+                "tn": 408,
+                "fp": 25,
+                "fn": 7,
+                "tp": 21
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "features": "word",
+              "svd": 150,
+              "max_depth": 15,
+              "min_samples_leaf": 3
+            },
+            "threshold": 0.3897550505050505,
+            "oof_metrics": {
+              "precision": 0.5208333333333334,
+              "recall": 0.8928571428571429,
+              "f1": 0.6578947368421053,
+              "accuracy": 0.9436008676789588,
+              "balanced_accuracy": 0.9198696799736061,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 48,
+              "confusion_matrix": {
+                "tn": 410,
+                "fp": 23,
+                "fn": 3,
+                "tp": 25
+              },
+              "positive_class_evaluable": true
+            }
+          }
+        ],
+        "bert": [
+          {
+            "settings": {
+              "C": 0.01,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.05136360228061676,
+            "oof_metrics": {
+              "precision": 0.6388888888888888,
+              "recall": 0.8214285714285714,
+              "f1": 0.71875,
+              "accuracy": 0.9609544468546638,
+              "balanced_accuracy": 0.8957027383701748,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 36,
+              "confusion_matrix": {
+                "tn": 420,
+                "fp": 13,
+                "fn": 5,
+                "tp": 23
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 0.1,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.3550237715244293,
+            "oof_metrics": {
+              "precision": 0.6764705882352942,
+              "recall": 0.8214285714285714,
+              "f1": 0.7419354838709677,
+              "accuracy": 0.96529284164859,
+              "balanced_accuracy": 0.8980122071923458,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 34,
+              "confusion_matrix": {
+                "tn": 422,
+                "fp": 11,
+                "fn": 5,
+                "tp": 23
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 1.0,
+              "class_weight": "balanced"
+            },
+            "threshold": 1.0831027030944824,
+            "oof_metrics": {
+              "precision": 0.7931034482758621,
+              "recall": 0.8214285714285714,
+              "f1": 0.8070175438596491,
+              "accuracy": 0.9761388286334056,
+              "balanced_accuracy": 0.903785879247773,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 29,
+              "confusion_matrix": {
+                "tn": 427,
+                "fp": 6,
+                "fn": 5,
+                "tp": 23
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 10.0,
+              "class_weight": "balanced"
+            },
+            "threshold": 0.5694822072982788,
+            "oof_metrics": {
+              "precision": 0.7647058823529411,
+              "recall": 0.9285714285714286,
+              "f1": 0.8387096774193549,
+              "accuracy": 0.9783080260303688,
+              "balanced_accuracy": 0.9550478389970307,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 34,
+              "confusion_matrix": {
+                "tn": 425,
+                "fp": 8,
+                "fn": 2,
+                "tp": 26
+              },
+              "positive_class_evaluable": true
+            }
+          },
+          {
+            "settings": {
+              "C": 100.0,
+              "class_weight": "balanced"
+            },
+            "threshold": -0.20928680896759033,
+            "oof_metrics": {
+              "precision": 0.7941176470588235,
+              "recall": 0.9642857142857143,
+              "f1": 0.8709677419354839,
+              "accuracy": 0.982646420824295,
+              "balanced_accuracy": 0.974059716265259,
+              "support_positive": 28,
+              "support_negative": 433,
+              "predicted_positive": 34,
+              "confusion_matrix": {
+                "tn": 426,
+                "fp": 7,
+                "fn": 1,
+                "tp": 27
+              },
+              "positive_class_evaluable": true
+            }
+          }
+        ]
+      },
+      "selected": {
+        "svm": {
+          "settings": {
+            "features": "word+char",
+            "min_df": 3,
+            "C": 5.0
+          },
+          "threshold": -0.4818441059938815,
+          "oof_metrics": {
+            "precision": 0.7222222222222222,
+            "recall": 0.9285714285714286,
+            "f1": 0.8125,
+            "accuracy": 0.9739696312364425,
+            "balanced_accuracy": 0.9527383701748597,
+            "support_positive": 28,
+            "support_negative": 433,
+            "predicted_positive": 36,
+            "confusion_matrix": {
+              "tn": 423,
+              "fp": 10,
+              "fn": 2,
+              "tp": 26
+            },
+            "positive_class_evaluable": true
+          }
+        },
+        "random_forest": {
+          "settings": {
+            "features": "word",
+            "svd": 150,
+            "max_depth": 10,
+            "min_samples_leaf": 3
+          },
+          "threshold": 0.3897681634631483,
+          "oof_metrics": {
+            "precision": 0.5208333333333334,
+            "recall": 0.8928571428571429,
+            "f1": 0.6578947368421053,
+            "accuracy": 0.9436008676789588,
+            "balanced_accuracy": 0.9198696799736061,
+            "support_positive": 28,
+            "support_negative": 433,
+            "predicted_positive": 48,
+            "confusion_matrix": {
+              "tn": 410,
+              "fp": 23,
+              "fn": 3,
+              "tp": 25
+            },
+            "positive_class_evaluable": true
+          }
+        },
+        "bert": {
+          "settings": {
+            "C": 100.0,
+            "class_weight": "balanced"
+          },
+          "threshold": -0.20928680896759033,
+          "oof_metrics": {
+            "precision": 0.7941176470588235,
+            "recall": 0.9642857142857143,
+            "f1": 0.8709677419354839,
+            "accuracy": 0.982646420824295,
+            "balanced_accuracy": 0.974059716265259,
+            "support_positive": 28,
+            "support_negative": 433,
+            "predicted_positive": 34,
+            "confusion_matrix": {
+              "tn": 426,
+              "fp": 7,
+              "fn": 1,
+              "tp": 27
+            },
+            "positive_class_evaluable": true
+          }
+        }
+      }
+    }
+  },
+  "test_results": [
+    {
+      "label": "label_ip",
+      "model": "svm",
+      "f1": 0.8,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "true_positives": 4,
+      "test_positives": 6,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "true_negatives": 162
+    },
+    {
+      "label": "label_ip",
+      "model": "random_forest",
+      "f1": 0.5,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "true_positives": 2,
+      "test_positives": 6,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "true_negatives": 162
+    },
+    {
+      "label": "label_ip",
+      "model": "bert",
+      "f1": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "true_positives": 0,
+      "test_positives": 6,
+      "false_positives": 0,
+      "false_negatives": 6,
+      "true_negatives": 162
+    },
+    {
+      "label": "label_go",
+      "model": "svm",
+      "f1": 0.4117647058823529,
+      "precision": 0.35,
+      "recall": 0.5,
+      "true_positives": 7,
+      "test_positives": 14,
+      "false_positives": 13,
+      "false_negatives": 7,
+      "true_negatives": 141
+    },
+    {
+      "label": "label_go",
+      "model": "random_forest",
+      "f1": 0.35714285714285715,
+      "precision": 0.35714285714285715,
+      "recall": 0.35714285714285715,
+      "true_positives": 5,
+      "test_positives": 14,
+      "false_positives": 9,
+      "false_negatives": 9,
+      "true_negatives": 145
+    },
+    {
+      "label": "label_go",
+      "model": "bert",
+      "f1": 0.36363636363636365,
+      "precision": 0.3157894736842105,
+      "recall": 0.42857142857142855,
+      "true_positives": 6,
+      "test_positives": 14,
+      "false_positives": 13,
+      "false_negatives": 8,
+      "true_negatives": 141
+    },
+    {
+      "label": "label_ceo",
+      "model": "svm",
+      "f1": 0.75,
+      "precision": 0.6,
+      "recall": 1.0,
+      "true_positives": 3,
+      "test_positives": 3,
+      "false_positives": 2,
+      "false_negatives": 0,
+      "true_negatives": 163
+    },
+    {
+      "label": "label_ceo",
+      "model": "random_forest",
+      "f1": 0.46153846153846156,
+      "precision": 0.3,
+      "recall": 1.0,
+      "true_positives": 3,
+      "test_positives": 3,
+      "false_positives": 7,
+      "false_negatives": 0,
+      "true_negatives": 158
+    },
+    {
+      "label": "label_ceo",
+      "model": "bert",
+      "f1": 0.8571428571428571,
+      "precision": 0.75,
+      "recall": 1.0,
+      "true_positives": 3,
+      "test_positives": 3,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "true_negatives": 164
+    }
+  ]
+}

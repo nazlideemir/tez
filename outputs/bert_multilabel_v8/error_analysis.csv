@@ -1,0 +1,110 @@
+﻿label,model,sample_id,error,score,threshold,token_count,bert_input_truncated,label_origin,source_title
+label_ip,svm,startup_interviews_000296,FN,-0.4216325559156989,0.0,1164,True,preexisting,"Sept.  23, 1997"
+label_ip,svm,startup_interviews_000346,FN,-0.3838089218357048,0.0,634,True,preexisting,"How to Start a Startup (Sam Altman, Dustin Moskovitz) - Wait"
+label_ip,svm,startup_interviews_000401,FN,-0.22671848329783717,0.0,167,False,preexisting,50 Entrepreneurs share priceless advice - 31) Dennis Crowley - foursquare
+label_ip,svm,external_mid_ip_005,FP,0.03579616660321183,0.0,20,False,ai_annotation,Angela Belcher — Infinite MIT
+label_ip,svm,external_mid_ip_009,FN,-0.08374306532070287,0.0,22,False,ai_annotation,Austin Guevara — Salesforce Admins
+label_ip,random_forest,startup_interviews_000296,FN,0.11512316690321893,0.5425125230138453,1164,True,preexisting,"Sept.  23, 1997"
+label_ip,random_forest,startup_interviews_000346,FN,0.18109945556039908,0.5425125230138453,634,True,preexisting,"How to Start a Startup (Sam Altman, Dustin Moskovitz) - Wait"
+label_ip,random_forest,startup_interviews_000401,FN,0.24129637208066224,0.5425125230138453,167,False,preexisting,50 Entrepreneurs share priceless advice - 31) Dennis Crowley - foursquare
+label_ip,random_forest,external_mid_ip_005,FP,0.64959048194345,0.5425125230138453,20,False,ai_annotation,Angela Belcher — Infinite MIT
+label_ip,random_forest,external_mid_ip_009,FN,0.2002170219476667,0.5425125230138453,22,False,ai_annotation,Austin Guevara — Salesforce Admins
+label_ip,bert,startup_interviews_000296,FN,-0.5264745950698853,0.2969769835472107,1164,True,preexisting,"Sept.  23, 1997"
+label_ip,bert,startup_interviews_000346,FN,-0.39680400490760803,0.2969769835472107,634,True,preexisting,"How to Start a Startup (Sam Altman, Dustin Moskovitz) - Wait"
+label_ip,bert,startup_interviews_000401,FN,-0.3239622414112091,0.2969769835472107,167,False,preexisting,50 Entrepreneurs share priceless advice - 31) Dennis Crowley - foursquare
+label_ip,bert,pilot_interviews_000025,FP,0.3685379922389984,0.2969769835472107,5,False,preexisting,Nimbus – William Diggins
+label_ip,bert,external_mid_ip_005,FP,0.5772454738616943,0.2969769835472107,20,False,ai_annotation,Angela Belcher — Infinite MIT
+label_go,svm,startup_interviews_000018,FN,-0.9692240792608589,-0.25973761359904723,958,True,ai_annotation,How to Launch (Again and Again) - Online communities
+label_go,svm,startup_interviews_000049,FP,-0.01962892186889975,-0.25973761359904723,1119,True,ai_annotation,Setting KPIs and Goals ｜ Startup School - KPIs and Prioritization for an Early-Stage Startup
+label_go,svm,startup_interviews_000104,FP,-0.17324437348358857,-0.25973761359904723,703,True,ai_annotation,How to Start a Hard Tech Startup with Sam Altman @ MIT - Why Software
+label_go,svm,startup_interviews_000109,FN,-0.4798597751585995,-0.25973761359904723,693,True,preexisting,"The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator - Ordinary vs Extraordinary Copying those around you and expecting success"
+label_go,svm,startup_interviews_000133,FN,-0.5852020043537828,-0.25973761359904723,58,False,preexisting,How to Succeed with a Startup - Huge if it works
+label_go,svm,startup_interviews_000170,FN,-0.43254463805024024,-0.25973761359904723,1123,True,preexisting,All About Pivoting - Finding a better idea
+label_go,svm,startup_interviews_000194,FP,-0.15355279898892538,-0.25973761359904723,415,True,preexisting,How to Get and Evaluate Startup Ideas ｜ Startup School - How to come up with startup ideas
+label_go,svm,startup_interviews_000226,FP,-0.05772404547143495,-0.25973761359904723,202,False,ai_annotation,How to Improve Conversion Rates - Introduction
+label_go,svm,startup_interviews_000282,FN,-0.2895472363920101,-0.25973761359904723,579,True,preexisting,How To Find Product Market Fit - Beyond Product Market Fit
+label_go,svm,startup_interviews_000430,FP,-0.1349835526138452,-0.25973761359904723,852,True,preexisting,Managing Startup Finances - Undervaluing expenses
+label_go,svm,external_go_007,FN,-0.31593493017436913,-0.25973761359904723,27,False,ai_annotation,D. Ellinas — Enterprise Europe Network
+label_go,random_forest,startup_interviews_000018,FN,0.25333333333333335,0.3,958,True,ai_annotation,How to Launch (Again and Again) - Online communities
+label_go,random_forest,startup_interviews_000049,FP,0.5066666666666667,0.3,1119,True,ai_annotation,Setting KPIs and Goals ｜ Startup School - KPIs and Prioritization for an Early-Stage Startup
+label_go,random_forest,startup_interviews_000104,FP,0.36,0.3,703,True,ai_annotation,How to Start a Hard Tech Startup with Sam Altman @ MIT - Why Software
+label_go,random_forest,startup_interviews_000109,FN,0.25666666666666665,0.3,693,True,preexisting,"The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator - Ordinary vs Extraordinary Copying those around you and expecting success"
+label_go,random_forest,startup_interviews_000133,FN,0.07666666666666666,0.3,58,False,preexisting,How to Succeed with a Startup - Huge if it works
+label_go,random_forest,startup_interviews_000151,FP,0.37666666666666665,0.3,919,True,ai_annotation,Nine Business Models and the Metrics Investors Want - Ecommerce
+label_go,random_forest,startup_interviews_000170,FN,0.29,0.3,1123,True,preexisting,All About Pivoting - Finding a better idea
+label_go,random_forest,startup_interviews_000224,FP,0.3566666666666667,0.3,1607,True,preexisting,How to Improve Conversion Rates - Real-world examples
+label_go,random_forest,startup_interviews_000296,FP,0.31666666666666665,0.3,1164,True,preexisting,"Sept.  23, 1997"
+label_go,random_forest,startup_interviews_000365,FN,0.25666666666666665,0.3,345,True,preexisting,How to Set KPIs and Goals - Secondary metrics
+label_go,random_forest,startup_interviews_000366,FP,0.31333333333333335,0.3,416,True,preexisting,How to Set KPIs and Goals - KPIs for bio and hardtech businesses
+label_go,random_forest,startup_interviews_000430,FP,0.39666666666666667,0.3,852,True,preexisting,Managing Startup Finances - Undervaluing expenses
+label_go,random_forest,startup_interviews_000438,FP,0.3,0.3,771,True,ai_annotation,How Startup Fundraising Works ｜ Startup School - The need to raise money before starting a startup
+label_go,random_forest,startup_interviews_000442,FP,0.31,0.3,949,True,preexisting,How Startup Fundraising Works ｜ Startup School - My startup need to be impressive to raise money
+label_go,random_forest,external_go_007,FN,0.27,0.3,27,False,ai_annotation,D. Ellinas — Enterprise Europe Network
+label_go,bert,startup_interviews_000018,FN,-1.8073173761367798,0.7458853721618652,958,True,ai_annotation,How to Launch (Again and Again) - Online communities
+label_go,bert,startup_interviews_000085,FN,0.12525010108947754,0.7458853721618652,326,True,preexisting,How to Evaluate Startup Ideas - The insight
+label_go,bert,startup_interviews_000087,FN,-0.4174172878265381,0.7458853721618652,652,True,preexisting,How to Evaluate Startup Ideas - Example： Wufoo
+label_go,bert,startup_interviews_000101,FN,-1.3264801502227783,0.7458853721618652,1716,True,preexisting,How to Start a Hard Tech Startup with Sam Altman @ MIT - Why Y Combinator
+label_go,bert,startup_interviews_000104,FP,1.1141912937164307,0.7458853721618652,703,True,ai_annotation,How to Start a Hard Tech Startup with Sam Altman @ MIT - Why Software
+label_go,bert,startup_interviews_000109,FN,-0.6454448699951172,0.7458853721618652,693,True,preexisting,"The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator - Ordinary vs Extraordinary Copying those around you and expecting success"
+label_go,bert,startup_interviews_000133,FN,0.23311448097229004,0.7458853721618652,58,False,preexisting,How to Succeed with a Startup - Huge if it works
+label_go,bert,startup_interviews_000170,FN,-1.6278178691864014,0.7458853721618652,1123,True,preexisting,All About Pivoting - Finding a better idea
+label_go,bert,startup_interviews_000178,FP,0.8278024196624756,0.7458853721618652,114,False,preexisting,How to Build An MVP ｜ Startup School - Examples - Software MVP
+label_go,bert,startup_interviews_000184,FP,0.8817050457000732,0.7458853721618652,374,True,preexisting,How to Build An MVP ｜ Startup School - Build an MVP Quickly
+label_go,bert,startup_interviews_000328,FP,1.2168128490447998,0.7458853721618652,345,True,preexisting,Advice for Hard-tech and Biotech Founders - A better fundraising plan
+label_go,bert,startup_interviews_000365,FN,-0.17273449897766113,0.7458853721618652,345,True,preexisting,How to Set KPIs and Goals - Secondary metrics
+label_go,bert,startup_interviews_000430,FP,0.9952030181884766,0.7458853721618652,852,True,preexisting,Managing Startup Finances - Undervaluing expenses
+label_go,bert,startup_interviews_000510,FP,1.9727694988250732,0.7458853721618652,120,False,preexisting,Startup Business Models and Pricing ｜ Startup School - Wrap-up - Key pricing insights
+label_go,bert,startup_interviews_000518,FN,0.27826714515686035,0.7458853721618652,523,True,preexisting,Growth for Startups - Paid growth
+label_go,bert,external_go_007,FN,-1.2916125059127808,0.7458853721618652,27,False,ai_annotation,D. Ellinas — Enterprise Europe Network
+label_ceo,svm,pilot_interviews_000023,FN,-0.5583621821379268,-0.552061795720462,10,False,preexisting,Francie – Anna Woodruff
+label_ceo,svm,external_ceo_017,FP,-0.3526797045306465,-0.552061795720462,33,False,ai_annotation,European Union — Eurostat
+label_ceo,svm,external_mid_ceo_016,FP,-0.39808416840794414,-0.552061795720462,26,False,ai_annotation,Smurfit Westrock — Smurfit Westrock
+label_ceo,random_forest,startup_interviews_000424,FP,0.4,0.3933333333333333,10,False,preexisting,Tips For Technical Startup Founders ｜ Startup School - Outro
+label_ceo,random_forest,external_go_007,FP,0.5366666666666666,0.3933333333333333,27,False,ai_annotation,D. Ellinas — Enterprise Europe Network
+label_ceo,random_forest,external_go_009,FP,0.43,0.3933333333333333,17,False,ai_annotation,The Pentagon Food Group — Companies House
+label_ceo,random_forest,external_ceo_017,FP,0.4266666666666667,0.3933333333333333,33,False,ai_annotation,European Union — Eurostat
+label_ceo,random_forest,external_mid_ip_005,FP,0.42333333333333334,0.3933333333333333,20,False,ai_annotation,Angela Belcher — Infinite MIT
+label_ceo,random_forest,founder_concular_001,FN,0.31,0.3933333333333333,31,False,ai_labeled,Dominik Campanella – Concular
+label_ceo,bert,pilot_interviews_000023,FN,-1.3393218517303467,-0.19861584901809692,10,False,preexisting,Francie – Anna Woodruff
+label_ceo,bert,external_go_007,FP,-0.07293999195098877,-0.19861584901809692,27,False,ai_annotation,D. Ellinas — Enterprise Europe Network
+label_ceo,bert,external_mid_ceo_016,FP,2.35449481010437,-0.19861584901809692,26,False,ai_annotation,Smurfit Westrock — Smurfit Westrock
+label_ip,bert_finetuned,startup_interviews_000296,FN,-2.418462038040161,0.13757163286209106,1164,True,preexisting,"Sept.  23, 1997"
+label_ip,bert_finetuned,startup_interviews_000346,FN,-2.3739070892333984,0.13757163286209106,634,True,preexisting,"How to Start a Startup (Sam Altman, Dustin Moskovitz) - Wait"
+label_ip,bert_finetuned,startup_interviews_000401,FN,-2.4432060718536377,0.13757163286209106,167,False,preexisting,50 Entrepreneurs share priceless advice - 31) Dennis Crowley - foursquare
+label_ip,bert_finetuned,external_pos_ceo_009,FP,0.18054914474487305,0.13757163286209106,24,False,ai_annotation,Green Pulse Health — European Circular Economy Stakeholder Platform
+label_ip,bert_finetuned,external_pos_ceo_016,FP,0.28561052680015564,0.13757163286209106,18,False,ai_annotation,Akra — European Circular Economy Stakeholder Platform
+label_ip,bert_finetuned,external_mid_ip_005,FP,0.5263465642929077,0.13757163286209106,20,False,ai_annotation,Angela Belcher — Infinite MIT
+label_go,bert_finetuned,startup_interviews_000018,FN,-1.3332444429397583,-0.38860854506492615,958,True,ai_annotation,How to Launch (Again and Again) - Online communities
+label_go,bert_finetuned,startup_interviews_000087,FN,-0.925883412361145,-0.38860854506492615,652,True,preexisting,How to Evaluate Startup Ideas - Example： Wufoo
+label_go,bert_finetuned,startup_interviews_000101,FN,-1.333012580871582,-0.38860854506492615,1716,True,preexisting,How to Start a Hard Tech Startup with Sam Altman @ MIT - Why Y Combinator
+label_go,bert_finetuned,startup_interviews_000109,FN,-0.8474526405334473,-0.38860854506492615,693,True,preexisting,"The 5 things that kill startups after their seed rounds with Michael Seibel, CEO of Y Combinator - Ordinary vs Extraordinary Copying those around you and expecting success"
+label_go,bert_finetuned,startup_interviews_000133,FN,-0.7977719306945801,-0.38860854506492615,58,False,preexisting,How to Succeed with a Startup - Huge if it works
+label_go,bert_finetuned,startup_interviews_000170,FN,-1.2017890214920044,-0.38860854506492615,1123,True,preexisting,All About Pivoting - Finding a better idea
+label_go,bert_finetuned,startup_interviews_000184,FP,-0.161296084523201,-0.38860854506492615,374,True,preexisting,How to Build An MVP ｜ Startup School - Build an MVP Quickly
+label_go,bert_finetuned,startup_interviews_000194,FP,-0.36500084400177,-0.38860854506492615,415,True,preexisting,How to Get and Evaluate Startup Ideas ｜ Startup School - How to come up with startup ideas
+label_go,bert_finetuned,startup_interviews_000226,FP,-0.27293264865875244,-0.38860854506492615,202,False,ai_annotation,How to Improve Conversion Rates - Introduction
+label_go,bert_finetuned,startup_interviews_000306,FP,-0.3143170475959778,-0.38860854506492615,273,True,preexisting,Modern Startup Funding - Bridge Financing
+label_go,bert_finetuned,startup_interviews_000328,FP,-0.31736356019973755,-0.38860854506492615,345,True,preexisting,Advice for Hard-tech and Biotech Founders - A better fundraising plan
+label_go,bert_finetuned,startup_interviews_000365,FN,-0.6292833089828491,-0.38860854506492615,345,True,preexisting,How to Set KPIs and Goals - Secondary metrics
+label_go,bert_finetuned,startup_interviews_000430,FP,-0.2980400323867798,-0.38860854506492615,852,True,preexisting,Managing Startup Finances - Undervaluing expenses
+label_go,bert_finetuned,startup_interviews_000463,FP,-0.385458767414093,-0.38860854506492615,510,True,preexisting,Should You Start A Startup？ ｜ Startup School - As a curious founder ask ＂What do I have to lose＂？
+label_go,bert_finetuned,pilot_interviews_000022,FP,-0.28995054960250854,-0.38860854506492615,14,False,preexisting,Francie – Anna Woodruff
+label_go,bert_finetuned,pilot_interviews_000023,FP,-0.20779262483119965,-0.38860854506492615,10,False,preexisting,Francie – Anna Woodruff
+label_go,bert_finetuned,pilot_interviews_000025,FP,-0.19995467364788055,-0.38860854506492615,5,False,preexisting,Nimbus – William Diggins
+label_go,bert_finetuned,external_ip_003,FP,0.15935319662094116,-0.38860854506492615,29,False,ai_annotation,Blake Mycoskie — The Human Upgrade / Dave Asprey
+label_go,bert_finetuned,external_ceo_016,FP,-0.3747796416282654,-0.38860854506492615,29,False,ai_annotation,Viessmann — European Commission EMAS
+label_go,bert_finetuned,external_ceo_017,FP,-0.281815767288208,-0.38860854506492615,33,False,ai_annotation,European Union — Eurostat
+label_go,bert_finetuned,external_pos_ip_001,FP,0.3360038995742798,-0.38860854506492615,13,False,ai_annotation,Lanny Smoot — ACM SIGGRAPH
+label_go,bert_finetuned,external_pos_ceo_011,FP,-0.3237435221672058,-0.38860854506492615,21,False,ai_annotation,REkrabička — European Circular Economy Stakeholder Platform
+label_go,bert_finetuned,external_pos_ceo_016,FP,-0.1708148717880249,-0.38860854506492615,18,False,ai_annotation,Akra — European Circular Economy Stakeholder Platform
+label_go,bert_finetuned,external_mid_ip_005,FP,-0.0421028733253479,-0.38860854506492615,20,False,ai_annotation,Angela Belcher — Infinite MIT
+label_go,bert_finetuned,external_mid_ip_009,FP,0.1016102209687233,-0.38860854506492615,22,False,ai_annotation,Austin Guevara — Salesforce Admins
+label_go,bert_finetuned,external_mid_ceo_016,FP,-0.3575558364391327,-0.38860854506492615,26,False,ai_annotation,Smurfit Westrock — Smurfit Westrock
+label_go,bert_finetuned,founder_concular_001,FP,-0.3570265769958496,-0.38860854506492615,31,False,ai_labeled,Dominik Campanella – Concular
+label_ceo,bert_finetuned,external_ip_003,FP,-0.07634276151657104,-0.339150071144104,29,False,ai_annotation,Blake Mycoskie — The Human Upgrade / Dave Asprey
+label_ceo,bert_finetuned,external_go_007,FP,0.592139720916748,-0.339150071144104,27,False,ai_annotation,D. Ellinas — Enterprise Europe Network
+label_ceo,bert_finetuned,external_go_009,FP,0.5383016467094421,-0.339150071144104,17,False,ai_annotation,The Pentagon Food Group — Companies House
+label_ceo,bert_finetuned,external_ceo_017,FP,0.4073207378387451,-0.339150071144104,33,False,ai_annotation,European Union — Eurostat
+label_ceo,bert_finetuned,external_pos_ip_001,FP,0.18311341106891632,-0.339150071144104,13,False,ai_annotation,Lanny Smoot — ACM SIGGRAPH
+label_ceo,bert_finetuned,external_mid_ip_009,FP,-0.06753095984458923,-0.339150071144104,22,False,ai_annotation,Austin Guevara — Salesforce Admins
+label_ceo,bert_finetuned,external_mid_ceo_016,FP,0.6365996599197388,-0.339150071144104,26,False,ai_annotation,Smurfit Westrock — Smurfit Westrock

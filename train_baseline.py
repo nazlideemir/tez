@@ -291,7 +291,7 @@ def evaluate(input_path: Path, output_dir: Path, test_size: float, seed: int,
     for split, indices in (("train", train_indices), ("test", test_indices)):
         for i in indices:
             assignments[groups[i]] = split
-    manifest = {"input_sha256": report["input_sha256"], "seed": seed,
+    manifest = {"input_sha256": report["input_sha256"], "seed": seed, "group_field": group_field,
                 "rows": [{"record_id": r["_record_id"], "record_index": r["_record_index"],
                           "source_group": r["_source_group"], "split_group": r["_split_group"],
                           "split": assignments[r["_split_group"]]} for r in all_rows],

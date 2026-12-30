@@ -1,0 +1,28 @@
+﻿sample_id,entity,focus_label,source_url,label,model,expected,predicted,score,threshold
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_go,svm,1,0,-0.4463803206600425,-0.2507379810149032
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_go,svm,0,1,-0.23639636130924901,-0.2507379810149032
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_go,svm,0,0,-0.7433847194981044,-0.2507379810149032
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_go,svm,1,1,0.007016995818154403,-0.2507379810149032
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_go,svm,0,0,-0.6057660303366253,-0.2507379810149032
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_go,svm,1,1,0.39237477878265514,-0.2507379810149032
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_go,svm,1,1,0.2076277790585791,-0.2507379810149032
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_go,svm,0,0,-0.6623979889647632,-0.2507379810149032
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_go,svm,1,0,-0.33641858327206164,-0.2507379810149032
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_go,random_forest,1,0,0.22666666666666666,0.34
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_go,random_forest,0,0,0.08666666666666667,0.34
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_go,random_forest,0,0,0.06333333333333334,0.34
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_go,random_forest,1,0,0.22,0.34
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_go,random_forest,0,0,0.12,0.34
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_go,random_forest,1,0,0.33,0.34
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_go,random_forest,1,0,0.31,0.34
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_go,random_forest,0,0,0.056666666666666664,0.34
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_go,random_forest,1,0,0.15333333333333332,0.34
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_go,bert,1,0,-0.06976757943630219,0.05208189785480499
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_go,bert,0,0,-0.05364224314689636,0.05208189785480499
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_go,bert,0,0,-0.013816773891448975,0.05208189785480499
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_go,bert,1,0,-0.032994210720062256,0.05208189785480499
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_go,bert,0,0,-0.08226461708545685,0.05208189785480499
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_go,bert,1,0,-0.10005542635917664,0.05208189785480499
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_go,bert,1,0,-0.05716036260128021,0.05208189785480499
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_go,bert,0,0,0.003042072057723999,0.05208189785480499
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_go,bert,1,0,-0.10628074407577515,0.05208189785480499

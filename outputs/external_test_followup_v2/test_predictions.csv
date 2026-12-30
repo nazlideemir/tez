@@ -1,0 +1,271 @@
+﻿sample_id,entity,focus_label,source_url,label,model,expected,predicted,score,threshold
+external_followup_001,Patagonia,CE_O,https://www.patagonia.com/trade-in/,label_ip,svm,0,0,-0.22328809006132339,-0.02317404328123568
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_ip,svm,0,0,-0.25640638007783373,-0.02317404328123568
+external_followup_003,Herb Schorr,IP,https://archive.computerhistory.org/resources/access/text/2020/05/102740331-05-01-acc.pdf,label_ip,svm,1,0,-0.11828608347964939,-0.02317404328123568
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_ip,svm,0,0,-0.14139540635908687,-0.02317404328123568
+external_followup_005,Ralph Baer,IP,https://archive.computerhistory.org/resources/text/Oral_History/Baer_Ralph_1/Baer_Ralph_1and2.2006.102657972_final.pdf,label_ip,svm,1,0,-0.055824421281940054,-0.02317404328123568
+external_followup_006,Decathlon,CE_O,https://www.decathlon.co.uk/circularity/buy-back,label_ip,svm,0,0,-0.25543108680063,-0.02317404328123568
+external_followup_007,Richard Bayles,IP,https://archive.computerhistory.org/resources/access/text/2013/03/102701990-05-01-acc.pdf,label_ip,svm,0,1,0.06418695224058218,-0.02317404328123568
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_ip,svm,0,0,-0.19205689645642812,-0.02317404328123568
+external_followup_009,Columbia Sportswear,CE_O,https://www.columbia.com/t/responsibility/places/,label_ip,svm,0,0,-0.25402289985068105,-0.02317404328123568
+external_followup_010,Doug Carlston,IP,https://archive.computerhistory.org/resources/text/Oral_History/Carlston_Doug/Carlston_Doug_1.oral_history.2004.102658043.pdf,label_ip,svm,0,0,-0.17326835118707082,-0.02317404328123568
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_ip,svm,0,0,-0.20337030889192262,-0.02317404328123568
+external_followup_012,Lowe’s,CE_O,https://corporate.lowes.com/our-responsibilities/our-path-net-zero,label_ip,svm,0,0,-0.1923926758867485,-0.02317404328123568
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_ip,svm,0,0,-0.23847303901708436,-0.02317404328123568
+external_followup_014,Glenn Henry,IP,https://archive.computerhistory.org/resources/access/text/2018/12/102738381-05-01-acc.pdf,label_ip,svm,0,1,0.08295341334884654,-0.02317404328123568
+external_followup_015,Siemens Healthineers,CE_O,https://www.siemens-healthineers.com/en-uk/social-value-model,label_ip,svm,0,0,-0.1996028117529265,-0.02317404328123568
+external_followup_016,Philips,CE_O,https://www.usa.philips.com/c-e/general/generic-articles/refurbished-products,label_ip,svm,0,0,-0.19422316124114972,-0.02317404328123568
+external_followup_017,Gary Starkweather,IP,https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf,label_ip,svm,1,1,0.1723546921820088,-0.02317404328123568
+external_followup_018,Best Buy,CE_O,https://corporate.bestbuy.com/sustainability/operations/,label_ip,svm,0,0,-0.217496228427646,-0.02317404328123568
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_ip,svm,0,0,-0.21245546738758525,-0.02317404328123568
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_ip,svm,0,0,-0.24867463294456815,-0.02317404328123568
+external_followup_021,REI Co-op,CE_O,https://www.rei.com/used/faq,label_ip,svm,0,0,-0.1738413420833682,-0.02317404328123568
+external_followup_022,Rachel Wurmbrand,IP,https://www.unlv.edu/igi/cgi,label_ip,svm,1,1,0.34454355245905555,-0.02317404328123568
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_ip,svm,0,0,-0.20225762213753484,-0.02317404328123568
+external_followup_024,William Regitz,IP,https://archive.computerhistory.org/resources/text/Oral_History/Regitz_Bill/102658288.05.01.pdf,label_ip,svm,0,1,-0.013342656316178064,-0.02317404328123568
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_ip,svm,0,0,-0.19278012576241557,-0.02317404328123568
+manual_002,Cordry Creative,IP,https://www.womenonbusiness.com/5-lessons-i-learned-after-one-year-as-a-small-business-owner/,label_ip,svm,0,0,-0.1695873779508922,-0.02317404328123568
+manual_003,RareForm,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ip,svm,0,0,-0.21109526954306862,-0.02317404328123568
+manual_004,Fire Fighter Turn Out Bags,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ip,svm,0,0,-0.19652273575790252,-0.02317404328123568
+manual_005,PittMoss,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ip,svm,0,0,-0.19033775550117607,-0.02317404328123568
+manual_006,Coachtopia,CE_O,https://singapore.coach.com/coachtopia/circular-craft/materials,label_ip,svm,0,0,-0.2461082310492159,-0.02317404328123568
+external_followup_001,Patagonia,CE_O,https://www.patagonia.com/trade-in/,label_ip,random_forest,0,0,0.19333333333333333,0.3466666666666667
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_ip,random_forest,0,0,0.12666666666666668,0.3466666666666667
+external_followup_003,Herb Schorr,IP,https://archive.computerhistory.org/resources/access/text/2020/05/102740331-05-01-acc.pdf,label_ip,random_forest,1,0,0.25,0.3466666666666667
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_ip,random_forest,0,0,0.3,0.3466666666666667
+external_followup_005,Ralph Baer,IP,https://archive.computerhistory.org/resources/text/Oral_History/Baer_Ralph_1/Baer_Ralph_1and2.2006.102657972_final.pdf,label_ip,random_forest,1,1,0.38,0.3466666666666667
+external_followup_006,Decathlon,CE_O,https://www.decathlon.co.uk/circularity/buy-back,label_ip,random_forest,0,0,0.13333333333333333,0.3466666666666667
+external_followup_007,Richard Bayles,IP,https://archive.computerhistory.org/resources/access/text/2013/03/102701990-05-01-acc.pdf,label_ip,random_forest,0,0,0.24333333333333335,0.3466666666666667
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_ip,random_forest,0,0,0.14666666666666667,0.3466666666666667
+external_followup_009,Columbia Sportswear,CE_O,https://www.columbia.com/t/responsibility/places/,label_ip,random_forest,0,0,0.13,0.3466666666666667
+external_followup_010,Doug Carlston,IP,https://archive.computerhistory.org/resources/text/Oral_History/Carlston_Doug/Carlston_Doug_1.oral_history.2004.102658043.pdf,label_ip,random_forest,0,0,0.14666666666666667,0.3466666666666667
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_ip,random_forest,0,0,0.24666666666666667,0.3466666666666667
+external_followup_012,Lowe’s,CE_O,https://corporate.lowes.com/our-responsibilities/our-path-net-zero,label_ip,random_forest,0,0,0.16,0.3466666666666667
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_ip,random_forest,0,0,0.13333333333333333,0.3466666666666667
+external_followup_014,Glenn Henry,IP,https://archive.computerhistory.org/resources/access/text/2018/12/102738381-05-01-acc.pdf,label_ip,random_forest,0,0,0.22666666666666666,0.3466666666666667
+external_followup_015,Siemens Healthineers,CE_O,https://www.siemens-healthineers.com/en-uk/social-value-model,label_ip,random_forest,0,0,0.17333333333333334,0.3466666666666667
+external_followup_016,Philips,CE_O,https://www.usa.philips.com/c-e/general/generic-articles/refurbished-products,label_ip,random_forest,0,0,0.21,0.3466666666666667
+external_followup_017,Gary Starkweather,IP,https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf,label_ip,random_forest,1,1,0.4766666666666667,0.3466666666666667
+external_followup_018,Best Buy,CE_O,https://corporate.bestbuy.com/sustainability/operations/,label_ip,random_forest,0,0,0.19666666666666666,0.3466666666666667
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_ip,random_forest,0,0,0.16666666666666666,0.3466666666666667
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_ip,random_forest,0,0,0.12,0.3466666666666667
+external_followup_021,REI Co-op,CE_O,https://www.rei.com/used/faq,label_ip,random_forest,0,0,0.23333333333333334,0.3466666666666667
+external_followup_022,Rachel Wurmbrand,IP,https://www.unlv.edu/igi/cgi,label_ip,random_forest,1,1,0.7466666666666667,0.3466666666666667
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_ip,random_forest,0,0,0.18,0.3466666666666667
+external_followup_024,William Regitz,IP,https://archive.computerhistory.org/resources/text/Oral_History/Regitz_Bill/102658288.05.01.pdf,label_ip,random_forest,0,0,0.18666666666666668,0.3466666666666667
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_ip,random_forest,0,0,0.13333333333333333,0.3466666666666667
+manual_002,Cordry Creative,IP,https://www.womenonbusiness.com/5-lessons-i-learned-after-one-year-as-a-small-business-owner/,label_ip,random_forest,0,0,0.26,0.3466666666666667
+manual_003,RareForm,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ip,random_forest,0,0,0.25,0.3466666666666667
+manual_004,Fire Fighter Turn Out Bags,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ip,random_forest,0,0,0.21,0.3466666666666667
+manual_005,PittMoss,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ip,random_forest,0,0,0.19666666666666666,0.3466666666666667
+manual_006,Coachtopia,CE_O,https://singapore.coach.com/coachtopia/circular-craft/materials,label_ip,random_forest,0,0,0.09,0.3466666666666667
+external_followup_001,Patagonia,CE_O,https://www.patagonia.com/trade-in/,label_ip,bert,0,0,-3.530003070831299,1.8556005954742432
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_ip,bert,0,0,-3.330799102783203,1.8556005954742432
+external_followup_003,Herb Schorr,IP,https://archive.computerhistory.org/resources/access/text/2020/05/102740331-05-01-acc.pdf,label_ip,bert,1,1,1.9904770851135254,1.8556005954742432
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_ip,bert,0,0,-3.702314615249634,1.8556005954742432
+external_followup_005,Ralph Baer,IP,https://archive.computerhistory.org/resources/text/Oral_History/Baer_Ralph_1/Baer_Ralph_1and2.2006.102657972_final.pdf,label_ip,bert,1,1,2.423281669616699,1.8556005954742432
+external_followup_006,Decathlon,CE_O,https://www.decathlon.co.uk/circularity/buy-back,label_ip,bert,0,0,-4.554095268249512,1.8556005954742432
+external_followup_007,Richard Bayles,IP,https://archive.computerhistory.org/resources/access/text/2013/03/102701990-05-01-acc.pdf,label_ip,bert,0,0,-1.4512399435043335,1.8556005954742432
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_ip,bert,0,0,-2.8846592903137207,1.8556005954742432
+external_followup_009,Columbia Sportswear,CE_O,https://www.columbia.com/t/responsibility/places/,label_ip,bert,0,0,-0.4910445213317871,1.8556005954742432
+external_followup_010,Doug Carlston,IP,https://archive.computerhistory.org/resources/text/Oral_History/Carlston_Doug/Carlston_Doug_1.oral_history.2004.102658043.pdf,label_ip,bert,0,0,-0.9718234539031982,1.8556005954742432
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_ip,bert,0,0,-2.3221631050109863,1.8556005954742432
+external_followup_012,Lowe’s,CE_O,https://corporate.lowes.com/our-responsibilities/our-path-net-zero,label_ip,bert,0,0,-1.6730477809906006,1.8556005954742432
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_ip,bert,0,0,-1.9020063877105713,1.8556005954742432
+external_followup_014,Glenn Henry,IP,https://archive.computerhistory.org/resources/access/text/2018/12/102738381-05-01-acc.pdf,label_ip,bert,0,0,-0.7551195621490479,1.8556005954742432
+external_followup_015,Siemens Healthineers,CE_O,https://www.siemens-healthineers.com/en-uk/social-value-model,label_ip,bert,0,0,-2.281785249710083,1.8556005954742432
+external_followup_016,Philips,CE_O,https://www.usa.philips.com/c-e/general/generic-articles/refurbished-products,label_ip,bert,0,0,-2.869631290435791,1.8556005954742432
+external_followup_017,Gary Starkweather,IP,https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf,label_ip,bert,1,1,4.533329963684082,1.8556005954742432
+external_followup_018,Best Buy,CE_O,https://corporate.bestbuy.com/sustainability/operations/,label_ip,bert,0,0,-1.9150261878967285,1.8556005954742432
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_ip,bert,0,0,-2.4223968982696533,1.8556005954742432
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_ip,bert,0,0,-1.5401232242584229,1.8556005954742432
+external_followup_021,REI Co-op,CE_O,https://www.rei.com/used/faq,label_ip,bert,0,0,-6.142694473266602,1.8556005954742432
+external_followup_022,Rachel Wurmbrand,IP,https://www.unlv.edu/igi/cgi,label_ip,bert,1,1,2.882565498352051,1.8556005954742432
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_ip,bert,0,0,-2.164691686630249,1.8556005954742432
+external_followup_024,William Regitz,IP,https://archive.computerhistory.org/resources/text/Oral_History/Regitz_Bill/102658288.05.01.pdf,label_ip,bert,0,0,0.8137407302856445,1.8556005954742432
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_ip,bert,0,0,-0.7771856784820557,1.8556005954742432
+manual_002,Cordry Creative,IP,https://www.womenonbusiness.com/5-lessons-i-learned-after-one-year-as-a-small-business-owner/,label_ip,bert,0,0,0.9276854991912842,1.8556005954742432
+manual_003,RareForm,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ip,bert,0,0,-2.8530526161193848,1.8556005954742432
+manual_004,Fire Fighter Turn Out Bags,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ip,bert,0,0,-3.56856107711792,1.8556005954742432
+manual_005,PittMoss,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ip,bert,0,0,-4.6322550773620605,1.8556005954742432
+manual_006,Coachtopia,CE_O,https://singapore.coach.com/coachtopia/circular-craft/materials,label_ip,bert,0,0,-3.8731746673583984,1.8556005954742432
+external_followup_001,Patagonia,CE_O,https://www.patagonia.com/trade-in/,label_go,svm,0,0,-0.8746009276364961,-0.2507379810149032
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_go,svm,1,0,-0.4463803206600425,-0.2507379810149032
+external_followup_003,Herb Schorr,IP,https://archive.computerhistory.org/resources/access/text/2020/05/102740331-05-01-acc.pdf,label_go,svm,0,0,-0.8420699174692365,-0.2507379810149032
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_go,svm,0,1,-0.23639636130924901,-0.2507379810149032
+external_followup_005,Ralph Baer,IP,https://archive.computerhistory.org/resources/text/Oral_History/Baer_Ralph_1/Baer_Ralph_1and2.2006.102657972_final.pdf,label_go,svm,0,0,-0.7576860129265557,-0.2507379810149032
+external_followup_006,Decathlon,CE_O,https://www.decathlon.co.uk/circularity/buy-back,label_go,svm,0,0,-0.8417729317378704,-0.2507379810149032
+external_followup_007,Richard Bayles,IP,https://archive.computerhistory.org/resources/access/text/2013/03/102701990-05-01-acc.pdf,label_go,svm,0,0,-0.7232088377422418,-0.2507379810149032
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_go,svm,0,0,-0.7433847194981044,-0.2507379810149032
+external_followup_009,Columbia Sportswear,CE_O,https://www.columbia.com/t/responsibility/places/,label_go,svm,0,0,-0.4282607347332439,-0.2507379810149032
+external_followup_010,Doug Carlston,IP,https://archive.computerhistory.org/resources/text/Oral_History/Carlston_Doug/Carlston_Doug_1.oral_history.2004.102658043.pdf,label_go,svm,0,0,-0.7080093066549886,-0.2507379810149032
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_go,svm,1,1,0.007016995818154403,-0.2507379810149032
+external_followup_012,Lowe’s,CE_O,https://corporate.lowes.com/our-responsibilities/our-path-net-zero,label_go,svm,0,0,-0.4440479390567658,-0.2507379810149032
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_go,svm,0,0,-0.6057660303366253,-0.2507379810149032
+external_followup_014,Glenn Henry,IP,https://archive.computerhistory.org/resources/access/text/2018/12/102738381-05-01-acc.pdf,label_go,svm,0,0,-0.8495224713525806,-0.2507379810149032
+external_followup_015,Siemens Healthineers,CE_O,https://www.siemens-healthineers.com/en-uk/social-value-model,label_go,svm,0,0,-0.72576797215108,-0.2507379810149032
+external_followup_016,Philips,CE_O,https://www.usa.philips.com/c-e/general/generic-articles/refurbished-products,label_go,svm,0,0,-0.9024402894733893,-0.2507379810149032
+external_followup_017,Gary Starkweather,IP,https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf,label_go,svm,0,0,-0.8491842076190753,-0.2507379810149032
+external_followup_018,Best Buy,CE_O,https://corporate.bestbuy.com/sustainability/operations/,label_go,svm,0,0,-0.4886010680905647,-0.2507379810149032
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_go,svm,1,1,0.39237477878265514,-0.2507379810149032
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_go,svm,1,1,0.2076277790585791,-0.2507379810149032
+external_followup_021,REI Co-op,CE_O,https://www.rei.com/used/faq,label_go,svm,0,0,-0.7822854570331342,-0.2507379810149032
+external_followup_022,Rachel Wurmbrand,IP,https://www.unlv.edu/igi/cgi,label_go,svm,0,0,-0.9370493380023226,-0.2507379810149032
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_go,svm,0,0,-0.6623979889647632,-0.2507379810149032
+external_followup_024,William Regitz,IP,https://archive.computerhistory.org/resources/text/Oral_History/Regitz_Bill/102658288.05.01.pdf,label_go,svm,0,0,-0.684256105753271,-0.2507379810149032
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_go,svm,1,0,-0.33641858327206164,-0.2507379810149032
+manual_002,Cordry Creative,IP,https://www.womenonbusiness.com/5-lessons-i-learned-after-one-year-as-a-small-business-owner/,label_go,svm,0,0,-0.8518199854299804,-0.2507379810149032
+manual_003,RareForm,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_go,svm,0,0,-0.9723943109579224,-0.2507379810149032
+manual_004,Fire Fighter Turn Out Bags,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_go,svm,0,0,-0.8773641242613933,-0.2507379810149032
+manual_005,PittMoss,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_go,svm,0,0,-0.8503024279489687,-0.2507379810149032
+manual_006,Coachtopia,CE_O,https://singapore.coach.com/coachtopia/circular-craft/materials,label_go,svm,0,0,-0.8091161214097111,-0.2507379810149032
+external_followup_001,Patagonia,CE_O,https://www.patagonia.com/trade-in/,label_go,random_forest,0,0,0.04666666666666667,0.34
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_go,random_forest,1,0,0.22666666666666666,0.34
+external_followup_003,Herb Schorr,IP,https://archive.computerhistory.org/resources/access/text/2020/05/102740331-05-01-acc.pdf,label_go,random_forest,0,0,0.01,0.34
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_go,random_forest,0,0,0.08666666666666667,0.34
+external_followup_005,Ralph Baer,IP,https://archive.computerhistory.org/resources/text/Oral_History/Baer_Ralph_1/Baer_Ralph_1and2.2006.102657972_final.pdf,label_go,random_forest,0,0,0.02666666666666667,0.34
+external_followup_006,Decathlon,CE_O,https://www.decathlon.co.uk/circularity/buy-back,label_go,random_forest,0,0,0.09666666666666666,0.34
+external_followup_007,Richard Bayles,IP,https://archive.computerhistory.org/resources/access/text/2013/03/102701990-05-01-acc.pdf,label_go,random_forest,0,0,0.1,0.34
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_go,random_forest,0,0,0.06333333333333334,0.34
+external_followup_009,Columbia Sportswear,CE_O,https://www.columbia.com/t/responsibility/places/,label_go,random_forest,0,0,0.26666666666666666,0.34
+external_followup_010,Doug Carlston,IP,https://archive.computerhistory.org/resources/text/Oral_History/Carlston_Doug/Carlston_Doug_1.oral_history.2004.102658043.pdf,label_go,random_forest,0,0,0.16,0.34
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_go,random_forest,1,0,0.22,0.34
+external_followup_012,Lowe’s,CE_O,https://corporate.lowes.com/our-responsibilities/our-path-net-zero,label_go,random_forest,0,0,0.22333333333333333,0.34
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_go,random_forest,0,0,0.12,0.34
+external_followup_014,Glenn Henry,IP,https://archive.computerhistory.org/resources/access/text/2018/12/102738381-05-01-acc.pdf,label_go,random_forest,0,0,0.043333333333333335,0.34
+external_followup_015,Siemens Healthineers,CE_O,https://www.siemens-healthineers.com/en-uk/social-value-model,label_go,random_forest,0,0,0.10333333333333333,0.34
+external_followup_016,Philips,CE_O,https://www.usa.philips.com/c-e/general/generic-articles/refurbished-products,label_go,random_forest,0,0,0.02,0.34
+external_followup_017,Gary Starkweather,IP,https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf,label_go,random_forest,0,0,0.0,0.34
+external_followup_018,Best Buy,CE_O,https://corporate.bestbuy.com/sustainability/operations/,label_go,random_forest,0,0,0.11,0.34
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_go,random_forest,1,0,0.33,0.34
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_go,random_forest,1,0,0.31,0.34
+external_followup_021,REI Co-op,CE_O,https://www.rei.com/used/faq,label_go,random_forest,0,0,0.013333333333333334,0.34
+external_followup_022,Rachel Wurmbrand,IP,https://www.unlv.edu/igi/cgi,label_go,random_forest,0,0,0.016666666666666666,0.34
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_go,random_forest,0,0,0.056666666666666664,0.34
+external_followup_024,William Regitz,IP,https://archive.computerhistory.org/resources/text/Oral_History/Regitz_Bill/102658288.05.01.pdf,label_go,random_forest,0,0,0.04,0.34
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_go,random_forest,1,0,0.15333333333333332,0.34
+manual_002,Cordry Creative,IP,https://www.womenonbusiness.com/5-lessons-i-learned-after-one-year-as-a-small-business-owner/,label_go,random_forest,0,0,0.016666666666666666,0.34
+manual_003,RareForm,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_go,random_forest,0,0,0.01,0.34
+manual_004,Fire Fighter Turn Out Bags,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_go,random_forest,0,0,0.0,0.34
+manual_005,PittMoss,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_go,random_forest,0,0,0.006666666666666667,0.34
+manual_006,Coachtopia,CE_O,https://singapore.coach.com/coachtopia/circular-craft/materials,label_go,random_forest,0,0,0.02666666666666667,0.34
+external_followup_001,Patagonia,CE_O,https://www.patagonia.com/trade-in/,label_go,bert,0,0,-0.22254112362861633,0.05208189785480499
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_go,bert,1,0,-0.06976757943630219,0.05208189785480499
+external_followup_003,Herb Schorr,IP,https://archive.computerhistory.org/resources/access/text/2020/05/102740331-05-01-acc.pdf,label_go,bert,0,0,-0.32947635650634766,0.05208189785480499
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_go,bert,0,0,-0.05364224314689636,0.05208189785480499
+external_followup_005,Ralph Baer,IP,https://archive.computerhistory.org/resources/text/Oral_History/Baer_Ralph_1/Baer_Ralph_1and2.2006.102657972_final.pdf,label_go,bert,0,0,-0.21843934059143066,0.05208189785480499
+external_followup_006,Decathlon,CE_O,https://www.decathlon.co.uk/circularity/buy-back,label_go,bert,0,0,-0.17599573731422424,0.05208189785480499
+external_followup_007,Richard Bayles,IP,https://archive.computerhistory.org/resources/access/text/2013/03/102701990-05-01-acc.pdf,label_go,bert,0,0,-0.27867522835731506,0.05208189785480499
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_go,bert,0,0,-0.013816773891448975,0.05208189785480499
+external_followup_009,Columbia Sportswear,CE_O,https://www.columbia.com/t/responsibility/places/,label_go,bert,0,0,-0.19405286014080048,0.05208189785480499
+external_followup_010,Doug Carlston,IP,https://archive.computerhistory.org/resources/text/Oral_History/Carlston_Doug/Carlston_Doug_1.oral_history.2004.102658043.pdf,label_go,bert,0,0,-0.11324948072433472,0.05208189785480499
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_go,bert,1,0,-0.032994210720062256,0.05208189785480499
+external_followup_012,Lowe’s,CE_O,https://corporate.lowes.com/our-responsibilities/our-path-net-zero,label_go,bert,0,0,-0.06134158372879028,0.05208189785480499
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_go,bert,0,0,-0.08226461708545685,0.05208189785480499
+external_followup_014,Glenn Henry,IP,https://archive.computerhistory.org/resources/access/text/2018/12/102738381-05-01-acc.pdf,label_go,bert,0,0,-0.2106519639492035,0.05208189785480499
+external_followup_015,Siemens Healthineers,CE_O,https://www.siemens-healthineers.com/en-uk/social-value-model,label_go,bert,0,0,-0.06552502512931824,0.05208189785480499
+external_followup_016,Philips,CE_O,https://www.usa.philips.com/c-e/general/generic-articles/refurbished-products,label_go,bert,0,0,-0.1257466822862625,0.05208189785480499
+external_followup_017,Gary Starkweather,IP,https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf,label_go,bert,0,0,-0.41712066531181335,0.05208189785480499
+external_followup_018,Best Buy,CE_O,https://corporate.bestbuy.com/sustainability/operations/,label_go,bert,0,0,-0.060525089502334595,0.05208189785480499
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_go,bert,1,0,-0.10005542635917664,0.05208189785480499
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_go,bert,1,0,-0.05716036260128021,0.05208189785480499
+external_followup_021,REI Co-op,CE_O,https://www.rei.com/used/faq,label_go,bert,0,0,-0.26521363854408264,0.05208189785480499
+external_followup_022,Rachel Wurmbrand,IP,https://www.unlv.edu/igi/cgi,label_go,bert,0,0,-0.350141704082489,0.05208189785480499
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_go,bert,0,0,0.003042072057723999,0.05208189785480499
+external_followup_024,William Regitz,IP,https://archive.computerhistory.org/resources/text/Oral_History/Regitz_Bill/102658288.05.01.pdf,label_go,bert,0,0,-0.1595345139503479,0.05208189785480499
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_go,bert,1,0,-0.10628074407577515,0.05208189785480499
+manual_002,Cordry Creative,IP,https://www.womenonbusiness.com/5-lessons-i-learned-after-one-year-as-a-small-business-owner/,label_go,bert,0,0,-0.23870041966438293,0.05208189785480499
+manual_003,RareForm,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_go,bert,0,0,-0.31566694378852844,0.05208189785480499
+manual_004,Fire Fighter Turn Out Bags,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_go,bert,0,0,-0.3108545243740082,0.05208189785480499
+manual_005,PittMoss,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_go,bert,0,0,-0.32753852009773254,0.05208189785480499
+manual_006,Coachtopia,CE_O,https://singapore.coach.com/coachtopia/circular-craft/materials,label_go,bert,0,0,-0.22438089549541473,0.05208189785480499
+external_followup_001,Patagonia,CE_O,https://www.patagonia.com/trade-in/,label_ceo,svm,1,1,-0.3813320729984827,-0.4818441059938815
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_ceo,svm,0,0,-0.7579454259734144,-0.4818441059938815
+external_followup_003,Herb Schorr,IP,https://archive.computerhistory.org/resources/access/text/2020/05/102740331-05-01-acc.pdf,label_ceo,svm,0,1,-0.1453045168149258,-0.4818441059938815
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_ceo,svm,0,0,-0.5101608597048068,-0.4818441059938815
+external_followup_005,Ralph Baer,IP,https://archive.computerhistory.org/resources/text/Oral_History/Baer_Ralph_1/Baer_Ralph_1and2.2006.102657972_final.pdf,label_ceo,svm,0,0,-0.601931494902494,-0.4818441059938815
+external_followup_006,Decathlon,CE_O,https://www.decathlon.co.uk/circularity/buy-back,label_ceo,svm,1,1,-0.004073971851288938,-0.4818441059938815
+external_followup_007,Richard Bayles,IP,https://archive.computerhistory.org/resources/access/text/2013/03/102701990-05-01-acc.pdf,label_ceo,svm,0,0,-0.6303293841166648,-0.4818441059938815
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_ceo,svm,0,1,0.06675389383341337,-0.4818441059938815
+external_followup_009,Columbia Sportswear,CE_O,https://www.columbia.com/t/responsibility/places/,label_ceo,svm,0,0,-0.6718662547795003,-0.4818441059938815
+external_followup_010,Doug Carlston,IP,https://archive.computerhistory.org/resources/text/Oral_History/Carlston_Doug/Carlston_Doug_1.oral_history.2004.102658043.pdf,label_ceo,svm,0,0,-0.4908113683995574,-0.4818441059938815
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_ceo,svm,0,1,-0.05755886920489141,-0.4818441059938815
+external_followup_012,Lowe’s,CE_O,https://corporate.lowes.com/our-responsibilities/our-path-net-zero,label_ceo,svm,0,1,-0.3583548916624546,-0.4818441059938815
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_ceo,svm,0,1,-0.40506650202683947,-0.4818441059938815
+external_followup_014,Glenn Henry,IP,https://archive.computerhistory.org/resources/access/text/2018/12/102738381-05-01-acc.pdf,label_ceo,svm,0,0,-0.8274276805241456,-0.4818441059938815
+external_followup_015,Siemens Healthineers,CE_O,https://www.siemens-healthineers.com/en-uk/social-value-model,label_ceo,svm,0,1,-0.30186893213032395,-0.4818441059938815
+external_followup_016,Philips,CE_O,https://www.usa.philips.com/c-e/general/generic-articles/refurbished-products,label_ceo,svm,1,1,0.20258092839621106,-0.4818441059938815
+external_followup_017,Gary Starkweather,IP,https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf,label_ceo,svm,0,0,-0.5025819333293104,-0.4818441059938815
+external_followup_018,Best Buy,CE_O,https://corporate.bestbuy.com/sustainability/operations/,label_ceo,svm,0,0,-0.5806945608374667,-0.4818441059938815
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_ceo,svm,0,0,-0.8889784364057706,-0.4818441059938815
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_ceo,svm,0,0,-0.9750364779228675,-0.4818441059938815
+external_followup_021,REI Co-op,CE_O,https://www.rei.com/used/faq,label_ceo,svm,1,1,-0.10741870762693945,-0.4818441059938815
+external_followup_022,Rachel Wurmbrand,IP,https://www.unlv.edu/igi/cgi,label_ceo,svm,0,0,-0.539329896023805,-0.4818441059938815
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_ceo,svm,0,1,-0.4803143639831052,-0.4818441059938815
+external_followup_024,William Regitz,IP,https://archive.computerhistory.org/resources/text/Oral_History/Regitz_Bill/102658288.05.01.pdf,label_ceo,svm,0,1,-0.3018761606664841,-0.4818441059938815
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_ceo,svm,0,0,-0.6146168261599897,-0.4818441059938815
+manual_002,Cordry Creative,IP,https://www.womenonbusiness.com/5-lessons-i-learned-after-one-year-as-a-small-business-owner/,label_ceo,svm,0,0,-0.5775517341803633,-0.4818441059938815
+manual_003,RareForm,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ceo,svm,1,1,1.053590444098171,-0.4818441059938815
+manual_004,Fire Fighter Turn Out Bags,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ceo,svm,1,1,0.36456094189078736,-0.4818441059938815
+manual_005,PittMoss,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ceo,svm,1,1,0.38169780625010385,-0.4818441059938815
+manual_006,Coachtopia,CE_O,https://singapore.coach.com/coachtopia/circular-craft/materials,label_ceo,svm,1,1,0.26074758910253226,-0.4818441059938815
+external_followup_001,Patagonia,CE_O,https://www.patagonia.com/trade-in/,label_ceo,random_forest,1,1,0.4759185497108083,0.3897681634631483
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_ceo,random_forest,0,1,0.5137057208645246,0.3897681634631483
+external_followup_003,Herb Schorr,IP,https://archive.computerhistory.org/resources/access/text/2020/05/102740331-05-01-acc.pdf,label_ceo,random_forest,0,1,0.6827173048223717,0.3897681634631483
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_ceo,random_forest,0,1,0.4728625437926906,0.3897681634631483
+external_followup_005,Ralph Baer,IP,https://archive.computerhistory.org/resources/text/Oral_History/Baer_Ralph_1/Baer_Ralph_1and2.2006.102657972_final.pdf,label_ceo,random_forest,0,0,0.1390122319418925,0.3897681634631483
+external_followup_006,Decathlon,CE_O,https://www.decathlon.co.uk/circularity/buy-back,label_ceo,random_forest,1,1,0.7760898990707342,0.3897681634631483
+external_followup_007,Richard Bayles,IP,https://archive.computerhistory.org/resources/access/text/2013/03/102701990-05-01-acc.pdf,label_ceo,random_forest,0,1,0.446669376400815,0.3897681634631483
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_ceo,random_forest,0,1,0.7900731125400636,0.3897681634631483
+external_followup_009,Columbia Sportswear,CE_O,https://www.columbia.com/t/responsibility/places/,label_ceo,random_forest,0,1,0.6795604119161105,0.3897681634631483
+external_followup_010,Doug Carlston,IP,https://archive.computerhistory.org/resources/text/Oral_History/Carlston_Doug/Carlston_Doug_1.oral_history.2004.102658043.pdf,label_ceo,random_forest,0,1,0.7292026290259824,0.3897681634631483
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_ceo,random_forest,0,1,0.6241023672502408,0.3897681634631483
+external_followup_012,Lowe’s,CE_O,https://corporate.lowes.com/our-responsibilities/our-path-net-zero,label_ceo,random_forest,0,1,0.748658996646606,0.3897681634631483
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_ceo,random_forest,0,1,0.6954485490107309,0.3897681634631483
+external_followup_014,Glenn Henry,IP,https://archive.computerhistory.org/resources/access/text/2018/12/102738381-05-01-acc.pdf,label_ceo,random_forest,0,1,0.44625876536192055,0.3897681634631483
+external_followup_015,Siemens Healthineers,CE_O,https://www.siemens-healthineers.com/en-uk/social-value-model,label_ceo,random_forest,0,1,0.6490210424020254,0.3897681634631483
+external_followup_016,Philips,CE_O,https://www.usa.philips.com/c-e/general/generic-articles/refurbished-products,label_ceo,random_forest,1,1,0.6848382934010331,0.3897681634631483
+external_followup_017,Gary Starkweather,IP,https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf,label_ceo,random_forest,0,0,0.3555833495596153,0.3897681634631483
+external_followup_018,Best Buy,CE_O,https://corporate.bestbuy.com/sustainability/operations/,label_ceo,random_forest,0,1,0.6897605151340714,0.3897681634631483
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_ceo,random_forest,0,1,0.7349963860518695,0.3897681634631483
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_ceo,random_forest,0,1,0.6583605834533687,0.3897681634631483
+external_followup_021,REI Co-op,CE_O,https://www.rei.com/used/faq,label_ceo,random_forest,1,1,0.824636728740054,0.3897681634631483
+external_followup_022,Rachel Wurmbrand,IP,https://www.unlv.edu/igi/cgi,label_ceo,random_forest,0,0,0.2072686991181331,0.3897681634631483
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_ceo,random_forest,0,1,0.6875445651836958,0.3897681634631483
+external_followup_024,William Regitz,IP,https://archive.computerhistory.org/resources/text/Oral_History/Regitz_Bill/102658288.05.01.pdf,label_ceo,random_forest,0,1,0.6547979193136535,0.3897681634631483
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_ceo,random_forest,0,0,0.3112895735618627,0.3897681634631483
+manual_002,Cordry Creative,IP,https://www.womenonbusiness.com/5-lessons-i-learned-after-one-year-as-a-small-business-owner/,label_ceo,random_forest,0,1,0.556495698678305,0.3897681634631483
+manual_003,RareForm,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ceo,random_forest,1,1,0.8599851106999287,0.3897681634631483
+manual_004,Fire Fighter Turn Out Bags,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ceo,random_forest,1,1,0.8315164471773882,0.3897681634631483
+manual_005,PittMoss,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ceo,random_forest,1,1,0.8013396425196714,0.3897681634631483
+manual_006,Coachtopia,CE_O,https://singapore.coach.com/coachtopia/circular-craft/materials,label_ceo,random_forest,1,1,0.8580100194116157,0.3897681634631483
+external_followup_001,Patagonia,CE_O,https://www.patagonia.com/trade-in/,label_ceo,bert,1,1,5.295530319213867,-0.20928680896759033
+external_followup_002,Peach Blossom,GO,https://www.startuploans.co.uk/case-studies/peach-blossom,label_ceo,bert,0,0,-1.4506821632385254,-0.20928680896759033
+external_followup_003,Herb Schorr,IP,https://archive.computerhistory.org/resources/access/text/2020/05/102740331-05-01-acc.pdf,label_ceo,bert,0,0,-3.563734292984009,-0.20928680896759033
+external_followup_004,CAVA,GO,https://www.sec.gov/Archives/edgar/data/1639438/000162828026011296/cava-20251228.htm,label_ceo,bert,0,0,-4.630671501159668,-0.20928680896759033
+external_followup_005,Ralph Baer,IP,https://archive.computerhistory.org/resources/text/Oral_History/Baer_Ralph_1/Baer_Ralph_1and2.2006.102657972_final.pdf,label_ceo,bert,0,0,-2.132814645767212,-0.20928680896759033
+external_followup_006,Decathlon,CE_O,https://www.decathlon.co.uk/circularity/buy-back,label_ceo,bert,1,1,3.8534250259399414,-0.20928680896759033
+external_followup_007,Richard Bayles,IP,https://archive.computerhistory.org/resources/access/text/2013/03/102701990-05-01-acc.pdf,label_ceo,bert,0,1,0.648464560508728,-0.20928680896759033
+external_followup_008,Noodles & Company,GO,https://www.sec.gov/Archives/edgar/data/1275158/000127515826000021/ndls-20251230.htm,label_ceo,bert,0,0,-2.2664668560028076,-0.20928680896759033
+external_followup_009,Columbia Sportswear,CE_O,https://www.columbia.com/t/responsibility/places/,label_ceo,bert,0,0,-2.2782135009765625,-0.20928680896759033
+external_followup_010,Doug Carlston,IP,https://archive.computerhistory.org/resources/text/Oral_History/Carlston_Doug/Carlston_Doug_1.oral_history.2004.102658043.pdf,label_ceo,bert,0,0,-1.9026572704315186,-0.20928680896759033
+external_followup_011,Wingstop,GO,https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm,label_ceo,bert,0,0,-1.5840740203857422,-0.20928680896759033
+external_followup_012,Lowe’s,CE_O,https://corporate.lowes.com/our-responsibilities/our-path-net-zero,label_ceo,bert,0,0,-3.0352821350097656,-0.20928680896759033
+external_followup_013,Pip & Nut,GO,https://www.startuploans.co.uk/media-centre/health-food-start-up-breaking-sales-barrier,label_ceo,bert,0,0,-1.4461443424224854,-0.20928680896759033
+external_followup_014,Glenn Henry,IP,https://archive.computerhistory.org/resources/access/text/2018/12/102738381-05-01-acc.pdf,label_ceo,bert,0,1,1.3178248405456543,-0.20928680896759033
+external_followup_015,Siemens Healthineers,CE_O,https://www.siemens-healthineers.com/en-uk/social-value-model,label_ceo,bert,0,0,-1.9397108554840088,-0.20928680896759033
+external_followup_016,Philips,CE_O,https://www.usa.philips.com/c-e/general/generic-articles/refurbished-products,label_ceo,bert,1,1,1.0338938236236572,-0.20928680896759033
+external_followup_017,Gary Starkweather,IP,https://archive.computerhistory.org/resources/access/text/2013/04/102702465-05-01-acc.pdf,label_ceo,bert,0,0,-0.571334958076477,-0.20928680896759033
+external_followup_018,Best Buy,CE_O,https://corporate.bestbuy.com/sustainability/operations/,label_ceo,bert,0,0,-4.027260780334473,-0.20928680896759033
+external_followup_019,Flyber Composites,GO,https://www.startuploans.co.uk/case-studies/flyber,label_ceo,bert,0,0,-0.9963346719741821,-0.20928680896759033
+external_followup_020,Lemon Tree Soft Play Café,GO,https://www.startuploans.co.uk/case-studies/lemon-tree-soft-play-cafe,label_ceo,bert,0,0,-5.189231872558594,-0.20928680896759033
+external_followup_021,REI Co-op,CE_O,https://www.rei.com/used/faq,label_ceo,bert,1,1,7.6879987716674805,-0.20928680896759033
+external_followup_022,Rachel Wurmbrand,IP,https://www.unlv.edu/igi/cgi,label_ceo,bert,0,0,-4.607582092285156,-0.20928680896759033
+external_followup_023,Texas Roadhouse,GO,https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm,label_ceo,bert,0,0,-5.851564407348633,-0.20928680896759033
+external_followup_024,William Regitz,IP,https://archive.computerhistory.org/resources/text/Oral_History/Regitz_Bill/102658288.05.01.pdf,label_ceo,bert,0,0,-2.456301212310791,-0.20928680896759033
+manual_001,Kate Pitner,GO,https://www.womenonbusiness.com/are-you-addicted-to-the-busy-ness-of-your-business/,label_ceo,bert,0,0,-3.5148050785064697,-0.20928680896759033
+manual_002,Cordry Creative,IP,https://www.womenonbusiness.com/5-lessons-i-learned-after-one-year-as-a-small-business-owner/,label_ceo,bert,0,0,-5.143265724182129,-0.20928680896759033
+manual_003,RareForm,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ceo,bert,1,1,6.143048286437988,-0.20928680896759033
+manual_004,Fire Fighter Turn Out Bags,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ceo,bert,1,1,7.9997429847717285,-0.20928680896759033
+manual_005,PittMoss,CE_O,https://www.kaggle.com/datasets/neiljs/all-shark-tank-us-pitches-deals,label_ceo,bert,1,1,7.6455559730529785,-0.20928680896759033
+manual_006,Coachtopia,CE_O,https://singapore.coach.com/coachtopia/circular-craft/materials,label_ceo,bert,1,1,6.014185428619385,-0.20928680896759033
