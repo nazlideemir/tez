@@ -1,108 +1,149 @@
-# Startup Interviews veri kümesi: anotasyon ve ilk model
+# Startup Interviews Dataset and Classification Experiments
 
-Bu temel, [Glavin001/startup-interviews](https://huggingface.co/datasets/Glavin001/startup-interviews) veri kümesini yerel olarak indirir ve insan anotasyonu için CSV hazırlar. Tezin üç hedefi:
+This thesis project studies how entrepreneurs express a passion for inventing, an intention to grow their business, and a commitment to circular economy practices. Each passage receives three binary labels. A passage can support more than one label.
 
-- `label_ip`: Erfindungsleidenschaft / Invention Passion
-- `label_go`: Wachstumsorientierung / Growth Orientation
-- `label_ceo`: Kreislaufwirtschaftsorientierung / Circular Economy Orientation
+| CSV field | English term | German term |
+| --- | --- | --- |
+| `label_ip` | Invention Passion (IP) | Erfindungsleidenschaft |
+| `label_go` | Growth Orientation (GO) | Wachstumsorientierung |
+| `label_ceo` | Circular Economy Orientation (CE_O) | Kreislaufwirtschaftsorientierung |
 
-## Önemli veri sınırı
+The project starts with [Glavin001/startup-interviews](https://huggingface.co/datasets/Glavin001/startup-interviews) and provides scripts to prepare an annotation CSV, train a baseline, and compare classifiers. For the v9 experiments and the record of human review, see [Section 4](#4-fuzzy-rules-and-model-retraining).
 
-Veri kümesi İngilizcedir, 554 satırlık bir podcast/girişimcilik görüşmesi derlemesidir ve `instruction`, `input`, `output`, `title`, `start` alanlarını içerir. Konuşmacıların tamamı doğrulanmış kurucular değildir; dolayısıyla bu veri, kurucu iletişimini temsil ettiği varsayılarak nihai tez korpusu veya geçerleme verisi olarak kullanılmamalıdır. Öncelikle kodlama şemasını pilotlamak ve araç zincirini denemek için kullanın; kaynağın araştırma sorusuna uygunluğunu insan incelemesiyle doğrulayın.
+## Data scope and limitations
 
-Kaynak veri kümesi `CC-BY-NC-2.0` lisanslıdır (atıf gerekir, ticari kullanım yasaktır). Revizyon sabitlenmiştir. Kaynak JSONL ve üretilen çalışma verileri özel tez deposunda `data/` altında tutulur. Kişisel veya lisans koşulları belirsiz metinleri herkese açık servislere göndermeyin.
+The original English dataset contains 554 excerpts from podcasts and entrepreneurship interviews. Each record has five fields called `instruction`, `input`, `output`, `title`, and `start`. Some speakers have not been verified as founders. Use this collection to pilot the coding scheme and test the workflow. Before using it as a final thesis corpus or validation set, review the sources to establish how well they represent founder communication.
 
-## 1. Ortamı hazırlama ve anotasyon şablonu üretme
+The source dataset uses the `CC-BY-NC-2.0` license, which requires attribution and prohibits commercial use. The download script pins the dataset revision. The source JSONL file and working datasets are stored under `data/`. Do not upload personal information or texts with unclear licensing terms to public services.
 
-Depo kökünden:
+## 1. Set up the environment and prepare an annotation template
+
+Run the following commands from the repository root.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python3 prepare_startup_interviews.py
+python3 prepare_startup_interviews.py --output data/startup_interviews/annotation_new.csv
 ```
 
-Komut sabitlenmiş kaynak JSONL'yi `data/startup_interviews/raw/train.jsonl` konumuna indirir ve `data/startup_interviews/annotation_template.csv` oluşturur. Var olan bir anotasyon CSV'si asla üzerine yazılmaz. Farklı bir çıktı yolu kullanmak için `--output başka_yol.csv` verin.
+The script downloads the pinned source file to `data/startup_interviews/raw/train.jsonl` if it is missing. It never overwrites an existing annotation CSV. The example uses a new filename because the repository already contains the default file, `data/startup_interviews/annotation_template.csv`.
 
-`label_ip`, `label_go`, `label_ceo` alanlarını her biri için `1` (var) veya `0` (yok) olarak doldurun. Karar verilemiyorsa hücreyi boş bırakın; boş hedef içeren satırlar model eğitiminden çıkarılır. `annotator` ve `review_notes` alanlarını da doldurun. Anotasyon yönergesi, örnekler ve kodlayıcılar arası uyum değerlendirmesi ayrıca hazırlanmalıdır; model bu etiketleri kendiliğinden üretmez.
+For each passage, enter `1` for present or `0` for absent in each of the three label columns. Leave a cell blank if you cannot decide. The baseline excludes rows with any missing label. Fill in `annotator` and `review_notes` as well.
 
-## 2. SVM temel modelini çalıştırma
+The script creates blank labels for human annotation. Prepare coding guidelines and examples separately, and assess agreement between independent annotators.
+
+## 2. Train the SVM baseline
 
 ```bash
 python3 -m pip install -r requirements.txt
 python3 train_baseline.py --output-dir outputs/startup_interviews_run
 ```
 
-Eğitim, üç etiketi de tamamlanmış satırları kullanır; TF-IDF (tekli/ikili sözcük dizileri) özellikleriyle doğrusal SVM eğitir. Aynı `title` altındaki metinleri aynı tarafta tutarak kaynak başlığına göre %80/%20 grup ayrımı yapar. Sonuçlar `outputs/startup_interviews_run/metrics.json`, model ise `outputs/startup_interviews_run/startup_interviews_svm.joblib` dosyasına yazılır. Model, etiketi tümüyle doldurulmuş her sınıf için eğitim kümesinde hem `0` hem `1` bulunmasını gerektirir.
+By default, the script reads `data/startup_interviews/annotation_template.csv`. To train on a newly annotated file, pass its path with `--input`.
 
-Rapor, her hedef için precision/recall/F1/accuracy, çoklu-etiket subset accuracy ve yorumlama için en ayırt edici sözcükleri içerir. Tekrarlanabilirlik için `--seed` ve farklı test oranı için `--test-size` kullanılabilir. Küçük ve seçilmiş veri üzerindeki bu metrikler genellenebilir performans kanıtı değildir; makale/tez sonuçları için örnekleme, anotasyon yönergesi, kodlayıcı uyumu ve sızıntısız dış doğrulama tasarımı gerekir.
+The baseline trains a linear support vector machine (SVM) for each label using TF-IDF features from word unigrams and bigrams. It splits source groups approximately 80/20 between training and testing, keeping passages with the same `title` together. Each label must have both positive and negative examples in the training set.
 
-## 3. CE_O modellerini karşılaştırma
+The example writes two main files.
 
-SVM, Random Forest ve BERT karşılaştırması için BERT bağımlılıklarını da kurun:
+- `outputs/startup_interviews_run/metrics.json` reports precision, recall, F1, and accuracy for each label, exact-match accuracy across all three labels, and the most discriminative terms.
+- `outputs/startup_interviews_run/startup_interviews_svm.joblib` contains the trained model.
+
+Use `--seed` to set the random seed and `--test-size` to change the fraction of source groups held out for testing. Results on a small, selected sample are exploratory. Claims about generalization require a documented sampling plan, coding guidelines, an assessment of annotator agreement, and external validation with no overlap between training and test sources.
+
+## 3. Compare circular economy orientation models
+
+Install the BERT dependencies in addition to the baseline requirements. The examples below use new output directories to preserve the results already in the repository. Choose another unused path for each subsequent run.
 
 ```bash
 python3 -m pip install -r requirements_bert.txt
-python3 compare_ceo.py
+python3 compare_ceo.py --output-dir outputs/ce_o_model_comparison_run
 ```
 
-Karşılaştırma önceki eğitim ve test ayrımını kullanır. Varsayılan olarak `outputs/startup_interviews_svm_v4/` altındaki temel model ve ayrım dosyasını, `data/startup_interviews/` altındaki etiketli veri ile CE_O eğitim ve test CSV’lerini okur. Temel model farklı bir klasördeyse `--baseline-dir` verin. Yeni sonuçlar `outputs/ce_o_model_comparison/` altında oluşur. Bu klasör zaten varsa yeni bir `--output-dir` seçin.
+The comparison uses the same saved train/test split for the SVM, Random Forest, and BERT models. By default, the script reads the baseline model and split manifest from `outputs/startup_interviews_svm_v4/` and the labeled data and CE_O training and test CSVs from `data/startup_interviews/`. Use `--baseline-dir` to select a different baseline directory. The default output directory is `outputs/ce_o_model_comparison/`. Use `--skip-bert` to run the comparison without BERT.
 
-SVM ve Random Forest ayarlarını grup bazlı çapraz doğrulamayla denemek için:
+### Tune the SVM and Random Forest
 
 ```bash
-python3 compare_ceo.py --tune --output-dir outputs/ce_o_tuned
+python3 compare_ceo.py --tune --output-dir outputs/ce_o_tuned_run
 ```
 
-SVM için sözcük ve karakter özellikleri ile `C` değerleri, Random Forest için ağaç derinliği ve SVD denenir. TF-IDF ve SVD her katın eğitim bölümünde öğrenilir. Model ayarları ve karar eşiği, eğitim satırlarının kendi katı dışında üretilen tahminlerindeki CE_O F1 skoruna göre seçilir. Bu F1 skoru ayar seçimi için kullanılır. Daha önce incelenen test bölümü geliştirme amaçlıdır.
+Grouped cross-validation compares word and character features and values of `C` for the SVM, and tree depth and dimensionality reduction with singular value decomposition (SVD) for Random Forest. Each fold fits TF-IDF and, where applicable, SVD on its training portion. The script selects model settings and decision thresholds using CE_O F1 from out-of-fold predictions on the training data. The previously inspected test split serves as a development set.
 
-`metrics.json` tüm adayları, seçilen ayarları ve BERT çalıştırıldığında token uzunluklarını gösterir. `error_analysis.csv` yanlış pozitif ve yanlış negatif metinlerini içerir. Ayarlanmış model dosyalarında tahmin için ilgili puanı (`score_method`) `decision_threshold` ile karşılaştırın. Puan eşiğe eşit veya yüksekse tahmin pozitiftir. BERT bağımlılıkları yoksa komuta `--skip-bert` ekleyin.
+- `metrics.json` records all candidates, the selected settings, and token lengths when BERT runs.
+- `error_analysis.csv` lists false positives and false negatives with their source texts.
+- For a saved tuned model, use its `score_method` and predict a positive label when the score is at least `decision_threshold`.
 
-Aynı CE_O verisinde BERT'in ilk 256 tokenı, ilk 512 tokenı ve metnin tamamını kullanan üç sürümünü karşılaştırmak için:
+### Compare BERT input lengths
 
 ```bash
-python3 compare_ceo.py --bert-length-study
+python3 compare_ceo.py --bert-length-study --output-dir outputs/ce_o_bert_lengths_run
 ```
 
-Üç sürüm de aynı dondurulmuş BERT kodlayıcısını kullanır. Parçalı sürüm, her cevabı 256 tokenlık pencerelerle okur. Ardışık pencereler 64 içerik tokenı boyunca örtüşür. Pencere vektörlerinin ortalaması alınır ve her cevap için tek bir tahmin üretilir. Her sürümün lojistik regresyonu aynı eğitim örnekleri üzerinde eğitilir.
+The three variants use the same frozen BERT encoder and train logistic regression on the same examples. They process the first 256 tokens, the first 512 tokens, or the full answer. The full-answer variant splits the text into 256-token windows with an overlap of 64 content tokens. It averages the window embeddings to make one prediction per answer.
 
-`outputs/ce_o_bert_lengths/metrics.json` gerçek ve yapay test sonuçlarını ve 256 tokenı aşan gerçek test alt kümesini gösterir. `test_predictions.csv` her cevabın uzunluğunu, tahminleri ve model puanlarını içerir. Model dosyaları lojistik regresyon başlığını ve girdi işleme ayarlarını içerir. Tahmin için aynı BERT kodlayıcısı gerekir. Farklı bir sonuç klasörü için `--output-dir` verin.
+The saved results in `outputs/ce_o_bert_lengths/metrics.json` cover the real and synthetic test sets and the subset of real answers longer than 256 tokens. The file `test_predictions.csv` contains answer lengths, predictions, and model scores. Saved models include the logistic regression classifier and preprocessing settings. Inference requires the same BERT encoder.
 
-CE_O için soru bağlamı ve uçtan uca BERT eğitimi ayrı ayrı çalıştırılabilir:
+### Test question context and fine-tune BERT
+
+Run the two CE_O experiments separately.
 
 ```bash
-python3 bert_ceo_experiments.py context
-python3 bert_ceo_experiments.py finetune --save-model
+python3 bert_ceo_experiments.py context --output-dir outputs/ce_o_bert_context_run
+python3 bert_ceo_experiments.py finetune --save-model --output-dir outputs/ce_o_bert_finetune_run
 ```
 
-Bağlam deneyinde dondurulmuş BERT ve lojistik regresyon kullanılır. `instruction` sorusu olan örneklerde soru ve cevap birer BERT segmenti olarak işlenir. Soru en fazla 48 içerik tokenı alır ve toplam bütçe 256 tokendır. Soru bulunmayan satırlarda cevap tek başına kullanılır. Rapor, soru bulunan test satırlarında kaç CE_O pozitif örnek olduğunu da gösterir.
+**Question context.** This experiment uses frozen BERT embeddings and logistic regression. When the `instruction` field contains a question, BERT receives the question and answer as separate segments. The question can use up to 48 content tokens within a total budget of 256 tokens. If there is no question, the model uses the answer alone. The report also counts positive CE_O test examples with a question.
 
-Fine-tuning deneyinde sınıf ağırlıklı kayıp ve `2e-5` öğrenme oranı ile 1–3 epoch denenir. Epoch sayısı eğitimden ayrılan, kaynak grupları çakışmayan bir doğrulama bölümünde CE_O F1 ile seçilir. Ardından tüm eğitim verisiyle iki farklı rastgele başlangıçtan model eğitilir. İki koşunun da test sonuçları raporlanır. `--save-model` ilk koşunun BERT modelini ve tokenizer dosyalarını kaydeder.
+**Fine-tuning.** This experiment uses a class-weighted loss and a learning rate of `2e-5`. It compares one, two, and three epochs using CE_O F1 on a validation split whose sources are separate from the training sources. It then trains on the full training set with two different random seeds and reports test results for both runs. The `--save-model` flag saves the BERT model and tokenizer from the first run.
 
-Sonuçlar `outputs/ce_o_bert_context/` ve `outputs/ce_o_bert_finetune/` klasörlerindeki `metrics.json` ve `test_predictions.csv` dosyalarına yazılır. Farklı koşular için `--output-dir` kullanın.
+Both experiments write `metrics.json` and `test_predictions.csv`. The default directories are `outputs/ce_o_bert_context/` and `outputs/ce_o_bert_finetune/`.
 
-Eğitilmiş BERT ağırlıkları Git LFS ile saklanır. Yeni bir klonda ağırlıkları indirmek için [Git LFS](https://git-lfs.com/) kurup `git lfs install` ve `git lfs pull` komutlarını çalıştırın.
-
-## 4. Fuzzy kurallar ve fuzzy özelliklerle yeniden eğitim
+The repository stores trained BERT weights with [Git LFS](https://git-lfs.com/). After installing Git LFS, run the following commands in a new clone to download the weights.
 
 ```bash
-python3 compare_fuzzy.py
+git lfs install
+git lfs pull
 ```
 
-`fuzzy_rules.py` her etiket için sıfırıncı derece Sugeno kuralları içerir. İpuçları 0-1 arası üyelik alır, VE çarpımla hesaplanır ve metnin derecesi en güçlü cümlesinden gelir. Dereceler pilotun 0 / 0,33 / 0,67 / 1 ölçeğini, karar eşiği ise 0,5'i kullanır.
+## 4. Fuzzy rules and model retraining
 
-- **IP:** olumlu duygu veya mucit kimliği VE icat ifadesi yüksekse yüksek. Yalnızca icat ifadesi en fazla 0,33.
-- **GO:** büyüme ifadesi VE gelecek niyeti yüksekse yüksek. Yalnızca gerçekleşmiş büyüme 0.
-- **CEO:** somut döngüsel uygulama yüksekse yüksek. "Araştırıyoruz" gibi belirsiz planlar ve genel sürdürülebilirlik sözleri 0,33.
+With both sets of dependencies installed, run the v9 comparison in a new directory.
 
-Kelime listeleri kodlama ölçütlerinden yazıldı, v9 eğitim satırlarındaki hatalara bakılarak bir kez düzeltildi ve test puanlanmadan önce ayrı bir commit ile donduruldu. Kurallar tek başına ve SVM, Random Forest, BERT + LR modellerine ek özellik olarak denenir. Ayarlar ve model eşikleri v9'daki eğitim katlarında seçilir. Fuzzy'siz modellerin kayıtlı v9 tahminlerini aynen ürettiği her koşuda denetlenir.
+```bash
+python3 compare_fuzzy.py --output-dir outputs/fuzzy_v9_run
+```
 
-`outputs/fuzzy_v9/model_comparison.csv` v9 testi (168 satır) ve iki harici setin birleşimi (54 satır) için sonuçları, `fuzzy_evidence.csv` her karar için seçilen cümleyi ve üyelikleri verir. `fuzzy_models.joblib` yaklaşık 70 MB olduğu için depoya eklenmez, komut onu yeniden üretir.
+[`fuzzy_rules.py`](fuzzy_rules.py) implements a zero-order Sugeno fuzzy inference system for each label. Linguistic cues have membership values between 0 and 1. The system multiplies memberships for AND, takes the maximum for OR, and uses the highest-scoring sentence or segment as the passage score. Rule outputs follow the [pilot scale](data/startup_interviews/ip_ceo_fuzzy_pilot.md) of 0, 0.33, 0.67, and 1. The standalone classifier uses a fixed threshold of 0.5.
 
-**Sınırlar:** Pozitif örnek azdır ve F1 farklarının çoğunun %95 aralığı sıfırı içerir. Harici etiketleri ve eğitim etiketlerinin bir bölümünü yapay zekâ verdi, kuralları da yapay zekâ desteğiyle yazdık. Bu nedenle uyumun bir kısmı ortak yorumdan kaynaklanabilir. Kurallar eğitim satırlarında düzeltildiği için fuzzy modellerin kat dışı skorları iyimserdir. Test hatalarına bakılarak kural değiştirilirse yeni, insan etiketli bir test seti gerekir.
+- **IP** scores highly when language about inventing appears alongside positive emotion or an inventor identity. An invention cue alone scores at most 0.33.
+- **GO** scores highly when growth language appears alongside a future intention. Past growth alone scores 0.
+- **CE_O** scores highly for concrete circular economy practices. General sustainability claims or tentative plans such as “we are exploring” receive a low score of 0.33 when the corresponding cues are fully active.
 
-**Etiket kontrolü:** Yapay zekânın (ChatGPT) verdiği etiketleri Nazlı Demir ve Eylül Önsal gözden geçirdi. Bu kontrol v9 tablosunda 173 satırı ve harici setteki 54 pasajı kapsar. Veri dosyalarındaki `ai_labeled` ve `single_ai_review` değerleri etiketin ilk kaynağını gösterir. İki bağımsız kodlayıcı arasındaki uyum ölçülmedi. İlk 114 metni 29 Kasım 2026’da Nazlı Demir, kalan 113 metni 30 Kasım 2026’da Eylül Önsal kontrol etti ve değiştirilmesi gereken etiket bulunmadı. Kayıt `data/startup_interviews/label_review_v1.csv` dosyasındadır ve 30 Aralık 2026’da yazarların beyanına göre oluşturuldu. v9 etiketleri, 28 Kasım 2026’da depoya eklenen v8 tablosunun etiketleriyle aynıdır.
+The authors derived the cue lists from the coding criteria and revised them once after reviewing errors on the v9 training rows. They report freezing the rules in a separate commit before scoring the test set.
 
-## 5. Kısa kodlama hatırlatması
+The experiment evaluates the rules on their own and adds the passage score and cue memberships as features for the SVM, Random Forest, and frozen BERT with logistic regression (BERT + LR). The training folds from v9 determine the model settings and thresholds. Each run checks that the models without fuzzy features reproduce the saved v9 test predictions exactly.
 
-Etiketler metinde açıkça kanıtlanan iletişim davranışına dayanmalıdır; yalnızca şirketin veya sektörün niteliğinden çıkarım yapmayın. Örneğin bir geri dönüşüm şirketinden söz edilmesi tek başına `label_ceo=1` için yeterli değildir. Sınırda örnekleri not edin ve nihai yönergeyi literatür ile danışman değerlendirmesine göre netleştirin. Bu dosya operasyonel bir başlangıçtır; doğrulanmış psikometrik ölçek veya teorik kod kitabı değildir.
+The repository includes the following results under `outputs/fuzzy_v9/`.
+
+- [Model comparison](outputs/fuzzy_v9/model_comparison.csv) reports scores on the v9 test split (168 rows) and the two external pilot sets combined (54 passages).
+- [Fuzzy evidence](outputs/fuzzy_v9/fuzzy_evidence.csv) records the selected sentence or segment and cue memberships for each decision.
+
+The comparison script regenerates `fuzzy_models.joblib`. This file is about 70 MB and is excluded from the repository.
+
+### AI-assisted labeling and human review
+
+ChatGPT supplied some of the v9 labels and all initial labels for the external pilots. The authors also used AI assistance to write the fuzzy rules. The data files use `ai_completed` for rows with missing labels filled in by AI and `ai_labeled` for rows labeled entirely by AI. The external data also use `single_ai_review` to record how the initial labels were assigned.
+
+Nazlı Demir and Eylül Önsal reviewed the AI-generated labels for 173 rows in v9 and 54 external passages. Nazlı Demir reviewed the first 114 texts on November 29, 2026. Eylül Önsal reviewed the remaining 113 on November 30, 2026. The authors reported that no labels needed correction. They divided the texts between them, so the review did not measure agreement between independent annotators.
+
+The [label review record](data/startup_interviews/label_review_v1.csv) was compiled on December 30, 2026, based on the authors’ account. The v9 labels match those in the v8 table added to the repository on November 28, 2026.
+
+### Limitations
+
+Positive examples are scarce, and most 95% confidence intervals for differences in F1 include zero. Shared interpretations in the AI-assisted labeling and rule design may account for some of the agreement. Revising rules after inspecting training errors can also make out-of-fold scores for the fuzzy models optimistic. If the rules change in response to test errors, evaluate the revised system on a new, human-labeled test set.
+
+## 5. Coding guidance
+
+Base each label on explicit evidence in the passage. A company's identity or industry alone is insufficient. For example, mentioning a recycling company does not by itself justify `label_ceo=1`.
+
+Record borderline cases and refine the guidelines using the literature and feedback from the thesis supervisor. These instructions provide a starting point for annotation. They do not constitute a validated psychometric scale or a theoretical codebook.
